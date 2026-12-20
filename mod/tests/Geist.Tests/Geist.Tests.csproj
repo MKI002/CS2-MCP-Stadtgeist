@@ -13,6 +13,7 @@
     <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II</GameDir>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="..\..\src\Core\Core\Player.cs" Link="Core\Player.cs" />
     <Compile Include="..\..\src\Logic\Geist\**\*.cs" Exclude="..\..\src\Logic\Geist\**\*.Game.cs" Link="Geist\%(RecursiveDir)%(Filename)%(Extension)" />
     <Reference Include="Newtonsoft.Json"><HintPath>$(GameDir)\Cities2_Data\Managed\Newtonsoft.Json.dll</HintPath></Reference>
   </ItemGroup>

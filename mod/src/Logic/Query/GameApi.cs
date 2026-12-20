@@ -215,6 +215,7 @@ namespace ClaudeCity.Query
         object Save(ApiRequest r)
         {
             G.RequireCity();
+            if (!Player.AllowSaving) return new { ok = true, saved = false, skipped = "saving is turned off by the player in " + Player.Where };   // safety saves inside actions skip too
             string name = r.Str("name", "ClaudeCity " + DateTime.Now.ToString("yyyy-MM-dd HH-mm"));
             var menu = G.Sys<Game.UI.Menu.MenuUISystem>();
             var info = menu.GetSaveInfo(false);

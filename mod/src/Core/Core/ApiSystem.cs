@@ -90,6 +90,8 @@ namespace ClaudeCity.Core
                 var route = Router.Find(req.Method, req.Path);
                 if (req.Path != "/ping" && req.Path != "/status") Mod.Log.Info($"-> {req.Method} {req.Path} {req.Query}");
                 if (route == null) { req.Complete(ApiResponse.Fail(404, $"unknown endpoint {req.Method} {req.Path}. GET /help lists all endpoints.")); return; }
+                var refusal = Player.Refusal(req.Method, req.Path, req.Bool("dryRun"), req.Bool("autoFix"));
+                if (refusal != null) { Mod.Log.Info($"refused {req.Path}: {refusal}"); req.Complete(ApiResponse.Fail(403, refusal)); return; }
                 if (!route.IsJob)
                 {
                     var result = route.Method.Invoke(route.Target, new object[] { req });
@@ -99,7 +101,7 @@ namespace ClaudeCity.Core
                     return;
                 }
                 var job = new Job(req, null, route.Info.Exclusive);
-                job.Ctx.AllowDemolish = req.Bool("allowDemolish", false);
+                job.Ctx.AllowDemolish = req.Bool("allowDemolish", false) && Player.AllowDemolition;
                 var e = (IEnumerator)route.Method.Invoke(route.Target, new object[] { req, job.Ctx });
                 job = new Job(req, e, route.Info.Exclusive) { Ctx = job.Ctx };
                 if (route.Info.Exclusive) m_ExclusiveQueue.Enqueue(job); else m_Parallel.Add(job);
