@@ -19,9 +19,9 @@
 
 <br>
 
-<img src="docs/images/build-demo.webp" width="100%" alt="Claude draws a road loop with the game's road tool, then zones along it">
+<img src="docs/images/build-demo.webp" width="100%" alt="Claude draws a block of roads with the game's own road tool, one straight segment at a time">
 
-<sub>Recorded in game at 2× speed. The coral cursor is Claude's, not your mouse.</sub>
+<sub>Recorded in game, real time. The coral cursor is Claude's, not your mouse.</sub>
 
 </div>
 
@@ -33,7 +33,7 @@
 
 Roads, zones, buildings, districts, transit lines and the bulldozer all go through the real tools, driven by a visible virtual mouse. Before every click the mod asks the game whether that click would be accepted, and when something is in the way it says what: a building, steep terrain, not enough money, a locked feature.
 
-<p align="center"><img src="docs/images/new-neighbourhood.jpg" width="100%" alt="A new block of streets and zones that Claude built next to a grown city"></p>
+<p align="center"><img src="docs/images/virtual-mouse.jpg" width="100%" alt="The virtual mouse in the middle of a road: the game's road tool is open, the new segment shows its length and the snapping circles"></p>
 
 <br>
 
@@ -83,6 +83,22 @@ Give it a goal and it draws a master plan first: districts with a role, corridor
 **Local.** The mod only listens on `127.0.0.1`, and it turns away anything that comes from a web page, so a website in your browser cannot reach your game.
 
 **Honest.** It uses the game's own tools and the game's own checks. When it can't do something, it tells you why instead of forcing it.
+
+**Yours.** In the game, **Options → ClaudeCity** decides what Claude may do. What you switch off stays off: Claude gets a clear answer that you turned it off and cannot switch it back on.
+
+| Option | Default | What it does |
+| --- | --- | --- |
+| Camera follows Claude's work | on | The camera moves to whatever is being built. Off: it stays where you put it. |
+| Cinematic shots | on | Orbits, flyovers, street-level drives and city tours. |
+| Hide the game UI during shots | on | A clean picture while a shot plays. |
+| Build animation | 100 % | How long each move of the virtual mouse takes. 0 % is instant. |
+| Show Claude's cursor | on | The coral cursor and the guide lines. |
+| Allow demolishing | on | Bulldozing and removing roads, tracks, districts and lines. |
+| Allow building and changing the city | on | Off is a look-only mode: Claude reads, plans, takes screenshots and films, but changes nothing. |
+| Allow taxes, budgets, loans and policies | on | Also buying map tiles and unlocking the development tree. |
+| Allow game speed, time of day and weather | on | Off: those stay with you. |
+| Allow saving and loading | on | Safety saves, and loading one to undo an experiment. Off: experiments keep their result instead of rewinding. |
+| Stop Claude now | button | Cancels what Claude is doing and everything queued, and gives you the mouse back. |
 
 <br>
 
@@ -158,6 +174,7 @@ To update, run the new release's `install.cmd`. To remove it, run `install.ps1 -
 | Claude says the game is not reachable | Start the game and load a city. The mod only answers while a city is open. |
 | The tools don't show up | Restart your client after installing. In Claude Code, `claude mcp list` should show `claude-city`. |
 | Is the mod loaded? | `Logs\Modding.log` next to the `Mods` folder lists `ClaudeCity`, and `Logs\ClaudeCity.log` is the mod's own log. |
+| Claude says you turned something off | That is a switch in **Options → ClaudeCity**. Turn it back on there if you want Claude to do it. |
 | A build is refused | That is the game's check. The answer names what is in the way, so Claude can move the road or pick another spot. |
 
 </details>

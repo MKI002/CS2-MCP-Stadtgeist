@@ -7,7 +7,7 @@ The MCP server `claude-city` offers these 72 tools. Anything without its own too
 
 | Tool | What it does |
 |---|---|
-| `status` | Is the game running with a city loaded? Mod version, running action, pacing. |
+| `status` | Is the game running with a city loaded? Mod version, running action, pacing, and what the player allows (Options → ClaudeCity). |
 | `city_overview` | Population, happiness, health, money, monthly balance, unemployment, XP/milestone, date, sim speed. |
 | `budget` | Monthly income/expenses by source, balance, loan. |
 | `demand` | Zone demand bars (residential low/medium/high, commercial, industrial, office) with the factors explaining them. |

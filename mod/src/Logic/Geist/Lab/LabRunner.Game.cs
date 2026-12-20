@@ -265,6 +265,8 @@ namespace ClaudeCity.Geist.Lab
     // =====================================================================================================
     public static class LabRunner
     {
+        /// <summary>The lab may rewind by loading a save: geist.lab.allowLoad, and the player allows saving and loading (Options → ClaudeCity).</summary>
+        static bool LabMayLoad => GeistSettings.LabMayLoad && Player.AllowSaving;
 
         public static LabRecord Start(ExperimentRequest req, JObject raw = null)
         {
@@ -393,12 +395,12 @@ namespace ClaudeCity.Geist.Lab
             foreach (var o in LabStore.All().Where(x => LabStore.Num(x.exp.id) < LabStore.Num(me.exp.id) && !ExperimentStatus.IsFinal(x.exp.status)))
             {
                 // with loading switched off (geist.lab.allowLoad=false) nothing rewinds the city, so load-type runs need not run alone
-                if (GeistSettings.LabMayLoad && (o.lab.loadType || me.lab.loadType)) return $"{o.exp.id} ({(o.lab.loadType ? "it" : "this one")} may rewind the city by loading a save)";
+                if (LabMayLoad && (o.lab.loadType || me.lab.loadType)) return $"{o.exp.id} ({(o.lab.loadType ? "it" : "this one")} may rewind the city by loading a save)";
                 // build-up experiments measure nothing, so they don't disturb each other; against measuring ones the area rule stays
                 if (o.lab.design == Designs.BuildUp && me.lab.design == Designs.BuildUp) continue;
                 if (!LabPolicy.Independent(o.exp.measureArea, me.exp.measureArea, LabProbe.LinkShare?.Invoke(o.exp.measureArea, me.exp.measureArea), me.lab.ring)) return $"{o.exp.id} (areas too close)";
             }
-            if (GeistSettings.LabMayLoad && me.lab.loadType && AutoPilot.Project != null && !((string)AutoPilot.Project["name"] ?? "").StartsWith("lab ")) return "the open project '" + AutoPilot.Project["name"] + "'";
+            if (LabMayLoad && me.lab.loadType && AutoPilot.Project != null && !((string)AutoPilot.Project["name"] ?? "").StartsWith("lab ")) return "the open project '" + AutoPilot.Project["name"] + "'";
             return null;
         }
 
@@ -922,12 +924,12 @@ namespace ClaudeCity.Geist.Lab
                 Note(r, "counter-action failed (" + u.Message + "): loading the safety save");
                 how = "load";
             }
-            if (!GeistSettings.LabMayLoad)
+            if (!LabMayLoad)
             {
                 r.lab.rollbackSkipped = true;
                 e.result = e.result ?? new ExperimentResult { verdict = "rollback", reason = why };
                 e.result.rollback = "skipped";
-                Note(r, "rollback skipped (load disabled: geist.lab.allowLoad=false): the change stays");
+                Note(r, "rollback skipped (loading is off: geist.lab.allowLoad=false or the player turned off saving and loading): the change stays");
                 yield break;
             }
             if (e.safetySave == null) { Note(r, "no safety save to load: the change stays (journaled as failed rollback)"); yield break; }

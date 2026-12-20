@@ -14,7 +14,8 @@ const server = new McpServer({ name: "claude-city", version: "1.0.0" }, {
 - Build actions drive the game's real tools with a visible virtual mouse and check the game's own validation before every click; if something blocks it the tool reports what (and which entity) so you can adjust instead of retrying blindly.
 - The camera director frames each action automatically; use camera_shot / camera_showcase for cinematic footage.
 - Good habits the tools support: build the road grid FIRST, then zone (growables appear within seconds at high speed and block later roads); check wind (world_wind) so industry sits downwind of homes; use plan_site before big buildings; watch geist_events (milestones, signature unlocks to place); measure traffic (traffic / traffic_measure) before and after road changes.
-- Actions never demolish existing buildings unless allowDemolish=true is passed.`,
+- Actions never demolish existing buildings unless allowDemolish=true is passed.
+- The player decides in the game (Options → ClaudeCity) what you may do: camera shots, demolishing, building at all, economy, game speed and weather, saving. A 403 that says the player turned something off is final: tell the player, don't retry or work around it. status shows the switches.`,
 });
 
 const pt = z.object({ x: z.number(), z: z.number() });
@@ -37,7 +38,7 @@ function tool<S extends z.ZodRawShape>(name: string, description: string, shape:
 }
 
 // ---------------------------------------------------------------- state & knowledge
-tool("status", "Is the game running with a city loaded? Mod version, running action, pacing.", {}, "GET", "/ping");
+tool("status", "Is the game running with a city loaded? Mod version, running action, pacing, and what the player allows (Options → ClaudeCity).", {}, "GET", "/ping");
 tool("city_overview", "Population, happiness, health, money, monthly balance, unemployment, XP/milestone, date, sim speed.", {}, "GET", "/city");
 tool("budget", "Monthly income/expenses by source, balance, loan.", {}, "GET", "/city/budget");
 tool("demand", "Zone demand bars (residential low/medium/high, commercial, industrial, office) with the factors explaining them.", {}, "GET", "/city/demand");

@@ -36,6 +36,7 @@ namespace ClaudeCity.Input
             Guides.RemoveAll(g => g.until < now);
             Rings.RemoveAll(g => g.until < now);
             bool cursor = VirtualInput.Active && VirtualInput.CursorVisible;
+            if (!Core.Player.ShowCursor) return;   // the player turned the cursor and guide lines off
             if (!cursor && Guides.Count == 0 && Rings.Count == 0) return;
             var buffer = m_Overlay.GetBuffer(out JobHandle deps);
             deps.Complete();

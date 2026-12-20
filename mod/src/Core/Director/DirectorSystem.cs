@@ -35,9 +35,13 @@ namespace ClaudeCity.Director
         public static DirectorSystem Instance { get; private set; }
         public enum Mode { Off, Follow, Shot }
         public Mode CurrentMode { get; private set; } = Mode.Off;
-        public bool AutoFollow = true;         // frame every action automatically
-        public bool Cinematic = true;          // allowed to play cinematic shots between/after actions
-        public bool AutoFilm = false;          // film every finished build automatically
+        bool m_AutoFollow = true, m_Cinematic = true, m_AutoFilm = false;
+        /// <summary>Frame every action automatically (only while the player allows it in the options).</summary>
+        public bool AutoFollow { get => m_AutoFollow && Core.Player.FollowBuilds; set => m_AutoFollow = value; }
+        /// <summary>Allowed to play cinematic shots between/after actions.</summary>
+        public bool Cinematic { get => m_Cinematic && Core.Player.CinematicShots; set => m_Cinematic = value; }
+        /// <summary>Film every finished build automatically.</summary>
+        public bool AutoFilm { get => m_AutoFilm && Cinematic; set => m_AutoFilm = value; }
 
         CameraUpdateSystem m_Cam;
         InputBarrier m_CameraBarrier;
@@ -89,7 +93,11 @@ namespace ClaudeCity.Director
         public float IdleReleaseSeconds = 20f;
         public void SetIdleDrift(float degPerSec) { m_IdleYawDrift = degPerSec; }
 
-        public void Play(Shot s) { m_Shots.Enqueue(s); if (CurrentMode != Mode.Shot) Enter(Mode.Shot); }
+        public void Play(Shot s)
+        {
+            if (!Cinematic) { Mod.Log.Info("shot skipped: cinematic shots are off"); return; }
+            if (!Core.Player.HideUIInShots) s.HideUI = false;
+            m_Shots.Enqueue(s); if (CurrentMode != Mode.Shot) Enter(Mode.Shot); }
         public void StopShots() { m_Shots.Clear(); m_Shot = null; if (CurrentMode == Mode.Shot) Enter(m_HasFollowTarget ? Mode.Follow : Mode.Off); }
         public void Release() { m_Shots.Clear(); m_Shot = null; m_HasFollowTarget = false; Hold = false; Enter(Mode.Off); }
 

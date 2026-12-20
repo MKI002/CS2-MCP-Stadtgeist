@@ -239,7 +239,7 @@ namespace ClaudeCity.Core
 
         static void Speed(bool busy, float now)
         {
-            if (!AutoSpeed) return;
+            if (!AutoSpeed || !Player.AllowTimeAndWeather) return;   // the player keeps the speed (options)
             var sim = G.Sys<SimulationSystem>();
             if (sim == null || sim.selectedSpeed <= 0f) return;      // respect a pause (player, or a planned stop)
             if (Measuring > 0) busy = false;

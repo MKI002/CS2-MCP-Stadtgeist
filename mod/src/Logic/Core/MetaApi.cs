@@ -20,6 +20,7 @@ namespace ClaudeCity.Core
                 cityLoaded = gm != null && gm.gameMode == Game.GameMode.Game && !gm.isGameLoading,
                 actionRunning = ApiSystem.Instance.ActionRunning, currentAction = ApiSystem.Instance.CurrentAction,
                 pacing = Pacing.TimeScale, virtualMouse = VirtualInput.Active,
+                player = Player.Describe(), buildAnimation = Pacing.TimeScale,   // what the player allows (Options → ClaudeCity); a 403 names the switch
             };
         }
 
