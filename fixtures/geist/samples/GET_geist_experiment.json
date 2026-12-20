@@ -1,0 +1,96 @@
+{
+  "id": "exp-1",
+  "issueId": "traffic:congestion:corridor-18233",
+  "candidateId": "traffic:congestion:corridor-18233/source-link/1",
+  "status": "kept",
+  "statusText": "kept: stuck share 62% -> 31%",
+  "measureArea": {
+    "center": {
+      "x": -420.0,
+      "z": 310.0
+    },
+    "radius": 180.0,
+    "district": "Harbor Flats",
+    "entities": [
+      "18233:1",
+      "18240:1"
+    ]
+  },
+  "metrics": [
+    "traffic.stuckShare",
+    "traffic.avgSpeed"
+  ],
+  "safetySave": "Claude autosave 2",
+  "settleMinutes": 120.0,
+  "measureMinutes": 60.0,
+  "baseline": [
+    {
+      "metric": "traffic.stuckShare",
+      "value": 0.62,
+      "unit": "share",
+      "samples": 6,
+      "stdev": 0.04,
+      "area": {
+        "center": {
+          "x": -420.0,
+          "z": 310.0
+        },
+        "radius": 180.0,
+        "district": "Harbor Flats",
+        "entities": [
+          "18233:1",
+          "18240:1"
+        ]
+      },
+      "time": "2026-11-08T10:00:00",
+      "gameTime": "2027-03-14 08:30",
+      "windowMinutes": 60.0
+    }
+  ],
+  "after": [
+    {
+      "metric": "traffic.stuckShare",
+      "value": 0.31,
+      "unit": "share",
+      "samples": 6,
+      "stdev": 0.05,
+      "area": {
+        "center": {
+          "x": -420.0,
+          "z": 310.0
+        },
+        "radius": 180.0,
+        "district": "Harbor Flats",
+        "entities": [
+          "18233:1",
+          "18240:1"
+        ]
+      },
+      "time": "2026-11-08T10:25:00",
+      "gameTime": "2027-03-15 08:30",
+      "windowMinutes": 60.0
+    }
+  ],
+  "result": {
+    "verdict": "keep",
+    "reason": "stuck share halved, well above the 0.06 noise; no side effect above noise",
+    "confidence": 0.9,
+    "effect": [
+      {
+        "metric": "traffic.stuckShare",
+        "before": 0.62,
+        "after": 0.31,
+        "delta": -0.31,
+        "relative": -0.5,
+        "noise": 0.06,
+        "significant": true,
+        "better": true
+      }
+    ],
+    "sideEffects": []
+  },
+  "created": "2026-11-08T10:00:00",
+  "updated": "2026-11-08T10:25:00",
+  "narrationBefore": "Harbor Road: 62% stuck, most of it just passing through. Giving the suburbs their own road.",
+  "narrationAfter": "Harbor Road: stuck traffic down from 62% to 31%."
+}

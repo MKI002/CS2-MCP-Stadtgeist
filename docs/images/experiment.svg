@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#131c33"/></linearGradient>
+  </defs>
+  <rect width="1200" height="430" rx="18" fill="url(#bg)"/>
+  <text x="40" y="52" fill="#f8fafc" font-size="24" font-weight="700">geist_experiment_start: try it, measure it, keep it or take it back</text>
+  <text x="40" y="80" fill="#94a3b8" font-size="15">Same time of day before and after, several samples each, and a change only counts when it is bigger than the noise.</text>
+
+  <!-- timeline -->
+  <line x1="100" y1="150" x2="1130" y2="150" stroke="#334155" stroke-width="3"/>
+  <g font-size="14">
+    <circle cx="100" cy="150" r="9" fill="#f0b35a"/>
+    <text x="100" y="128" fill="#f8fafc" font-weight="600" text-anchor="middle">Baseline</text>
+    <text x="100" y="180" fill="#cbd5e1" text-anchor="middle">08:30, 6 samples</text>
+
+    <circle cx="282" cy="150" r="9" fill="#f0b35a"/>
+    <text x="282" y="128" fill="#f8fafc" font-weight="600" text-anchor="middle">Safety save</text>
+    <text x="282" y="180" fill="#cbd5e1" text-anchor="middle">"Claude autosave 2"</text>
+
+    <circle cx="494" cy="150" r="9" fill="#f0b35a"/>
+    <text x="494" y="128" fill="#f8fafc" font-weight="600" text-anchor="middle">Apply</text>
+    <text x="494" y="180" fill="#cbd5e1" text-anchor="middle">builds the collector road</text>
+
+    <circle cx="706" cy="150" r="9" fill="#f0b35a"/>
+    <text x="706" y="128" fill="#f8fafc" font-weight="600" text-anchor="middle">Settle</text>
+    <text x="706" y="180" fill="#cbd5e1" text-anchor="middle">2 game hours</text>
+
+    <circle cx="918" cy="150" r="9" fill="#f0b35a"/>
+    <text x="918" y="128" fill="#f8fafc" font-weight="600" text-anchor="middle">Measure</text>
+    <text x="918" y="180" fill="#cbd5e1" text-anchor="middle">next day 08:30</text>
+
+    <circle cx="1130" cy="150" r="11" fill="#22c55e"/>
+    <text x="1130" y="128" fill="#f8fafc" font-weight="600" text-anchor="end">Keep</text>
+    <text x="1130" y="180" fill="#cbd5e1" text-anchor="end">or load the save</text>
+  </g>
+
+  <!-- result -->
+  <rect x="40" y="220" width="700" height="180" rx="14" fill="#1e293b" stroke="#334155"/>
+  <text x="64" y="252" fill="#94a3b8" font-size="12" font-weight="700" letter-spacing="1.5">HARBOR ROAD · VEHICLES STOPPED</text>
+  <g font-size="14">
+    <text x="64" y="294" fill="#cbd5e1">before</text>
+    <rect x="130" y="276" width="434" height="26" rx="6" fill="#f97316"/>
+    <text x="578" y="295" fill="#f8fafc" font-size="17" font-weight="700">62 %</text>
+    <text x="64" y="344" fill="#cbd5e1">after</text>
+    <rect x="130" y="326" width="217" height="26" rx="6" fill="#22c55e"/>
+    <text x="361" y="345" fill="#f8fafc" font-size="17" font-weight="700">31 %</text>
+    <text x="64" y="384" fill="#64748b" font-size="13">noise at this spot: ±6 points · side effects above noise: none</text>
+  </g>
+
+  <rect x="770" y="220" width="390" height="180" rx="14" fill="#13251c" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="794" y="252" fill="#22c55e" font-size="12" font-weight="700" letter-spacing="1.5">VERDICT · KEEP</text>
+  <g font-size="14" fill="#cbd5e1">
+    <text x="794" y="282" fill="#f8fafc" font-size="17" font-weight="600">Stuck traffic halved</text>
+    <text x="794" y="310">The journal gets the reason, the numbers</text>
+    <text x="794" y="330">and what was built. Had it failed, the</text>
+    <text x="794" y="350">safety save comes back and the place is</text>
+    <text x="794" y="370">marked as tried, so it is not repeated.</text>
+  </g>
+</svg>

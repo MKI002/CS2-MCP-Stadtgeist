@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#131c33"/></linearGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="1200" height="430" rx="18" fill="url(#bg)"/>
+  <text x="40" y="52" fill="#f8fafc" font-size="24" font-weight="700">How it fits together</text>
+  <text x="40" y="80" fill="#94a3b8" font-size="15">Everything runs on your PC. The mod only listens on 127.0.0.1 and refuses requests from web pages.</text>
+
+  <!-- client -->
+  <rect x="40" y="120" width="230" height="250" rx="14" fill="#1e293b" stroke="#334155"/>
+  <text x="60" y="156" fill="#f0b35a" font-size="13" font-weight="700" letter-spacing="1.5">MCP CLIENT</text>
+  <text x="60" y="186" fill="#f8fafc" font-size="19" font-weight="600">Claude</text>
+  <text x="60" y="214" fill="#cbd5e1" font-size="14">Claude Desktop</text>
+  <text x="60" y="236" fill="#cbd5e1" font-size="14">Claude Code</text>
+  <text x="60" y="258" fill="#cbd5e1" font-size="14">any MCP client</text>
+  <text x="60" y="320" fill="#94a3b8" font-size="13">decides, explains,</text>
+  <text x="60" y="340" fill="#94a3b8" font-size="13">brings its own ideas</text>
+
+  <line x1="276" y1="245" x2="354" y2="245" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+  <text x="315" y="232" fill="#94a3b8" font-size="12" text-anchor="middle">stdio</text>
+
+  <!-- mcp server -->
+  <rect x="360" y="120" width="230" height="250" rx="14" fill="#1e293b" stroke="#334155"/>
+  <text x="380" y="156" fill="#f0b35a" font-size="13" font-weight="700" letter-spacing="1.5">MCP SERVER</text>
+  <text x="380" y="186" fill="#f8fafc" font-size="19" font-weight="600">claude-city</text>
+  <text x="380" y="214" fill="#cbd5e1" font-size="14">one Node.js file</text>
+  <text x="380" y="236" fill="#cbd5e1" font-size="14">72 tools</text>
+  <text x="380" y="258" fill="#cbd5e1" font-size="14">screenshots as images</text>
+  <text x="380" y="320" fill="#94a3b8" font-size="13">long actions run as jobs,</text>
+  <text x="380" y="340" fill="#94a3b8" font-size="13">no call outlives a timeout</text>
+
+  <line x1="596" y1="245" x2="674" y2="245" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+  <text x="635" y="226" fill="#94a3b8" font-size="12" text-anchor="middle">HTTP</text>
+  <text x="635" y="268" fill="#94a3b8" font-size="12" text-anchor="middle">:8650</text>
+
+  <!-- game -->
+  <rect x="680" y="104" width="480" height="282" rx="16" fill="#172554" stroke="#3b5bdb" stroke-opacity=".6"/>
+  <text x="700" y="138" fill="#93c5fd" font-size="13" font-weight="700" letter-spacing="1.5">CITIES: SKYLINES II  ·  ClaudeCity mod</text>
+  <rect x="700" y="156" width="210" height="210" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="716" y="184" fill="#f8fafc" font-size="16" font-weight="600">Core</text>
+  <text x="716" y="208" fill="#cbd5e1" font-size="13">HTTP server, job queue</text>
+  <text x="716" y="228" fill="#cbd5e1" font-size="13">virtual mouse + input</text>
+  <text x="716" y="248" fill="#cbd5e1" font-size="13">camera director</text>
+  <text x="716" y="268" fill="#cbd5e1" font-size="13">hot-loader for Logic</text>
+  <text x="716" y="340" fill="#94a3b8" font-size="12">restart the game to update</text>
+  <rect x="926" y="156" width="214" height="210" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="942" y="184" fill="#f8fafc" font-size="16" font-weight="600">Logic</text>
+  <text x="942" y="208" fill="#cbd5e1" font-size="13">queries: city, traffic, …</text>
+  <text x="942" y="228" fill="#cbd5e1" font-size="13">build actions with the</text>
+  <text x="942" y="248" fill="#cbd5e1" font-size="13">game's real tools</text>
+  <text x="942" y="268" fill="#cbd5e1" font-size="13">Stadtgeist planner</text>
+  <text x="942" y="340" fill="#94a3b8" font-size="12">hot-reloaded while playing</text>
+</svg>

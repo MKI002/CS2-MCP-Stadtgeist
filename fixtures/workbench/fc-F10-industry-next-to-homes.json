@@ -1,0 +1,57 @@
+{
+ "Name": "failure-cases F10: homes in noise and smoke of the industry at (838,-584); five condemned",
+ "Snapshot": {
+  "Problem": {
+   "Id": "environment:noise-homes:838,-584",
+   "Kind": "nuisance",
+   "X": 838,
+   "Z": -584,
+   "Radius": 500,
+   "Severity": 61
+  },
+  "Zones": [
+   {
+    "Id": "h1",
+    "Type": "residential",
+    "X": 820,
+    "Z": -612,
+    "Cells": 80,
+    "Homes": 120,
+    "InPlume": true,
+    "Noise": 0.7
+   },
+   {
+    "Id": "h2",
+    "Type": "residential",
+    "X": 700,
+    "Z": -700,
+    "Cells": 60,
+    "Homes": 90,
+    "Noise": 0.4
+   },
+   {
+    "Id": "i1",
+    "Type": "industry",
+    "X": 1000,
+    "Z": -500,
+    "Cells": 120,
+    "Jobs": 600
+   }
+  ],
+  "Money": 113000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 2
+   },
+   {
+    "Rung": 4,
+    "TitleContains": "offices"
+   },
+   {
+    "Rung": 5
+   }
+  ]
+ }
+}

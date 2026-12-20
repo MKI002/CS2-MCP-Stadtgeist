@@ -1,0 +1,129 @@
+{
+ "vehicles": 180,
+ "delayIndex": 0.677,
+ "stoppedShare": 0.278,
+ "vehiclesWaitingAtJunctions": 1,
+ "queuedBehind": {
+  "Continuing": 69,
+  "Signal": 1,
+  "Crossing": 3,
+  "Temporary": 3
+ },
+ "bottlenecks": 0,
+ "accidents": 0,
+ "flowIndex": 0.266,
+ "worstSegments": [
+  {
+   "id": "1211989:3",
+   "prefab": "XL Road Divided",
+   "at": {
+    "x": -4578.0,
+    "z": -742.0
+   },
+   "flowIndex": 0.12,
+   "vehicles": 9,
+   "stopped": 1,
+   "lanes": 16,
+   "speedRatio": 0.47,
+   "vehiclesPerLaneKm": 2.9
+  },
+  {
+   "id": "1212071:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": -4557.0,
+    "z": -589.0
+   },
+   "flowIndex": 0.15,
+   "vehicles": 8,
+   "stopped": 3,
+   "lanes": 12,
+   "speedRatio": 0.36,
+   "vehiclesPerLaneKm": 6.0
+  },
+  {
+   "id": "1212060:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": -4542.0,
+    "z": -478.0
+   },
+   "flowIndex": 0.17,
+   "vehicles": 14,
+   "stopped": 11,
+   "lanes": 12,
+   "speedRatio": 0.08,
+   "vehiclesPerLaneKm": 10.4
+  },
+  {
+   "id": "1212155:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": -4494.0,
+    "z": -541.0
+   },
+   "flowIndex": 0.17,
+   "vehicles": 0,
+   "stopped": 0,
+   "lanes": 16,
+   "speedRatio": 1.0,
+   "vehiclesPerLaneKm": 0.0
+  },
+  {
+   "id": "1211986:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": -4431.0,
+    "z": -494.0
+   },
+   "flowIndex": 0.17,
+   "vehicles": 2,
+   "stopped": 0,
+   "lanes": 4,
+   "speedRatio": 0.8,
+   "vehiclesPerLaneKm": 4.5
+  },
+  {
+   "id": "1212235:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": -4416.0,
+    "z": -383.0
+   },
+   "flowIndex": 0.17,
+   "vehicles": 2,
+   "stopped": 0,
+   "lanes": 4,
+   "speedRatio": 0.09,
+   "vehiclesPerLaneKm": 4.4
+  },
+  {
+   "id": "1211985:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": -4479.0,
+    "z": -431.0
+   },
+   "flowIndex": 0.17,
+   "vehicles": 0,
+   "stopped": 0,
+   "lanes": 32,
+   "speedRatio": 1.0,
+   "vehiclesPerLaneKm": 0.0
+  },
+  {
+   "id": "1213018:3",
+   "prefab": "XL Road Divided",
+   "at": {
+    "x": -4509.0,
+    "z": -652.0
+   },
+   "flowIndex": 0.18,
+   "vehicles": 2,
+   "stopped": 0,
+   "lanes": 12,
+   "speedRatio": 0.5,
+   "vehiclesPerLaneKm": 1.5
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+[
+ {
+  "key": "icon:Garbage Notification",
+  "text": "59 buildings/roads show 'Garbage Notification'",
+  "count": 59,
+  "where": [
+   {
+    "x": 1486.0,
+    "z": -2132.0
+   },
+   {
+    "x": -169.0,
+    "z": -2810.0
+   },
+   {
+    "x": 1478.0,
+    "z": -3212.0
+   },
+   {
+    "x": -228.0,
+    "z": -4096.0
+   },
+   {
+    "x": 1499.0,
+    "z": -2542.0
+   }
+  ],
+  "impact": 20.5
+ },
+ {
+  "key": "chirper:pollution",
+  "text": "16 chirps complain about pollution in the last 2 days, most around (-178,-3454). Fix: polluters downwind and away from homes (world_wind), filters/policies, trees; check water intake vs sewage outlet",
+  "count": 16,
+  "where": [
+   {
+    "x": -178.0,
+    "z": -3454.0,
+    "chirps": 5
+   },
+   {
+    "x": 192.0,
+    "z": -2186.0,
+    "chirps": 2
+   },
+   {
+    "x": 1076.0,
+    "z": -2870.0,
+    "chirps": 2
+   }
+  ],
+  "service": null,
+  "impact": 8.5
+ },
+ {
+  "key": "chirper:housing",
+  "text": "16 chirps complain about housing in the last 2 days, most around (288,-2474). Fix: zone more residential where demand is (zone_road), mixed densities",
+  "count": 16,
+  "where": [
+   {
+    "x": 288.0,
+    "z": -2474.0,
+    "chirps": 2
+   },
+   {
+    "x": -4464.0,
+    "z": -457.0,
+    "chirps": 2
+   },
+   {
+    "x": 302.0,
+    "z": -3904.0,
+    "chirps": 2
+   }
+  ],
+  "service": null,
+  "impact": 8.5
+ },
+ {
+  "key": "chirper:cycling",
+  "text": "15 chirps complain about cycling in the last 2 days, most around (517,-2898). Fix: bike lanes on busy local roads (POST /build/net/replace to a bike-lane variant) or bike paths, bike parking near shops",
+  "count": 15,
+  "where": [
+   {
+    "x": 516.0,
+    "z": -2898.0,
+    "chirps": 2
+   },
+   {
+    "x": 762.0,
+    "z": -2058.0,
+    "chirps": 2
+   },
+   {
+    "x": -102.0,
+    "z": -2986.0,
+    "chirps": 2
+   }
+  ],
+  "service": null,
+  "impact": 8.3
+ },
+ {
+  "key": "icon:Noise Pollution",
+  "text": "14 buildings/roads show 'Noise Pollution'",
+  "count": 14,
+  "where": [
+   {
+    "x": 764.0,
+    "z": -452.0
+   },
+   {
+    "x": 880.0,
+    "z": -712.0
+   },
+   {
+    "x": 1470.0,
+    "z": -1044.0
+   },
+   {
+    "x": 1518.0,
+    "z": -980.0
+   },
+   {
+    "x": 1376.0,
+    "z": -1044.0
+   }
+  ],
+  "impact": 8.1
+ },
+ {
+  "key": "icon:No Inputs",
+  "text": "49 buildings/roads show 'No Inputs'",
+  "count": 49,
+  "where": [
+   {
+    "x": 1844.0,
+    "z": -612.0
+   },
+   {
+    "x": 2218.0,
+    "z": -112.0
+   },
+   {
+    "x": 1330.0,
+    "z": -652.0
+   },
+   {
+    "x": 1684.0,
+    "z": -136.0
+   },
+   {
+    "x": 1620.0,
+    "z": -268.0
+   }
+  ],
+  "impact": 7.8
+ },
+ {
+  "key": "undistricted",
+  "text": "719 zoned cells are not in any district",
+  "count": 719,
+  "where": [
+   {
+    "x": 1076.0,
+    "z": -2774.0,
+    "cells": 168
+   },
+   {
+    "x": -285.0,
+    "z": -4054.0,
+    "cells": 85
+   },
+   {
+    "x": 1258.0,
+    "z": -2774.0,
+    "cells": 48
+   },
+   {
+    "x": 727.0,
+    "z": -4373.0,
+    "cells": 48
+   },
+   {
+    "x": 895.0,
+    "z": -3787.0,
+    "cells": 46
+   }
+  ],
+  "impact": 6.6
+ },
+ {
+  "key": "chirper:electricity",
+  "text": "8 chirps complain about electricity in the last 2 days (city-wide). Fix: more own power generation / batteries (imports are expensive), check the grid reaches everyone",
+  "count": 8,
+  "where": [],
+  "service": null,
+  "impact": 6.6
+ },
+ {
+  "key": "chirper:noise",
+  "text": "8 chirps complain about noise in the last 2 days, most around (634,-898). Fix: keep noisy industry/highways/airports away from homes: trees, sound barriers, a park in between, or rezone the edge",
+  "count": 8,
+  "where": [
+   {
+    "x": 634.0,
+    "z": -898.0,
+    "chirps": 2
+   }
+  ],
+  "service": null,
+  "impact": 6.6
+ },
+ {
+  "key": "icon:No Customers",
+  "text": "21 buildings/roads show 'No Customers'",
+  "count": 21,
+  "where": [
+   {
+    "x": -4263.0,
+    "z": -731.0
+   },
+   {
+    "x": -4747.0,
+    "z": -2057.0
+   },
+   {
+    "x": -4378.0,
+    "z": -590.0
+   },
+   {
+    "x": -4660.0,
+    "z": -2069.0
+   },
+   {
+    "x": 536.0,
+    "z": 692.0
+   }
+  ],
+  "impact": 6.2
+ },
+ {
+  "key": "noise-homes:industry",
+  "text": "7 homes suffer noise from industry nearby (noise up to 6298): put an office or commercial buffer (2-3 cell rows) between the homes and the industry, or move the residential edge; trees help a little",
+  "count": 7,
+  "where": [
+   {
+    "x": 1465.0,
+    "z": -1049.0,
+    "homes": 7,
+    "noise": 6298,
+    "source": "IndustrialManufacturing01_L3_5x6",
+    "sourceAt": {
+     "x": 1624.0,
+     "z": -900.0
+    }
+   }
+  ],
+  "impact": 6.2
+ },
+ {
+  "key": "chirper:traffic",
+  "text": "7 chirps complain about traffic in the last 2 days, most around (264,-3848). Fix: traffic loop: POST /traffic/fix at the spot (controls, capacity, bypass)",
+  "count": 7,
+  "where": [
+   {
+    "x": 264.0,
+    "z": -3848.0,
+    "chirps": 2
+   }
+  ],
+  "service": null,
+  "impact": 6.2
+ },
+ {
+  "key": "icon:Hearse Notification",
+  "text": "314 buildings/roads show 'Hearse Notification'",
+  "count": 314,
+  "where": [
+   {
+    "x": -209.0,
+    "z": -3336.0
+   },
+   {
+    "x": -233.0,
+    "z": -3880.0
+   },
+   {
+    "x": 536.0,
+    "z": 692.0
+   },
+   {
+    "x": 288.0,
+    "z": -3928.0
+   },
+   {
+    "x": -233.0,
+    "z": -3592.0
+   }
+  ],
+  "impact": 5.8
+ },
+ {
+  "key": "chirper:jobs",
+  "text": "5 chirps complain about jobs in the last 2 days, most around (-157,-2866). Fix: balance jobs and education: zone/grow employers for the missing education level, or more schools",
+  "count": 5,
+  "where": [
+   {
+    "x": -157.0,
+    "z": -2866.0,
+    "chirps": 2
+   }
+  ],
+  "service": null,
+  "impact": 5.4
+ },
+ {
+  "key": "highway-approaches",
+  "count": 1,
+  "text": "1 highway approach(es) into the city are jammed (worst: 1435 m queue (-2958,-782), 6916 m in from the map edge: a lane drop (Highway Oneway - 3 lanes -> Highway Oneway - 2 lanes)); POST /traffic/fix hotspot=hw-870039:3 (lanes at the entry, lights behind the exit, extra ramp, idle connection)",
+  "where": [
+   {
+    "id": "hw-870039:3",
+    "x": -2958.0,
+    "z": -782.0,
+    "severity": 175.9,
+    "queueM": 1435.0,
+    "starts": "(-2958,-782), 6916 m in from the map edge: a lane drop (Highway Oneway - 3 lanes -> Highway Oneway - 2 lanes)"
+   }
+  ],
+  "impact": 4.2
+ },
+ {
+  "key": "stops-unused",
+  "text": "8 transit stops are not on any line",
+  "count": 8,
+  "where": [
+   {
+    "id": "718480:3",
+    "prefab": "Integrated Passenger Airplane Stop"
+   },
+   {
+    "id": "718481:3",
+    "prefab": "Integrated Passenger Airplane Stop"
+   },
+   {
+    "id": "718482:3",
+    "prefab": "Integrated Passenger Airplane Stop"
+   },
+   {
+    "id": "718483:3",
+    "prefab": "Integrated Passenger Airplane Stop"
+   },
+   {
+    "id": "962651:3",
+    "prefab": "Integrated Subway Stop - Middle"
+   },
+   {
+    "id": "962656:3",
+    "prefab": "Integrated Subway Stop - Middle"
+   },
+   {
+    "id": "984453:3",
+    "prefab": "NA_TramStop01"
+   },
+   {
+    "id": "984457:3",
+    "prefab": "NA_TramStop01"
+   }
+  ],
+  "impact": 2.2
+ },
+ {
+  "key": "icon:Track Not Connected",
+  "text": "4 buildings/roads show 'Track Not Connected'",
+  "count": 4,
+  "where": [
+   {
+    "x": 699.0,
+    "z": -3398.0
+   },
+   {
+    "x": 699.0,
+    "z": -3302.0
+   },
+   {
+    "x": 699.0,
+    "z": -3401.0
+   },
+   {
+    "x": 699.0,
+    "z": -3306.0
+   }
+  ],
+  "impact": 1.6
+ },
+ {
+  "key": "icon:Abandoned Collapsed",
+  "text": "3 buildings/roads show 'Abandoned Collapsed'",
+  "count": 3,
+  "where": [
+   {
+    "x": -61.0,
+    "z": -2426.0
+   },
+   {
+    "x": 727.0,
+    "z": -4373.0
+   },
+   {
+    "x": 1924.0,
+    "z": -804.0
+   }
+  ],
+  "impact": 1.4
+ }
+]

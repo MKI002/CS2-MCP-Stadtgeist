@@ -1,0 +1,126 @@
+{
+ "vehicles": 152,
+ "delayIndex": 0.932,
+ "stoppedShare": 0.724,
+ "vehiclesWaitingAtJunctions": 10,
+ "queuedBehind": {
+  "Continuing": 118
+ },
+ "bottlenecks": 3,
+ "accidents": 0,
+ "flowIndex": 0.395,
+ "worstSegments": [
+  {
+   "id": "1137812:3",
+   "prefab": "Highway Oneway - 3 lanes",
+   "at": {
+    "x": -4626.0,
+    "z": -1236.0
+   },
+   "flowIndex": 0.02,
+   "vehicles": 3,
+   "stopped": 2,
+   "lanes": 3,
+   "speedRatio": 0.06,
+   "vehiclesPerLaneKm": 24.2
+  },
+  {
+   "id": "870153:3",
+   "prefab": "Highway Oneway - 3 lanes",
+   "at": {
+    "x": -4518.0,
+    "z": -1253.0
+   },
+   "flowIndex": 0.02,
+   "vehicles": 24,
+   "stopped": 23,
+   "lanes": 3,
+   "speedRatio": 0.0,
+   "vehiclesPerLaneKm": 141.6
+  },
+  {
+   "id": "1137801:3",
+   "prefab": "Highway Oneway - 3 lanes",
+   "at": {
+    "x": -4576.0,
+    "z": -1245.0
+   },
+   "flowIndex": 0.02,
+   "vehicles": 9,
+   "stopped": 1,
+   "lanes": 3,
+   "speedRatio": 0.02,
+   "vehiclesPerLaneKm": 49.5
+  },
+  {
+   "id": "870152:3",
+   "prefab": "Highway Oneway - 3 lanes",
+   "at": {
+    "x": -4462.0,
+    "z": -1260.0
+   },
+   "flowIndex": 0.03,
+   "vehicles": 22,
+   "stopped": 22,
+   "lanes": 3,
+   "speedRatio": 0.0,
+   "vehiclesPerLaneKm": 129.8
+  },
+  {
+   "id": "870240:3",
+   "prefab": "Highway Oneway - 3 lanes",
+   "at": {
+    "x": -4405.0,
+    "z": -1268.0
+   },
+   "flowIndex": 0.03,
+   "vehicles": 22,
+   "stopped": 19,
+   "lanes": 3,
+   "speedRatio": 0.01,
+   "vehiclesPerLaneKm": 126.9
+  },
+  {
+   "id": "870242:3",
+   "prefab": "Highway Oneway - 3 lanes",
+   "at": {
+    "x": -4348.0,
+    "z": -1276.0
+   },
+   "flowIndex": 0.04,
+   "vehicles": 20,
+   "stopped": 20,
+   "lanes": 3,
+   "speedRatio": 0.0,
+   "vehiclesPerLaneKm": 115.4
+  },
+  {
+   "id": "1211956:3",
+   "prefab": "XL Road Divided",
+   "at": {
+    "x": -4647.0,
+    "z": -1243.0
+   },
+   "flowIndex": 0.05,
+   "vehicles": 2,
+   "stopped": 2,
+   "lanes": 8,
+   "speedRatio": 0.0,
+   "vehiclesPerLaneKm": 9.9
+  },
+  {
+   "id": "870241:3",
+   "prefab": "Highway Oneway - 3 lanes",
+   "at": {
+    "x": -4291.0,
+    "z": -1284.0
+   },
+   "flowIndex": 0.07,
+   "vehicles": 12,
+   "stopped": 10,
+   "lanes": 3,
+   "speedRatio": 0.04,
+   "vehiclesPerLaneKm": 69.2
+  }
+ ]
+}

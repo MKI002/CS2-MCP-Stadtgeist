@@ -1,0 +1,22 @@
+# Camera / UI / tool activation notes (from decompiled game; line numbers in /home/claude/gamesrc/Game/Game)
+- ToolSystem: activeTool setter -> EventToolChanged; ActivatePrefabTool(prefab) tries tools' TrySetPrefab. selected (Entity) -> SelectedInfoUISystem opens info panel. infoview property -> SetInfoview.
+- Tool IDs: "Default Tool","Net Tool","Zone Tool","Object Tool","Area Tool","Route Tool","Bulldoze Tool","Terrain Tool","Upgrade Tool","Water Tool","Selection Tool".
+- Modes: NetToolSystem.Mode {Straight,SimpleCurve,ComplexCurve,Continuous,Grid,Replace,Point}; ObjectToolSystem.Mode {Create,Upgrade,Move,Brush,Stamp,Line,Curve}; ZoneToolSystem.Mode {FloodFill,Marquee,Paint}; AreaToolSystem.Mode {Edit,Generate}.
+- ToolbarUISystem private SelectAsset(Entity assetEntity, bool updateTool=true) (UI/InGame/ToolbarUISystem.cs:1204) = same as clicking asset in UI (activates tool + updates menu/category/asset bindings). ClearAssetSelection() public. Area tool prefabs skipped by auto-sync.
+- ToolUISystem private SelectToolMode(int) (~362) sets mode + updates binding; public SelectTool(ToolBaseSystem) 341.
+- InfoviewsUISystem.SetActiveInfoview(Entity) public 596; infoview prefabs via PrefabSystem.TryGetPrefab(new PrefabID("InfoviewPrefab", name)).
+- GamePanelUISystem: ShowPanel<T>(int tab) / ShowPanel(string fullTypeName) / ClosePanel / TogglePanel. Panels: Game.UI.InGame.EconomyPanel(Budget0,Loan,Taxation,Services,Production), ProgressionPanel(Development0,Milestones,Achievements), CityInfoPanel(Demand0,CityPolicies), StatisticsPanel, TransportationOverviewPanel, InfoviewMenu, ChirperPanel, PhotoModePanel... Opening non-InfoviewMenu panel resets tool to default + clears asset selection; center panels block Tool input.
+- SelectedInfoUISystem.SetSelection(Entity) public 503; StartFollowing 368; static TryGetPosition(entity, EM, ref int idx, out Entity loc, out float3 pos, out Bounds3 b, out quaternion rot, reinterpolate:true) 625 (interpolated vehicle transforms).
+- DevTreeUISystem trigger devTree.purchaseNode(Entity) line 290.
+## Cameras (Rendering/CameraUpdateSystem.cs)
+- gamePlayController (CameraController), cinematicCameraController, orbitCameraController; activeCameraController setter switches. Pattern: cine.TryMatchPosition(cam.activeCameraController); cam.activeCameraController = cine.
+- Director should run UpdateBefore<Director, CameraUpdateSystem>(PreCulling).
+- CameraController: pivot, angle(float2 x=yaw,y=pitch), zoom (10..10000), rotation Vector3(pitch,yaw,0). inputEnabled unused; input read if m_CameraMap.enabled. Clamps tilt via MinTiltZoomCurve, pivot y snaps to terrain.
+- CinematicCameraController: position, rotation(Euler pitch,yaw,0), fov, dutch, collisionsEnabled, inputEnabled; scripted: inputEnabled=false; collisionsEnabled=false; set position/rotation/fov; SnapToTarget() each frame (BenchmarkUISystem 924-932). CinemachineRestrictToTerrain keeps >= terrain+1m.
+- Photo mode: PhotoModeUISystem.Activate(bool). PhotoModeRenderSystem.Enable(true); photoModeProperties["DepthOfField.focusDistance"].setValue(d) etc (log keys at runtime).
+- Hide UI: GameManager.instance.userInterface.view.enabled=false; RenderingSystem.hideOverlay=true (world icons).
+- Time of day visual: PlanetarySystem.overrideTime=true; time=18.5f. Weather: ClimateSystem.precipitation/cloudiness/... .overrideValue.
+- CinematicCameraSequence: AddCameraTransform(t,pos,rot), AddModifierKey(id,t,val), Refresh(t, props, ctrl).
+- Follow: orbit.followedEntity = car; orbit.TryMatchPosition(active); active=orbit; orbit.mode=PhotoMode -> chase cam. Follow logic needs orbit.inputEnabled TRUE.
+- Screenshot: PhotoModeUISystem private TakeScreenshot(); ScreenCaptureHelper.
+- SimulationSystem.selectedSpeed (0 pause; up to 8). TimeUISystem pauses sim when window loses focus (AppState.Constrained)!

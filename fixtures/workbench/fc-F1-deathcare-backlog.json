@@ -1,0 +1,85 @@
+{
+ "Name": "failure-cases F1: hearse backlog grows 50-fold; two crematoria for ~200 000 residents, the west quarter 4-5 km away",
+ "Snapshot": {
+  "Problem": {
+   "Id": "services:deathcare-backlog:west",
+   "Kind": "service",
+   "ServiceKind": "deathcare",
+   "ServiceId": "cr1",
+   "X": -4393,
+   "Z": -523,
+   "Radius": 1500,
+   "Severity": 85
+  },
+  "Services": [
+   {
+    "Id": "cr1",
+    "Kind": "deathcare",
+    "Prefab": "Crematorium",
+    "X": 240,
+    "Z": -2138,
+    "Capacity": 15,
+    "Usage": 15,
+    "Backlog": 30,
+    "Cost": 180000,
+    "Budget": 100,
+    "Upgrades": [
+     {
+      "Prefab": "Crematorium Extension",
+      "Adds": 5,
+      "Cost": 60000,
+      "NeedsLand": false
+     }
+    ]
+   },
+   {
+    "Id": "cr2",
+    "Kind": "deathcare",
+    "Prefab": "Crematorium",
+    "X": 251,
+    "Z": -4304,
+    "Capacity": 15,
+    "Usage": 15,
+    "Backlog": 22,
+    "Cost": 180000,
+    "Budget": 100,
+    "Upgrades": []
+   }
+  ],
+  "Demand": [
+   {
+    "Kind": "deathcare",
+    "X": -4393,
+    "Z": -523,
+    "Amount": 20
+   },
+   {
+    "Kind": "deathcare",
+    "X": 300,
+    "Z": -2000,
+    "Amount": 15
+   },
+   {
+    "Kind": "deathcare",
+    "X": -2500,
+    "Z": -1500,
+    "Amount": 12
+   }
+  ],
+  "Money": 113000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 2,
+    "Generator": "service-second",
+    "TitleContains": "near (-"
+   },
+   {
+    "Rung": 2,
+    "Generator": "service-expand"
+   }
+  ],
+  "Current": 2
+ }
+}

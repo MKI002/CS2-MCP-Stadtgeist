@@ -1,0 +1,9 @@
+mod/bin/
+**/obj/
+**/bin/
+mcp/node_modules/
+mcp/dist/
+dist/
+*.zip
+.game-lock
+mod/lib/

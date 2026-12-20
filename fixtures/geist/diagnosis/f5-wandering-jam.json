@@ -1,0 +1,1559 @@
+{
+ "description": "F5: hotspots appear one after another within 250 m along one road; the board must keep one corridor problem.",
+ "goal": {
+  "text": "250k residents as fast as possible, stable income, happiness at least 4/5",
+  "population": 250000,
+  "speed": "asap",
+  "bounds": {
+   "minHappiness": 4,
+   "moneyStable": true,
+   "minMoney": 0
+  }
+ },
+ "frames": [
+  {
+   "hour": 15.5,
+   "gameTime": "2028-01-10 15:30",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 3,
+     "counts": {
+      "Traffic Bottleneck Notification": 3
+     },
+     "items": [
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 1047.4,
+        "y": 50.0,
+        "z": -2054.5
+       },
+       "target": "81341:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 998.3,
+        "y": 50.0,
+        "z": -2071.4
+       },
+       "target": "13989:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 1044.6,
+        "y": 50.0,
+        "z": -2055.9
+       },
+       "target": "70315:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-584069",
+       "kind": "local",
+       "at": {
+        "x": 1019,
+        "z": -2077
+       },
+       "radius": 160,
+       "impact": 488,
+       "qualifies": true,
+       "why": [
+        "1300 vehicles/h through it",
+        "500 m queue, 35 cars stopped, speed 25% of the limit"
+       ],
+       "volumePerHour": 1300,
+       "severity": 110,
+       "chirperComplaints": 0,
+       "vehicles": 70,
+       "stopped": 35,
+       "speedRatio": 0.25,
+       "lengthM": 500,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  },
+  {
+   "hour": 16,
+   "gameTime": "2028-01-10 16:00",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 3,
+     "counts": {
+      "Traffic Bottleneck Notification": 3
+     },
+     "items": [
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 996.4,
+        "y": 50.0,
+        "z": -2101.7
+       },
+       "target": "37943:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 992.7,
+        "y": 50.0,
+        "z": -2056.7
+       },
+       "target": "1567:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 1056.9,
+        "y": 50.0,
+        "z": -2109.1
+       },
+       "target": "29051:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-584069",
+       "kind": "local",
+       "at": {
+        "x": 1019,
+        "z": -2077
+       },
+       "radius": 160,
+       "impact": 488,
+       "qualifies": true,
+       "why": [
+        "1300 vehicles/h through it",
+        "500 m queue, 35 cars stopped, speed 25% of the limit"
+       ],
+       "volumePerHour": 1300,
+       "severity": 110,
+       "chirperComplaints": 0,
+       "vehicles": 70,
+       "stopped": 35,
+       "speedRatio": 0.25,
+       "lengthM": 500,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  },
+  {
+   "hour": 16.5,
+   "gameTime": "2028-01-10 16:30",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 3,
+     "counts": {
+      "Traffic Bottleneck Notification": 3
+     },
+     "items": [
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 937.6,
+        "y": 50.0,
+        "z": -1893.9
+       },
+       "target": "63221:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 893.3,
+        "y": 50.0,
+        "z": -1914.8
+       },
+       "target": "58627:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 917.9,
+        "y": 50.0,
+        "z": -1953.4
+       },
+       "target": "47507:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-574154",
+       "kind": "local",
+       "at": {
+        "x": 904,
+        "z": -1922
+       },
+       "radius": 160,
+       "impact": 468,
+       "qualifies": true,
+       "why": [
+        "1200 vehicles/h through it",
+        "520 m queue, 38 cars stopped, speed 25% of the limit"
+       ],
+       "volumePerHour": 1200,
+       "severity": 120,
+       "chirperComplaints": 0,
+       "vehicles": 76,
+       "stopped": 38,
+       "speedRatio": 0.25,
+       "lengthM": 520,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  },
+  {
+   "hour": 17,
+   "gameTime": "2028-01-10 17:00",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 3,
+     "counts": {
+      "Traffic Bottleneck Notification": 3
+     },
+     "items": [
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 942.5,
+        "y": 50.0,
+        "z": -1928.1
+       },
+       "target": "68403:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 882.2,
+        "y": 50.0,
+        "z": -1953.0
+       },
+       "target": "42193:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 873.9,
+        "y": 50.0,
+        "z": -1953.2
+       },
+       "target": "18814:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-574154",
+       "kind": "local",
+       "at": {
+        "x": 904,
+        "z": -1922
+       },
+       "radius": 160,
+       "impact": 468,
+       "qualifies": true,
+       "why": [
+        "1200 vehicles/h through it",
+        "520 m queue, 38 cars stopped, speed 25% of the limit"
+       ],
+       "volumePerHour": 1200,
+       "severity": 120,
+       "chirperComplaints": 0,
+       "vehicles": 76,
+       "stopped": 38,
+       "speedRatio": 0.25,
+       "lengthM": 520,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  },
+  {
+   "hour": 17.5,
+   "gameTime": "2028-01-10 17:30",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 3,
+     "counts": {
+      "Traffic Bottleneck Notification": 3
+     },
+     "items": [
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 959.7,
+        "y": 50.0,
+        "z": -2011.1
+       },
+       "target": "38784:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 964.6,
+        "y": 50.0,
+        "z": -2036.8
+       },
+       "target": "44006:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Traffic Bottleneck Notification",
+       "priority": "Warning",
+       "at": {
+        "x": 959.5,
+        "y": 50.0,
+        "z": -2009.2
+       },
+       "target": "60892:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-574154",
+       "kind": "local",
+       "at": {
+        "x": 904,
+        "z": -1922
+       },
+       "radius": 160,
+       "impact": 468,
+       "qualifies": true,
+       "why": [
+        "1200 vehicles/h through it",
+        "520 m queue, 38 cars stopped, speed 25% of the limit"
+       ],
+       "volumePerHour": 1200,
+       "severity": 120,
+       "chirperComplaints": 0,
+       "vehicles": 76,
+       "stopped": 38,
+       "speedRatio": 0.25,
+       "lengthM": 520,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      },
+      {
+       "id": "hs-574185",
+       "kind": "local",
+       "at": {
+        "x": 960,
+        "z": -2000
+       },
+       "radius": 160,
+       "impact": 308,
+       "qualifies": true,
+       "why": [
+        "1100 vehicles/h through it",
+        "400 m queue, 30 cars stopped, speed 30% of the limit"
+       ],
+       "volumePerHour": 1100,
+       "severity": 90,
+       "chirperComplaints": 0,
+       "vehicles": 60,
+       "stopped": 30,
+       "speedRatio": 0.3,
+       "lengthM": 400,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

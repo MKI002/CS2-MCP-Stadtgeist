@@ -1,0 +1,30 @@
+{
+ "captured": "2026-11-08T11:02:32",
+ "city": "Grantley Labor",
+ "gameTime": "2028-01-11 08:19",
+ "population": 200600,
+ "files": {
+  "city": "GET /city",
+  "audit": "GET /audit",
+  "traffic_hotspots": "GET /traffic/hotspots",
+  "plan_service_review": "GET /plan/service/review",
+  "city_notifications": "GET /city/notifications {'limit': 200}",
+  "city_happiness": "GET /city/happiness",
+  "city_budget": "GET /city/budget",
+  "city_demand": "GET /city/demand",
+  "city_labor": "GET /city/labor",
+  "traffic_1": "GET /traffic {'x': -108.0, 'z': -1656.0, 'radius': 514.0} at hotspot hs-1156950:3",
+  "traffic_2": "GET /traffic {'x': -4532.0, 'z': -698.0, 'radius': 300} at hotspot hs-1207895:3",
+  "traffic_3": "GET /traffic {'x': 956.0, 'z': -1966.0, 'radius': 313.0} at hotspot hs-1156952:3",
+  "traffic_4": "GET /traffic {'x': 413.0, 'z': -1548.0, 'radius': 300} at hotspot hs-872654:3",
+  "traffic_5": "GET /traffic {'x': -4483.0, 'z': -1257.0, 'radius': 300} at hotspot hs-1137340:3",
+  "world_scan_1": "GET /world/scan {'x': -108.0, 'z': -1656.0, 'radius': 400} (hotspot hs-1156950:3)",
+  "world_scan_2": "GET /world/scan {'x': -4532.0, 'z': -698.0, 'radius': 400} (hotspot hs-1207895:3)",
+  "world_scan_3": "GET /world/scan {'x': 956.0, 'z': -1966.0, 'radius': 400} (hotspot hs-1156952:3)",
+  "world_scan_4": "GET /world/scan {'x': 413.0, 'z': -1548.0, 'radius': 400} (hotspot hs-872654:3)",
+  "world_scan_5": "GET /world/scan {'x': -4483.0, 'z': -1257.0, 'radius': 400} (hotspot hs-1137340:3)",
+  "world_scan_6": "GET /world/scan {'x': -209.0, 'z': -3336.0, 'radius': 400} (icon:Hearse Notification)",
+  "world_scan_7": "GET /world/scan {'x': 1486.0, 'z': -2132.0, 'radius': 400} (icon:Garbage Notification)",
+  "world_scan_8": "GET /world/scan {'x': 1844.0, 'z': -612.0, 'radius': 400} (icon:No Inputs)"
+ }
+}

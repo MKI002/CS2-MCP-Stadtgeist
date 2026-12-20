@@ -1,0 +1,350 @@
+{
+ "Name": "failure-cases F5: the jam wanders between five junctions of one corridor; most cars pass straight through",
+ "Snapshot": {
+  "Problem": {
+   "Id": "traffic:corridor:900,-2000",
+   "Kind": "traffic",
+   "X": 900,
+   "Z": -2000,
+   "Radius": 350,
+   "Severity": 120,
+   "Segs": [
+    "c0-c1",
+    "c1-c2",
+    "c2-c3",
+    "c3-c4"
+   ],
+   "Nodes": [
+    "c1",
+    "c2",
+    "c3"
+   ]
+  },
+  "Nodes": [
+   {
+    "Id": "w",
+    "X": 300,
+    "Z": -2000,
+    "Control": "none"
+   },
+   {
+    "Id": "c0",
+    "X": 600,
+    "Z": -2000,
+    "Control": "Traffic Lights"
+   },
+   {
+    "Id": "c1",
+    "X": 750,
+    "Z": -2000,
+    "Control": "Traffic Lights"
+   },
+   {
+    "Id": "c2",
+    "X": 900,
+    "Z": -2000,
+    "Control": "Traffic Lights"
+   },
+   {
+    "Id": "c3",
+    "X": 1050,
+    "Z": -2000,
+    "Control": "Traffic Lights"
+   },
+   {
+    "Id": "c4",
+    "X": 1200,
+    "Z": -2000,
+    "Control": "Traffic Lights"
+   },
+   {
+    "Id": "e",
+    "X": 1500,
+    "Z": -2000,
+    "Control": "none"
+   },
+   {
+    "Id": "sw",
+    "X": 300,
+    "Z": -2600,
+    "Control": "none"
+   },
+   {
+    "Id": "se",
+    "X": 1500,
+    "Z": -2600,
+    "Control": "none"
+   },
+   {
+    "Id": "n1",
+    "X": 750,
+    "Z": -1700,
+    "Control": "none"
+   },
+   {
+    "Id": "n3",
+    "X": 1050,
+    "Z": -1700,
+    "Control": "none"
+   },
+   {
+    "Id": "s1",
+    "X": 750,
+    "Z": -2300,
+    "Control": "none"
+   },
+   {
+    "Id": "s3",
+    "X": 1050,
+    "Z": -2300,
+    "Control": "none"
+   }
+  ],
+  "Segs": [
+   {
+    "Id": "sw-w",
+    "A": "sw",
+    "B": "w",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 600,
+    "Flow": 900,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "w-c0",
+    "A": "w",
+    "B": "c0",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 300,
+    "Flow": 1700,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "c0-c1",
+    "A": "c0",
+    "B": "c1",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 150,
+    "Flow": 1800,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "c1-c2",
+    "A": "c1",
+    "B": "c2",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 150,
+    "Flow": 1900,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "c2-c3",
+    "A": "c2",
+    "B": "c3",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 150,
+    "Flow": 1900,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "c3-c4",
+    "A": "c3",
+    "B": "c4",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 150,
+    "Flow": 1800,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "c4-e",
+    "A": "c4",
+    "B": "e",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 300,
+    "Flow": 1600,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.26
+   },
+   {
+    "Id": "e-se",
+    "A": "e",
+    "B": "se",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 600,
+    "Flow": 900,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0,
+    "Jobs": 800
+   },
+   {
+    "Id": "c1-n1",
+    "A": "c1",
+    "B": "n1",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 300,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0,
+    "Homes": 30
+   },
+   {
+    "Id": "c3-n3",
+    "A": "c3",
+    "B": "n3",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 300,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0,
+    "Homes": 30
+   },
+   {
+    "Id": "c1-s1",
+    "A": "c1",
+    "B": "s1",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 200,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0,
+    "Homes": 20
+   },
+   {
+    "Id": "c3-s3",
+    "A": "c3",
+    "B": "s3",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 200,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0,
+    "Homes": 20
+   },
+   {
+    "Id": "s1-s3",
+    "A": "s1",
+    "B": "s3",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 250,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0,
+    "Homes": 24
+   }
+  ],
+  "Routes": [
+   {
+    "Id": "s-se",
+    "Segs": [
+     "sw-w",
+     "w-c0",
+     "c0-c1",
+     "c1-c2",
+     "c2-c3",
+     "c3-c4",
+     "c4-e",
+     "e-se"
+    ],
+    "Vph": 900,
+    "FromArea": "South estates",
+    "ToArea": "South-east industry",
+    "FromX": 300,
+    "FromZ": -2600,
+    "ToX": 1500,
+    "ToZ": -2600
+   },
+   {
+    "Id": "w-e",
+    "Segs": [
+     "w-c0",
+     "c0-c1",
+     "c1-c2",
+     "c2-c3",
+     "c3-c4",
+     "c4-e"
+    ],
+    "Vph": 700,
+    "FromArea": "West",
+    "ToArea": "East",
+    "FromX": 300,
+    "FromZ": -2000,
+    "ToX": 1500,
+    "ToZ": -2000
+   },
+   {
+    "Id": "cut",
+    "Segs": [
+     "c1-s1",
+     "s1-s3",
+     "c3-s3"
+    ],
+    "Vph": 250,
+    "FromArea": "Corridor",
+    "ToArea": "Corridor",
+    "FromX": 750,
+    "FromZ": -2000,
+    "ToX": 1050,
+    "ToZ": -2000
+   }
+  ],
+  "Money": 113000000,
+  "History": [
+   {
+    "Signature": "junction-redesign:set All-way Stop at junction c2 (900,-2000)",
+    "Result": "no-effect",
+    "X": 900,
+    "Z": -2000,
+    "SeverityAt": 118,
+    "Time": "2026-11-08T08:00:00"
+   }
+  ]
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 3,
+    "Generator": "source-link"
+   },
+   {
+    "Rung": 4,
+    "Generator": "hierarchy"
+   },
+   {
+    "Rung": 5
+   }
+  ],
+  "Current": 3
+ }
+}

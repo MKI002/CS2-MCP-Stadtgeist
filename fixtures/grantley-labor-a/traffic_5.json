@@ -1,0 +1,126 @@
+{
+ "vehicles": 37,
+ "delayIndex": 0.546,
+ "stoppedShare": 0.108,
+ "vehiclesWaitingAtJunctions": 0,
+ "queuedBehind": {
+  "Continuing": 12
+ },
+ "bottlenecks": 0,
+ "accidents": 0,
+ "flowIndex": 0.48,
+ "worstSegments": [
+  {
+   "id": "1137758:3",
+   "prefab": "Highway Oneway - 3 lanes",
+   "at": {
+    "x": -3805.0,
+    "z": -55.0
+   },
+   "flowIndex": 0.02,
+   "vehicles": 1,
+   "stopped": 0,
+   "lanes": 6,
+   "speedRatio": 0.73,
+   "vehiclesPerLaneKm": 1.2
+  },
+  {
+   "id": "870288:3",
+   "prefab": "Highway Oneway - 3 lanes",
+   "at": {
+    "x": -3786.0,
+    "z": 83.0
+   },
+   "flowIndex": 0.02,
+   "vehicles": 8,
+   "stopped": 3,
+   "lanes": 6,
+   "speedRatio": 0.03,
+   "vehiclesPerLaneKm": 9.6
+  },
+  {
+   "id": "1137802:3",
+   "prefab": "Highway Oneway - 3 lanes",
+   "at": {
+    "x": -3827.0,
+    "z": -216.0
+   },
+   "flowIndex": 0.03,
+   "vehicles": 0,
+   "stopped": 0,
+   "lanes": 6,
+   "speedRatio": 1.0,
+   "vehiclesPerLaneKm": 0.0
+  },
+  {
+   "id": "1137774:3",
+   "prefab": "Highway Oneway - 3 lanes",
+   "at": {
+    "x": -3853.0,
+    "z": -401.0
+   },
+   "flowIndex": 0.07,
+   "vehicles": 3,
+   "stopped": 0,
+   "lanes": 6,
+   "speedRatio": 0.5,
+   "vehiclesPerLaneKm": 2.7
+  },
+  {
+   "id": "1212050:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": -4133.0,
+    "z": -365.0
+   },
+   "flowIndex": 0.18,
+   "vehicles": 0,
+   "stopped": 0,
+   "lanes": 20,
+   "speedRatio": 1.0,
+   "vehiclesPerLaneKm": 0.0
+  },
+  {
+   "id": "1211927:3",
+   "prefab": "XL Road Divided",
+   "at": {
+    "x": -3721.0,
+    "z": 144.0
+   },
+   "flowIndex": 0.18,
+   "vehicles": 0,
+   "stopped": 0,
+   "lanes": 8,
+   "speedRatio": 1.0,
+   "vehiclesPerLaneKm": 0.0
+  },
+  {
+   "id": "1212427:3",
+   "prefab": "XL Road Divided",
+   "at": {
+    "x": -4117.0,
+    "z": -254.0
+   },
+   "flowIndex": 0.19,
+   "vehicles": 3,
+   "stopped": 1,
+   "lanes": 10,
+   "speedRatio": 0.26,
+   "vehiclesPerLaneKm": 2.7
+  },
+  {
+   "id": "1213062:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": -4148.0,
+    "z": -476.0
+   },
+   "flowIndex": 0.19,
+   "vehicles": 0,
+   "stopped": 0,
+   "lanes": 12,
+   "speedRatio": 1.0,
+   "vehiclesPerLaneKm": 0.0
+  }
+ ]
+}

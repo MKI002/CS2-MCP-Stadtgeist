@@ -1,0 +1,1202 @@
+[
+ {
+  "key": "service-outgrown:elementary:661564:3",
+  "text": "ElementarySchool02 (elementary) is outgrown: capacity 500 students, area need ~739, in use 500. Proposal: replace with ElementarySchool01 (1000 students) or add a second elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 476,
+   "z": -2026
+  },
+  "building": "661564:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 500,
+  "need": 739.0,
+  "inUse": 500,
+  "proposal": "replace with ElementarySchool01 (1000 students) or add a second elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196966:3",
+  "text": "ElementarySchool03 (elementary) is outgrown: capacity 1500 students, area need ~3604, in use 1485. Proposal: upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 160,
+   "z": -2578
+  },
+  "building": "1196966:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 1500,
+  "need": 3604.0,
+  "inUse": 1485,
+  "proposal": "upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196976:3",
+  "text": "ElementarySchool03 (elementary) is outgrown: capacity 1500 students, area need ~2551, in use 1497. Proposal: upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 1071,
+   "z": -2882
+  },
+  "building": "1196976:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 1500,
+  "need": 2551.0,
+  "inUse": 1497,
+  "proposal": "upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196979:3",
+  "text": "ElementarySchool02 (elementary) is outgrown: capacity 500 students, area need ~991, in use 496. Proposal: replace with ElementarySchool01 (1000 students) or add a second elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 761,
+   "z": -2538
+  },
+  "building": "1196979:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 500,
+  "need": 991.0,
+  "inUse": 496,
+  "proposal": "replace with ElementarySchool01 (1000 students) or add a second elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196959:3",
+  "text": "ElementarySchool02 (elementary) is outgrown: capacity 500 students, area need ~1036, in use 498. Proposal: replace with ElementarySchool03 (1500 students) or add a second elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 122,
+   "z": -2334
+  },
+  "building": "1196959:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 500,
+  "need": 1036.0,
+  "inUse": 498,
+  "proposal": "replace with ElementarySchool03 (1500 students) or add a second elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196978:3",
+  "text": "ElementarySchool03 (elementary) is outgrown: capacity 1500 students, area need ~3284, in use 1494. Proposal: upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 130,
+   "z": -4128
+  },
+  "building": "1196978:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 1500,
+  "need": 3284.0,
+  "inUse": 1494,
+  "proposal": "upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196975:3",
+  "text": "ElementarySchool03 (elementary) is outgrown: capacity 1500 students, area need ~3345, in use 1495. Proposal: upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 748,
+   "z": -3792
+  },
+  "building": "1196975:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 1500,
+  "need": 3345.0,
+  "inUse": 1495,
+  "proposal": "upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196962:3",
+  "text": "ElementarySchool03 (elementary) is outgrown: capacity 2000 students, area need ~4608, in use 1993. Proposal: add another elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": -109,
+   "z": -1601
+  },
+  "building": "1196962:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 2000,
+  "need": 4608.0,
+  "inUse": 1993,
+  "proposal": "add another elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196977:3",
+  "text": "ElementarySchool02 (elementary) is outgrown: capacity 500 students, area need ~1219, in use 494. Proposal: replace with ElementarySchool03 (1500 students) or add a second elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 122,
+   "z": -2670
+  },
+  "building": "1196977:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 500,
+  "need": 1219.0,
+  "inUse": 494,
+  "proposal": "replace with ElementarySchool03 (1500 students) or add a second elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196970:3",
+  "text": "ElementarySchool03 (elementary) is outgrown: capacity 1500 students, area need ~3665, in use 1490. Proposal: upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 130,
+   "z": -3680
+  },
+  "building": "1196970:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 1500,
+  "need": 3665.0,
+  "inUse": 1490,
+  "proposal": "upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196980:3",
+  "text": "ElementarySchool03 (elementary) is outgrown: capacity 1500 students, area need ~2539, in use 1492. Proposal: upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 360,
+   "z": -3240
+  },
+  "building": "1196980:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 1500,
+  "need": 2539.0,
+  "inUse": 1492,
+  "proposal": "upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196969:3",
+  "text": "ElementarySchool02 (elementary) is outgrown: capacity 400 students, area need ~912, in use 397. Proposal: upgrade it first: ElementarySchool02 Classroom Extension Building (+100), then replace with ElementarySchool01 or add a second elementary building",
+  "count": 1,
+  "where": {
+   "x": 137,
+   "z": -2426
+  },
+  "building": "1196969:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 912.0,
+  "inUse": 397,
+  "proposal": "upgrade it first: ElementarySchool02 Classroom Extension Building (+100), then replace with ElementarySchool01 or add a second elementary building"
+ },
+ {
+  "key": "service-outgrown:elementary:1196967:3",
+  "text": "ElementarySchool02 (elementary) is outgrown: capacity 500 students, area need ~894, in use 497. Proposal: replace with ElementarySchool01 (1000 students) or add a second elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 476,
+   "z": -2338
+  },
+  "building": "1196967:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 500,
+  "need": 894.0,
+  "inUse": 497,
+  "proposal": "replace with ElementarySchool01 (1000 students) or add a second elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196974:3",
+  "text": "ElementarySchool02 (elementary) is outgrown: capacity 400 students, area need ~542, in use 398. Proposal: upgrade it first: ElementarySchool02 Classroom Extension Building (+100), then replace with ElementarySchool01 or add a second elementary building",
+  "count": 1,
+  "where": {
+   "x": 1300,
+   "z": -1794
+  },
+  "building": "1196974:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 542.0,
+  "inUse": 398,
+  "proposal": "upgrade it first: ElementarySchool02 Classroom Extension Building (+100), then replace with ElementarySchool01 or add a second elementary building"
+ },
+ {
+  "key": "service-outgrown:elementary:1196983:3",
+  "text": "ElementarySchool03 (elementary) is outgrown: capacity 1500 students, area need ~3298, in use 1491. Proposal: upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 133,
+   "z": -2882
+  },
+  "building": "1196983:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 1500,
+  "need": 3298.0,
+  "inUse": 1491,
+  "proposal": "upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196972:3",
+  "text": "ElementarySchool03 (elementary) is outgrown: capacity 1500 students, area need ~2739, in use 1498. Proposal: upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 1392,
+   "z": -3248
+  },
+  "building": "1196972:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 1500,
+  "need": 2739.0,
+  "inUse": 1498,
+  "proposal": "upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196961:3",
+  "text": "ElementarySchool02 (elementary) is outgrown: capacity 400 students, area need ~710, in use 399. Proposal: upgrade it first: ElementarySchool02 Classroom Extension Building (+100), then replace with ElementarySchool01 or add a second elementary building",
+  "count": 1,
+  "where": {
+   "x": -89,
+   "z": -1786
+  },
+  "building": "1196961:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 710.0,
+  "inUse": 399,
+  "proposal": "upgrade it first: ElementarySchool02 Classroom Extension Building (+100), then replace with ElementarySchool01 or add a second elementary building"
+ },
+ {
+  "key": "service-outgrown:elementary:262557:5",
+  "text": "ElementarySchool03 (elementary) is outgrown: capacity 1500 students, area need ~4102, in use 1500. Proposal: upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": -4307,
+   "z": 66
+  },
+  "building": "262557:5",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 1500,
+  "need": 4102.0,
+  "inUse": 1500,
+  "proposal": "upgrade it first: ElementarySchool03 Extension Floors (+500), then add another elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:elementary:1196982:3",
+  "text": "ElementarySchool03 (elementary) is outgrown: capacity 2000 students, area need ~2938, in use 1999. Proposal: add another elementary building nearby",
+  "count": 1,
+  "where": {
+   "x": 1176,
+   "z": -1914
+  },
+  "building": "1196982:3",
+  "service": "elementary",
+  "verdict": "outgrown",
+  "capacity": 2000,
+  "need": 2938.0,
+  "inUse": 1999,
+  "proposal": "add another elementary building nearby"
+ },
+ {
+  "key": "service-outgrown:highschool:460207:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~543, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100), then replace with HighSchool01 or add a second highschool building",
+  "count": 1,
+  "where": {
+   "x": 105,
+   "z": -1290
+  },
+  "building": "460207:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 543.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100), then replace with HighSchool01 or add a second highschool building"
+ },
+ {
+  "key": "service-outgrown:highschool:460202:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 500 students, area need ~490, in use 500. Proposal: replace with HighSchool01 (800 students) or add a second highschool building nearby",
+  "count": 1,
+  "where": {
+   "x": -86,
+   "z": -2241
+  },
+  "building": "460202:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 500,
+  "need": 490.0,
+  "inUse": 500,
+  "proposal": "replace with HighSchool01 (800 students) or add a second highschool building nearby"
+ },
+ {
+  "key": "service-outgrown:highschool:460215:3",
+  "text": "HighSchool03 (highschool) is outgrown: capacity 1200 students, area need ~1094, in use 1200. Proposal: add another highschool building nearby",
+  "count": 1,
+  "where": {
+   "x": -61,
+   "z": -2154
+  },
+  "building": "460215:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 1200,
+  "need": 1094.0,
+  "inUse": 1200,
+  "proposal": "add another highschool building nearby"
+ },
+ {
+  "key": "service-outgrown:highschool:460200:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~674, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100), then replace with HighSchool01 or add a second highschool building",
+  "count": 1,
+  "where": {
+   "x": 732,
+   "z": -2914
+  },
+  "building": "460200:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 674.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100), then replace with HighSchool01 or add a second highschool building"
+ },
+ {
+  "key": "service-outgrown:highschool:460203:3",
+  "text": "HighSchool03 (highschool) is outgrown: capacity 800 students, area need ~2455, in use 800. Proposal: upgrade it first: HighSchool03 Extension Floors (+400), then add another highschool building nearby",
+  "count": 1,
+  "where": {
+   "x": 1199,
+   "z": -3013
+  },
+  "building": "460203:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 800,
+  "need": 2455.0,
+  "inUse": 800,
+  "proposal": "upgrade it first: HighSchool03 Extension Floors (+400), then add another highschool building nearby"
+ },
+ {
+  "key": "service-outgrown:highschool:460212:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~403, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100)",
+  "count": 1,
+  "where": {
+   "x": 264,
+   "z": -2050
+  },
+  "building": "460212:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 403.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100)"
+ },
+ {
+  "key": "service-outgrown:highschool:460209:3",
+  "text": "HighSchool03 (highschool) is outgrown: capacity 800 students, area need ~906, in use 800. Proposal: upgrade it first: HighSchool03 Extension Floors (+400)",
+  "count": 1,
+  "where": {
+   "x": 256,
+   "z": -2314
+  },
+  "building": "460209:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 800,
+  "need": 906.0,
+  "inUse": 800,
+  "proposal": "upgrade it first: HighSchool03 Extension Floors (+400)"
+ },
+ {
+  "key": "service-outgrown:highschool:460216:3",
+  "text": "HighSchool03 (highschool) is outgrown: capacity 1200 students, area need ~1309, in use 1200. Proposal: add another highschool building nearby",
+  "count": 1,
+  "where": {
+   "x": 122,
+   "z": -2202
+  },
+  "building": "460216:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 1200,
+  "need": 1309.0,
+  "inUse": 1200,
+  "proposal": "add another highschool building nearby"
+ },
+ {
+  "key": "service-outgrown:highschool:460196:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~471, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100)",
+  "count": 1,
+  "where": {
+   "x": 256,
+   "z": -2546
+  },
+  "building": "460196:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 471.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100)"
+ },
+ {
+  "key": "service-outgrown:highschool:460204:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~385, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100)",
+  "count": 1,
+  "where": {
+   "x": -93,
+   "z": -2018
+  },
+  "building": "460204:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 385.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100)"
+ },
+ {
+  "key": "service-outgrown:highschool:460210:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 500 students, area need ~1085, in use 500. Proposal: add another highschool building nearby",
+  "count": 1,
+  "where": {
+   "x": 610,
+   "z": -3344
+  },
+  "building": "460210:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 500,
+  "need": 1085.0,
+  "inUse": 500,
+  "proposal": "add another highschool building nearby"
+ },
+ {
+  "key": "service-outgrown:highschool:460208:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 500 students, area need ~545, in use 500. Proposal: replace with HighSchool01 (800 students) or add a second highschool building nearby",
+  "count": 1,
+  "where": {
+   "x": 50,
+   "z": -2202
+  },
+  "building": "460208:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 500,
+  "need": 545.0,
+  "inUse": 500,
+  "proposal": "replace with HighSchool01 (800 students) or add a second highschool building nearby"
+ },
+ {
+  "key": "service-outgrown:highschool:460201:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~867, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100), then add another highschool building nearby",
+  "count": 1,
+  "where": {
+   "x": 720,
+   "z": -3124
+  },
+  "building": "460201:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 867.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100), then add another highschool building nearby"
+ },
+ {
+  "key": "service-outgrown:highschool:460199:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~423, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100)",
+  "count": 1,
+  "where": {
+   "x": 256,
+   "z": -1906
+  },
+  "building": "460199:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 423.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100)"
+ },
+ {
+  "key": "service-outgrown:highschool:460217:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~509, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100), then replace with HighSchool01 or add a second highschool building",
+  "count": 1,
+  "where": {
+   "x": 259,
+   "z": -1316
+  },
+  "building": "460217:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 509.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100), then replace with HighSchool01 or add a second highschool building"
+ },
+ {
+  "key": "service-outgrown:highschool:460211:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~447, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100)",
+  "count": 1,
+  "where": {
+   "x": -86,
+   "z": -2770
+  },
+  "building": "460211:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 447.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100)"
+ },
+ {
+  "key": "service-outgrown:highschool:460214:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~439, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100)",
+  "count": 1,
+  "where": {
+   "x": 27,
+   "z": -1583
+  },
+  "building": "460214:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 439.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100)"
+ },
+ {
+  "key": "service-outgrown:highschool:460205:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~519, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100), then replace with HighSchool01 or add a second highschool building",
+  "count": 1,
+  "where": {
+   "x": 259,
+   "z": -1514
+  },
+  "building": "460205:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 519.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100), then replace with HighSchool01 or add a second highschool building"
+ },
+ {
+  "key": "service-outgrown:highschool:460206:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 500 students, area need ~672, in use 500. Proposal: replace with HighSchool01 (800 students) or add a second highschool building nearby",
+  "count": 1,
+  "where": {
+   "x": 610,
+   "z": -2802
+  },
+  "building": "460206:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 500,
+  "need": 672.0,
+  "inUse": 500,
+  "proposal": "replace with HighSchool01 (800 students) or add a second highschool building nearby"
+ },
+ {
+  "key": "service-outgrown:highschool:460195:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~493, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100)",
+  "count": 1,
+  "where": {
+   "x": 256,
+   "z": -2658
+  },
+  "building": "460195:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 493.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100)"
+ },
+ {
+  "key": "service-outgrown:highschool:460213:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~508, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100), then replace with HighSchool01 or add a second highschool building",
+  "count": 1,
+  "where": {
+   "x": -86,
+   "z": -2689
+  },
+  "building": "460213:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 508.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100), then replace with HighSchool01 or add a second highschool building"
+ },
+ {
+  "key": "service-outgrown:highschool:460194:3",
+  "text": "HighSchool02 (highschool) is outgrown: capacity 400 students, area need ~463, in use 400. Proposal: upgrade it first: HighSchool02 Classroom Extension Building (+100)",
+  "count": 1,
+  "where": {
+   "x": 80,
+   "z": -1425
+  },
+  "building": "460194:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 400,
+  "need": 463.0,
+  "inUse": 400,
+  "proposal": "upgrade it first: HighSchool02 Classroom Extension Building (+100)"
+ },
+ {
+  "key": "service-outgrown:highschool:460198:3",
+  "text": "HighSchool01 (highschool) is outgrown: capacity 1200 students, area need ~2812, in use 1200. Proposal: add another highschool building nearby",
+  "count": 1,
+  "where": {
+   "x": 757,
+   "z": -3232
+  },
+  "building": "460198:3",
+  "service": "highschool",
+  "verdict": "outgrown",
+  "capacity": 1200,
+  "need": 2812.0,
+  "inUse": 1200,
+  "proposal": "add another highschool building nearby"
+ },
+ {
+  "key": "service-outgrown:healthcare:998859:3",
+  "text": "MedicalClinic02 (healthcare) is outgrown: capacity 25 patients, area need ~292, in use 23. Proposal: replace with Hospital01 (500 patients) or add a second healthcare building nearby",
+  "count": 1,
+  "where": {
+   "x": 15,
+   "z": -3788
+  },
+  "building": "998859:3",
+  "service": "healthcare",
+  "verdict": "outgrown",
+  "capacity": 25,
+  "need": 292.0,
+  "inUse": 23,
+  "proposal": "replace with Hospital01 (500 patients) or add a second healthcare building nearby"
+ },
+ {
+  "key": "service-outgrown:police:718458:5",
+  "text": "PoliceStation03 (police) is outgrown: capacity 16 patrol cars, area need ~21. Proposal: add another police building nearby",
+  "count": 1,
+  "where": {
+   "x": 548,
+   "z": -193
+  },
+  "building": "718458:5",
+  "service": "police",
+  "verdict": "outgrown",
+  "capacity": 16,
+  "need": 21.0,
+  "inUse": null,
+  "proposal": "add another police building nearby"
+ },
+ {
+  "key": "service-outgrown:police:1172883:3",
+  "text": "PoliceStation02 (police) is outgrown: capacity 6 patrol cars, area need ~8. Proposal: replace with PoliceStation03 (16 patrol cars) or add a second police building nearby",
+  "count": 1,
+  "where": {
+   "x": 42,
+   "z": -1949
+  },
+  "building": "1172883:3",
+  "service": "police",
+  "verdict": "outgrown",
+  "capacity": 6,
+  "need": 8.0,
+  "inUse": null,
+  "proposal": "replace with PoliceStation03 (16 patrol cars) or add a second police building nearby"
+ },
+ {
+  "key": "service-outgrown:fire:249469:5",
+  "text": "FireHouse02 (fire) is outgrown: capacity 6 fire engines, area need ~11. Proposal: add another fire building nearby",
+  "count": 1,
+  "where": {
+   "x": -4164,
+   "z": -403
+  },
+  "building": "249469:5",
+  "service": "fire",
+  "verdict": "outgrown",
+  "capacity": 6,
+  "need": 11.0,
+  "inUse": null,
+  "proposal": "add another fire building nearby"
+ },
+ {
+  "key": "service-oversized:fire:925576:3",
+  "text": "FireHouse01 (fire) is oversized: capacity 8 fire engines, area need ~0. Proposal: move it where more people live",
+  "count": 1,
+  "where": {
+   "x": 1680,
+   "z": 200
+  },
+  "building": "925576:3",
+  "service": "fire",
+  "verdict": "oversized",
+  "capacity": 8,
+  "need": 0.0,
+  "inUse": null,
+  "proposal": "move it where more people live"
+ },
+ {
+  "key": "service-outgrown:fire:925567:3",
+  "text": "FireHouse01 (fire) is outgrown: capacity 8 fire engines, area need ~11. Proposal: add another fire building nearby",
+  "count": 1,
+  "where": {
+   "x": -113,
+   "z": -1894
+  },
+  "building": "925567:3",
+  "service": "fire",
+  "verdict": "outgrown",
+  "capacity": 8,
+  "need": 11.0,
+  "inUse": null,
+  "proposal": "add another fire building nearby"
+ },
+ {
+  "key": "service-oversized:fire:925571:3",
+  "text": "FireHouse01 (fire) is oversized: capacity 8 fire engines, area need ~1. Proposal: move it where more people live",
+  "count": 1,
+  "where": {
+   "x": 1680,
+   "z": 72
+  },
+  "building": "925571:3",
+  "service": "fire",
+  "verdict": "oversized",
+  "capacity": 8,
+  "need": 1.0,
+  "inUse": null,
+  "proposal": "move it where more people live"
+ },
+ {
+  "key": "service-oversized:fire:925565:3",
+  "text": "FireHouse01 (fire) is oversized: capacity 8 fire engines, area need ~1. Proposal: move it where more people live",
+  "count": 1,
+  "where": {
+   "x": 1848,
+   "z": -720
+  },
+  "building": "925565:3",
+  "service": "fire",
+  "verdict": "oversized",
+  "capacity": 8,
+  "need": 1.0,
+  "inUse": null,
+  "proposal": "move it where more people live"
+ },
+ {
+  "key": "service-oversized:fire:925573:3",
+  "text": "FireHouse01 (fire) is oversized: capacity 8 fire engines, area need ~1. Proposal: move it where more people live",
+  "count": 1,
+  "where": {
+   "x": 1735,
+   "z": 72
+  },
+  "building": "925573:3",
+  "service": "fire",
+  "verdict": "oversized",
+  "capacity": 8,
+  "need": 1.0,
+  "inUse": null,
+  "proposal": "move it where more people live"
+ },
+ {
+  "key": "service-outgrown:fire:925574:3",
+  "text": "FireHouse01 (fire) is outgrown: capacity 8 fire engines, area need ~11. Proposal: add another fire building nearby",
+  "count": 1,
+  "where": {
+   "x": 388,
+   "z": -3132
+  },
+  "building": "925574:3",
+  "service": "fire",
+  "verdict": "outgrown",
+  "capacity": 8,
+  "need": 11.0,
+  "inUse": null,
+  "proposal": "add another fire building nearby"
+ },
+ {
+  "key": "service-oversized:fire:925572:3",
+  "text": "FireHouse01 (fire) is oversized: capacity 8 fire engines, area need ~1. Proposal: move it where more people live",
+  "count": 1,
+  "where": {
+   "x": 1840,
+   "z": -672
+  },
+  "building": "925572:3",
+  "service": "fire",
+  "verdict": "oversized",
+  "capacity": 8,
+  "need": 1.0,
+  "inUse": null,
+  "proposal": "move it where more people live"
+ },
+ {
+  "key": "service-oversized:fire:925570:3",
+  "text": "FireHouse01 (fire) is oversized: capacity 4 fire engines, area need ~0. Proposal: move it where more people live",
+  "count": 1,
+  "where": {
+   "x": 1692,
+   "z": 4
+  },
+  "building": "925570:3",
+  "service": "fire",
+  "verdict": "oversized",
+  "capacity": 4,
+  "need": 0.0,
+  "inUse": null,
+  "proposal": "move it where more people live"
+ },
+ {
+  "key": "service-oversized:fire:925577:3",
+  "text": "FireHouse01 (fire) is oversized: capacity 4 fire engines, area need ~0. Proposal: move it where more people live",
+  "count": 1,
+  "where": {
+   "x": 1800,
+   "z": -615
+  },
+  "building": "925577:3",
+  "service": "fire",
+  "verdict": "oversized",
+  "capacity": 4,
+  "need": 0.0,
+  "inUse": null,
+  "proposal": "move it where more people live"
+ },
+ {
+  "key": "service-oversized:fire:925578:3",
+  "text": "FireHouse01 (fire) is oversized: capacity 4 fire engines, area need ~0. Proposal: move it where more people live",
+  "count": 1,
+  "where": {
+   "x": 1624,
+   "z": 72
+  },
+  "building": "925578:3",
+  "service": "fire",
+  "verdict": "oversized",
+  "capacity": 4,
+  "need": 0.0,
+  "inUse": null,
+  "proposal": "move it where more people live"
+ },
+ {
+  "key": "service-outgrown:fire:925587:3",
+  "text": "FireHouse01 (fire) is outgrown: capacity 8 fire engines, area need ~12. Proposal: add another fire building nearby",
+  "count": 1,
+  "where": {
+   "x": -57,
+   "z": -3652
+  },
+  "building": "925587:3",
+  "service": "fire",
+  "verdict": "outgrown",
+  "capacity": 8,
+  "need": 12.0,
+  "inUse": null,
+  "proposal": "add another fire building nearby"
+ },
+ {
+  "key": "service-outgrown:fire:925581:3",
+  "text": "FireHouse01 (fire) is outgrown: capacity 8 fire engines, area need ~11. Proposal: add another fire building nearby",
+  "count": 1,
+  "where": {
+   "x": 544,
+   "z": -2466
+  },
+  "building": "925581:3",
+  "service": "fire",
+  "verdict": "outgrown",
+  "capacity": 8,
+  "need": 11.0,
+  "inUse": null,
+  "proposal": "add another fire building nearby"
+ },
+ {
+  "key": "service-oversized:fire:925586:3",
+  "text": "FireHouse01 (fire) is oversized: capacity 4 fire engines, area need ~1. Proposal: move it where more people live",
+  "count": 1,
+  "where": {
+   "x": 1928,
+   "z": -727
+  },
+  "building": "925586:3",
+  "service": "fire",
+  "verdict": "oversized",
+  "capacity": 4,
+  "need": 1.0,
+  "inUse": null,
+  "proposal": "move it where more people live"
+ },
+ {
+  "key": "service-oversized:fire:925579:3",
+  "text": "FireHouse01 (fire) is oversized: capacity 8 fire engines, area need ~1. Proposal: move it where more people live",
+  "count": 1,
+  "where": {
+   "x": 1792,
+   "z": -696
+  },
+  "building": "925579:3",
+  "service": "fire",
+  "verdict": "oversized",
+  "capacity": 8,
+  "need": 1.0,
+  "inUse": null,
+  "proposal": "move it where more people live"
+ },
+ {
+  "key": "service-outgrown:fire:925580:3",
+  "text": "FireHouse01 (fire) is outgrown: capacity 8 fire engines, area need ~13. Proposal: add another fire building nearby",
+  "count": 1,
+  "where": {
+   "x": 638,
+   "z": -2038
+  },
+  "building": "925580:3",
+  "service": "fire",
+  "verdict": "outgrown",
+  "capacity": 8,
+  "need": 13.0,
+  "inUse": null,
+  "proposal": "add another fire building nearby"
+ },
+ {
+  "key": "service-outgrown:fire:925583:3",
+  "text": "FireStation01 (fire) is outgrown: capacity 10 fire engines, area need ~14. Proposal: upgrade it first: FireStation01 Garage Extension (+5)",
+  "count": 1,
+  "where": {
+   "x": 586,
+   "z": -3655
+  },
+  "building": "925583:3",
+  "service": "fire",
+  "verdict": "outgrown",
+  "capacity": 10,
+  "need": 14.0,
+  "inUse": null,
+  "proposal": "upgrade it first: FireStation01 Garage Extension (+5)"
+ },
+ {
+  "key": "service-outgrown:fire:925585:3",
+  "text": "FireHouse01 (fire) is outgrown: capacity 8 fire engines, area need ~11. Proposal: add another fire building nearby",
+  "count": 1,
+  "where": {
+   "x": 544,
+   "z": -2546
+  },
+  "building": "925585:3",
+  "service": "fire",
+  "verdict": "outgrown",
+  "capacity": 8,
+  "need": 11.0,
+  "inUse": null,
+  "proposal": "add another fire building nearby"
+ },
+ {
+  "key": "service-outgrown:deathcare:482025:3",
+  "text": "Crematorium01 (deathcare) is outgrown: capacity 15 hearses, area need ~31. Proposal: add another deathcare building nearby",
+  "count": 1,
+  "where": {
+   "x": 251,
+   "z": -4304
+  },
+  "building": "482025:3",
+  "service": "deathcare",
+  "verdict": "outgrown",
+  "capacity": 15,
+  "need": 31.0,
+  "inUse": null,
+  "proposal": "add another deathcare building nearby"
+ },
+ {
+  "key": "service-outgrown:deathcare:426224:3",
+  "text": "Crematorium01 (deathcare) is outgrown: capacity 15 hearses, area need ~21. Proposal: add another deathcare building nearby",
+  "count": 1,
+  "where": {
+   "x": 240,
+   "z": -2138
+  },
+  "building": "426224:3",
+  "service": "deathcare",
+  "verdict": "outgrown",
+  "capacity": 15,
+  "need": 21.0,
+  "inUse": null,
+  "proposal": "add another deathcare building nearby"
+ },
+ {
+  "key": "service-outgrown:post:1099366:3",
+  "text": "PostOffice01 (post) is outgrown: capacity 20 post vans, area need ~32. Proposal: upgrade it first: PostOffice01 Post Van Garage (+10), then add another post building nearby",
+  "count": 1,
+  "where": {
+   "x": 1087,
+   "z": -2666
+  },
+  "building": "1099366:3",
+  "service": "post",
+  "verdict": "outgrown",
+  "capacity": 20,
+  "need": 32.0,
+  "inUse": null,
+  "proposal": "upgrade it first: PostOffice01 Post Van Garage (+10), then add another post building nearby"
+ },
+ {
+  "key": "service-outgrown:post:1099368:3",
+  "text": "PostOffice01 (post) is outgrown: capacity 20 post vans, area need ~35. Proposal: upgrade it first: PostOffice01 Post Van Garage (+10), then add another post building nearby",
+  "count": 1,
+  "where": {
+   "x": 264,
+   "z": -3584
+  },
+  "building": "1099368:3",
+  "service": "post",
+  "verdict": "outgrown",
+  "capacity": 20,
+  "need": 35.0,
+  "inUse": null,
+  "proposal": "upgrade it first: PostOffice01 Post Van Garage (+10), then add another post building nearby"
+ },
+ {
+  "key": "service-outgrown:post:1099361:3",
+  "text": "PostOffice02 (post) is outgrown: capacity 4 post vans, area need ~6. Proposal: replace with PostOffice01 (20 post vans) or add a second post building nearby",
+  "count": 1,
+  "where": {
+   "x": -81,
+   "z": -2930
+  },
+  "building": "1099361:3",
+  "service": "post",
+  "verdict": "outgrown",
+  "capacity": 4,
+  "need": 6.0,
+  "inUse": null,
+  "proposal": "replace with PostOffice01 (20 post vans) or add a second post building nearby"
+ },
+ {
+  "key": "service-outgrown:post:1099365:3",
+  "text": "PostOffice02 (post) is outgrown: capacity 4 post vans, area need ~5. Proposal: replace with PostOffice01 (20 post vans) or add a second post building nearby",
+  "count": 1,
+  "where": {
+   "x": 1688,
+   "z": -172
+  },
+  "building": "1099365:3",
+  "service": "post",
+  "verdict": "outgrown",
+  "capacity": 4,
+  "need": 5.0,
+  "inUse": null,
+  "proposal": "replace with PostOffice01 (20 post vans) or add a second post building nearby"
+ },
+ {
+  "key": "service-outgrown:post:1099357:3",
+  "text": "PostOffice02 (post) is outgrown: capacity 4 post vans, area need ~6. Proposal: replace with PostOffice01 (20 post vans) or add a second post building nearby",
+  "count": 1,
+  "where": {
+   "x": -89,
+   "z": -134
+  },
+  "building": "1099357:3",
+  "service": "post",
+  "verdict": "outgrown",
+  "capacity": 4,
+  "need": 6.0,
+  "inUse": null,
+  "proposal": "replace with PostOffice01 (20 post vans) or add a second post building nearby"
+ },
+ {
+  "key": "service-outgrown:post:1099369:3",
+  "text": "PostOffice02 (post) is outgrown: capacity 4 post vans, area need ~6. Proposal: replace with PostOffice01 (20 post vans) or add a second post building nearby",
+  "count": 1,
+  "where": {
+   "x": -53,
+   "z": -2366
+  },
+  "building": "1099369:3",
+  "service": "post",
+  "verdict": "outgrown",
+  "capacity": 4,
+  "need": 6.0,
+  "inUse": null,
+  "proposal": "replace with PostOffice01 (20 post vans) or add a second post building nearby"
+ },
+ {
+  "key": "service-outgrown:post:1099371:3",
+  "text": "PostOffice02 (post) is outgrown: capacity 4 post vans, area need ~6. Proposal: replace with PostOffice01 (20 post vans) or add a second post building nearby",
+  "count": 1,
+  "where": {
+   "x": -57,
+   "z": -1953
+  },
+  "building": "1099371:3",
+  "service": "post",
+  "verdict": "outgrown",
+  "capacity": 4,
+  "need": 6.0,
+  "inUse": null,
+  "proposal": "replace with PostOffice01 (20 post vans) or add a second post building nearby"
+ },
+ {
+  "key": "service-outgrown:post:1099375:3",
+  "text": "PostOffice02 (post) is outgrown: capacity 4 post vans, area need ~6. Proposal: replace with PostOffice01 (20 post vans) or add a second post building nearby",
+  "count": 1,
+  "where": {
+   "x": -53,
+   "z": -2342
+  },
+  "building": "1099375:3",
+  "service": "post",
+  "verdict": "outgrown",
+  "capacity": 4,
+  "need": 6.0,
+  "inUse": null,
+  "proposal": "replace with PostOffice01 (20 post vans) or add a second post building nearby"
+ },
+ {
+  "key": "service-outgrown:post:1099372:3",
+  "text": "PostOffice02 (post) is outgrown: capacity 4 post vans, area need ~6. Proposal: replace with PostOffice01 (20 post vans) or add a second post building nearby",
+  "count": 1,
+  "where": {
+   "x": -174,
+   "z": -4100
+  },
+  "building": "1099372:3",
+  "service": "post",
+  "verdict": "outgrown",
+  "capacity": 4,
+  "need": 6.0,
+  "inUse": null,
+  "proposal": "replace with PostOffice01 (20 post vans) or add a second post building nearby"
+ },
+ {
+  "key": "service-outgrown:garbage:287193:5",
+  "text": "Landfill01 (garbage) is outgrown: capacity 30 garbage trucks, area need ~44. Proposal: replace with IncinerationPlant01 (50 garbage trucks) or add a second garbage building nearby",
+  "count": 1,
+  "where": {
+   "x": 80,
+   "z": -1128
+  },
+  "building": "287193:5",
+  "service": "garbage",
+  "verdict": "outgrown",
+  "capacity": 30,
+  "need": 44.0,
+  "inUse": null,
+  "proposal": "replace with IncinerationPlant01 (50 garbage trucks) or add a second garbage building nearby"
+ }
+]

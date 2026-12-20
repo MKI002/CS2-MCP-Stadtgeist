@@ -1,0 +1,24 @@
+{
+  "manifest_version": "0.2",
+  "name": "claude-city",
+  "display_name": "ClaudeCity for Cities: Skylines II",
+  "version": "1.0.0",
+  "description": "See, plan and build your Cities: Skylines II city: roads, zones, services, districts and traffic fixes, using the game's real tools.",
+  "long_description": "Talks to the ClaudeCity mod running inside Cities: Skylines II (http://127.0.0.1:8650). Install the mod first (install.cmd from the release zip), start the game and load a city. 72 tools: read the city, run the Stadtgeist planner (problem board, candidates, experiments with rollback, journal), build with the game's own tools through a visible virtual mouse, fix traffic, steer the camera and take screenshots.",
+  "author": { "name": "MKI002", "url": "https://github.com/MKI002/CS2-MCP-Stadtgeist" },
+  "homepage": "https://github.com/MKI002/CS2-MCP-Stadtgeist",
+  "repository": { "type": "git", "url": "https://github.com/MKI002/CS2-MCP-Stadtgeist" },
+  "icon": "icon.png",
+  "keywords": ["cities-skylines-2", "game", "city-builder", "mod"],
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "server/claude-city-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/claude-city-mcp.mjs"],
+      "env": {}
+    }
+  },
+  "compatibility": { "platforms": ["win32"], "runtimes": { "node": ">=18.0.0" } }
+}

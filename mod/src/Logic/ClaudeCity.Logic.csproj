@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <AssemblyName>ClaudeCity.Logic</AssemblyName>
+    <OutputPath>$(MSBuildThisFileDirectory)..\..\bin\Release\</OutputPath>
+    <RootNamespace>ClaudeCity</RootNamespace>
+    <Version>1.0.0</Version>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>disable</Nullable>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib><AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages><TargetFrameworkRootPath>$(MSBuildThisFileDirectory)..\..\refroot</TargetFrameworkRootPath>
+    <NoCompilerStandardLib>true</NoCompilerStandardLib>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildThisFileDirectory)=/_/$(AssemblyName)/</PathMap>
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II</GameDir>
+    <ManagedDLLPath Condition="'$(ManagedDLLPath)' == ''">$(GameDir)\Cities2_Data\Managed</ManagedDLLPath>
+    <NoWarn>$(NoWarn);CS0618;CS0649;CS0169;CS0414;MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(ManagedDLLPath)/*.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony"><HintPath>$(MSBuildThisFileDirectory)..\..\lib\0Harmony.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="ClaudeCity"><HintPath>$(OutputPath)ClaudeCity.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

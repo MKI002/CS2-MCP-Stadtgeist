@@ -1,0 +1,92 @@
+{
+ "Name": "failure-cases F9: the classroom extension failed 28 times; the school stays outgrown",
+ "Snapshot": {
+  "Problem": {
+   "Id": "services:elementary-outgrown:400,300",
+   "Kind": "service",
+   "ServiceKind": "elementary",
+   "ServiceId": "sch1",
+   "X": 400,
+   "Z": 300,
+   "Radius": 1000,
+   "Severity": 62
+  },
+  "Services": [
+   {
+    "Id": "sch1",
+    "Kind": "elementary",
+    "Prefab": "Elementary School",
+    "X": 400,
+    "Z": 300,
+    "Capacity": 1000,
+    "Usage": 1000,
+    "Backlog": 600,
+    "Cost": 300000,
+    "Budget": 100,
+    "Upgrades": [
+     {
+      "Prefab": "Elementary School Classroom Extension",
+      "Adds": 500,
+      "Cost": 120000,
+      "NeedsLand": true
+     }
+    ],
+    "BiggerPrefab": "Large Elementary School",
+    "BiggerCapacity": 2000,
+    "BiggerCost": 600000
+   }
+  ],
+  "Demand": [
+   {
+    "Kind": "elementary",
+    "X": 450,
+    "Z": 250,
+    "Amount": 900
+   },
+   {
+    "Kind": "elementary",
+    "X": 300,
+    "Z": 500,
+    "Amount": 700
+   }
+  ],
+  "History": [
+   {
+    "Id": "j-000041",
+    "Signature": "service-solve:clear the lots beside elementary sch1 (400,300) and install Elementary School Classroom Extension",
+    "Result": "failed",
+    "X": 400,
+    "Z": 300,
+    "SeverityAt": 60,
+    "Time": "2026-11-08T07:00:00"
+   },
+   {
+    "Id": "j-000052",
+    "Signature": "service-solve:clear the lots beside elementary sch1 (400,300) and install Elementary School Classroom Extension",
+    "Result": "failed",
+    "X": 400,
+    "Z": 300,
+    "SeverityAt": 60,
+    "Time": "2026-11-08T07:30:00"
+   }
+  ],
+  "Money": 113000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 2,
+    "Generator": "service-second",
+    "Viable": true
+   },
+   {
+    "Rung": 5,
+    "Generator": "service-replace"
+   }
+  ],
+  "Blocked": [
+   "Classroom Extension"
+  ],
+  "Current": 2
+ }
+}

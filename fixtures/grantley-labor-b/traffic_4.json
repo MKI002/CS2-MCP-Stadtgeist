@@ -1,0 +1,129 @@
+{
+ "vehicles": 266,
+ "delayIndex": 0.778,
+ "stoppedShare": 0.327,
+ "vehiclesWaitingAtJunctions": 7,
+ "queuedBehind": {
+  "Crossing": 4,
+  "Continuing": 149,
+  "Signal": 3,
+  "Temporary": 4
+ },
+ "bottlenecks": 3,
+ "accidents": 1,
+ "flowIndex": 0.349,
+ "worstSegments": [
+  {
+   "id": "1212805:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 368.0,
+    "z": -1642.0
+   },
+   "flowIndex": 0.17,
+   "vehicles": 1,
+   "stopped": 0,
+   "lanes": 24,
+   "speedRatio": 0.5,
+   "vehiclesPerLaneKm": 0.4
+  },
+  {
+   "id": "1212507:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 145.0,
+    "z": -1754.0
+   },
+   "flowIndex": 0.17,
+   "vehicles": 0,
+   "stopped": 0,
+   "lanes": 20,
+   "speedRatio": 1.0,
+   "vehiclesPerLaneKm": 0.0
+  },
+  {
+   "id": "1211950:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 145.0,
+    "z": -1642.0
+   },
+   "flowIndex": 0.18,
+   "vehicles": 0,
+   "stopped": 0,
+   "lanes": 24,
+   "speedRatio": 1.0,
+   "vehiclesPerLaneKm": 0.0
+  },
+  {
+   "id": "729572:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 320.0,
+    "z": -1500.0
+   },
+   "flowIndex": 0.19,
+   "vehicles": 6,
+   "stopped": 1,
+   "lanes": 2,
+   "speedRatio": 0.15,
+   "vehiclesPerLaneKm": 50.0
+  },
+  {
+   "id": "1212700:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 368.0,
+    "z": -1530.0
+   },
+   "flowIndex": 0.21,
+   "vehicles": 12,
+   "stopped": 7,
+   "lanes": 20,
+   "speedRatio": 0.1,
+   "vehiclesPerLaneKm": 6.2
+  },
+  {
+   "id": "1212303:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 560.0,
+    "z": -1428.0
+   },
+   "flowIndex": 0.22,
+   "vehicles": 1,
+   "stopped": 0,
+   "lanes": 10,
+   "speedRatio": 0.5,
+   "vehiclesPerLaneKm": 1.0
+  },
+  {
+   "id": "729562:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 320.0,
+    "z": -1586.0
+   },
+   "flowIndex": 0.23,
+   "vehicles": 2,
+   "stopped": 1,
+   "lanes": 16,
+   "speedRatio": 0.25,
+   "vehiclesPerLaneKm": 1.1
+  },
+  {
+   "id": "1212746:3",
+   "prefab": "Small Road - Double Sided Parking Angled",
+   "at": {
+    "x": 64.0,
+    "z": -1360.0
+   },
+   "flowIndex": 0.23,
+   "vehicles": 0,
+   "stopped": 0,
+   "lanes": 8,
+   "speedRatio": 1.0,
+   "vehiclesPerLaneKm": 0.0
+  }
+ ]
+}

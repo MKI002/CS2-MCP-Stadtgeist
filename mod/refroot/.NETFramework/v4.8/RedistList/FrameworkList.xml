@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Empty stub so msbuild accepts net48; real references come from the game's Managed folder (NoStdLib). -->
+<FileList Name=".NET Framework 4.8" TargetFrameworkDirectory="" />

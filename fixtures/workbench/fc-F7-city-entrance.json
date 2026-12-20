@@ -1,0 +1,197 @@
+{
+ "Name": "failure-cases F7: 1.8 km queue at the only city entrance from the highway (severity > 300); lights and upgrades rolled back",
+ "Snapshot": {
+  "Problem": {
+   "Id": "traffic:highway-approach:-2839,-167",
+   "Kind": "traffic",
+   "X": -2839,
+   "Z": -167,
+   "Radius": 400,
+   "Severity": 320,
+   "Segs": [
+    "h2-E",
+    "E-m1"
+   ],
+   "Nodes": [
+    "E"
+   ]
+  },
+  "Nodes": [
+   {
+    "Id": "o",
+    "X": -6000,
+    "Z": -167,
+    "Control": "none"
+   },
+   {
+    "Id": "h1",
+    "X": -4400,
+    "Z": -167,
+    "Control": "none"
+   },
+   {
+    "Id": "h2",
+    "X": -3600,
+    "Z": -167,
+    "Control": "none"
+   },
+   {
+    "Id": "E",
+    "X": -2839,
+    "Z": -167,
+    "Control": "none"
+   },
+   {
+    "Id": "m1",
+    "X": -2400,
+    "Z": -167,
+    "Control": "Traffic Lights"
+   },
+   {
+    "Id": "sideN",
+    "X": -2839,
+    "Z": 50,
+    "Control": "none"
+   },
+   {
+    "Id": "cityW",
+    "X": -4000,
+    "Z": 300,
+    "Control": "none"
+   },
+   {
+    "Id": "cityW2",
+    "X": -3500,
+    "Z": 300,
+    "Control": "none"
+   }
+  ],
+  "Segs": [
+   {
+    "Id": "o-h1",
+    "A": "o",
+    "B": "h1",
+    "Prefab": "Highway",
+    "Cls": 3,
+    "Lanes": 4,
+    "Length": 1600,
+    "Flow": 3000,
+    "Capacity": 3600.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "h1-h2",
+    "A": "h1",
+    "B": "h2",
+    "Prefab": "Highway",
+    "Cls": 3,
+    "Lanes": 4,
+    "Length": 800,
+    "Flow": 3800,
+    "Capacity": 3600.0,
+    "SpeedRatio": 0.34
+   },
+   {
+    "Id": "h2-E",
+    "A": "h2",
+    "B": "E",
+    "Prefab": "Highway",
+    "Cls": 3,
+    "Lanes": 4,
+    "Length": 761,
+    "Flow": 4200,
+    "Capacity": 3600.0,
+    "SpeedRatio": 0.23
+   },
+   {
+    "Id": "E-m1",
+    "A": "E",
+    "B": "m1",
+    "Prefab": "Large Road",
+    "Cls": 2,
+    "Lanes": 6,
+    "Length": 439,
+    "Flow": 3100,
+    "Capacity": 2700.0,
+    "SpeedRatio": 0.25
+   },
+   {
+    "Id": "E-side",
+    "A": "E",
+    "B": "sideN",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 217,
+    "Flow": 400,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0,
+    "Homes": 12
+   },
+   {
+    "Id": "cw",
+    "A": "cityW",
+    "B": "cityW2",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 500,
+    "Flow": 300,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "cw-m",
+    "A": "cityW2",
+    "B": "m1",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 1195,
+    "Flow": 300,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   }
+  ],
+  "Movements": [
+   {
+    "Node": "E",
+    "From": "h2-E",
+    "To": "E-m1",
+    "Turn": "S",
+    "Vph": 3000
+   },
+   {
+    "Node": "E",
+    "From": "h2-E",
+    "To": "E-side",
+    "Turn": "L",
+    "Vph": 300
+   },
+   {
+    "Node": "E",
+    "From": "E-side",
+    "To": "E-m1",
+    "Turn": "R",
+    "Vph": 100
+   }
+  ],
+  "Money": 113000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 3,
+    "Generator": "interchange",
+    "TitleContains": "second highway"
+   },
+   {
+    "Rung": 4,
+    "TitleContains": "interchange"
+   },
+   {
+    "Rung": 5
+   }
+  ]
+ }
+}

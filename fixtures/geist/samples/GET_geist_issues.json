@@ -1,0 +1,167 @@
+{
+  "time": "2026-11-08T10:00:00",
+  "gameTime": "2027-03-14 08:30",
+  "goal": {
+    "text": "Build a city of 10 000 residents, money stable, happiness at least 4/5",
+    "population": 10000,
+    "speed": "asap",
+    "bounds": {
+      "minHappiness": 4.0,
+      "moneyStable": true,
+      "minMoney": 0
+    }
+  },
+  "issues": [
+    {
+      "id": "traffic:congestion:corridor-18233",
+      "domain": "traffic",
+      "kind": "congestion",
+      "title": "Harbor Road corridor jammed: 62% of vehicles stopped",
+      "where": {
+        "center": {
+          "x": -420.0,
+          "z": 310.0
+        },
+        "radius": 180.0,
+        "district": "Harbor Flats",
+        "entities": [
+          "18233:1",
+          "18240:1"
+        ]
+      },
+      "severity": 71.0,
+      "reach": {
+        "citizens": 4200,
+        "trips": 1900,
+        "buildings": 310
+      },
+      "trend": 3.5,
+      "solvability": 0.7,
+      "confidence": 0.85,
+      "priority": 88.0,
+      "status": "open",
+      "boundViolated": false,
+      "causedBy": [],
+      "symptoms": [
+        "services:garbage-backlog:harbor-flats"
+      ],
+      "evidence": [
+        {
+          "source": "/traffic/hotspots",
+          "fact": "corridor 3: 46 vehicles stuck over 900 m",
+          "value": 46.0,
+          "metric": "traffic.stuckShare"
+        },
+        {
+          "source": "senses/routes",
+          "fact": "58% of trips through it are through-traffic from the north-east suburbs"
+        }
+      ],
+      "history": [
+        {
+          "time": "2026-11-08T09:40:00",
+          "gameTime": "2027-03-14 06:30",
+          "severity": 64.0
+        },
+        {
+          "time": "2026-11-08T10:00:00",
+          "gameTime": "2027-03-14 08:30",
+          "severity": 71.0
+        }
+      ],
+      "firstSeen": "2026-11-08T09:40:00",
+      "lastSeen": "2026-11-08T10:00:00",
+      "act": false
+    },
+    {
+      "id": "services:garbage-backlog:harbor-flats",
+      "domain": "services",
+      "kind": "garbage-backlog",
+      "title": "Garbage piling up in Harbor Flats: 38 buildings",
+      "where": {
+        "center": {
+          "x": -380.0,
+          "z": 360.0
+        },
+        "radius": 300.0,
+        "district": "Harbor Flats"
+      },
+      "severity": 45.0,
+      "reach": {
+        "citizens": 1500,
+        "trips": 0,
+        "buildings": 38
+      },
+      "trend": 1.2,
+      "solvability": 0.8,
+      "confidence": 0.75,
+      "priority": 52.0,
+      "status": "open",
+      "boundViolated": false,
+      "causedBy": [
+        {
+          "issueId": "traffic:congestion:corridor-18233",
+          "confidence": 0.8,
+          "rule": "service-vehicles-stuck-on-corridor",
+          "reason": "7 of 9 garbage trucks of the landfill are stuck on the Harbor Road corridor"
+        }
+      ],
+      "symptoms": [
+        "happiness:low:harbor-flats"
+      ],
+      "evidence": [
+        {
+          "source": "/city/notifications",
+          "fact": "38 garbage icons",
+          "value": 38.0,
+          "metric": "icons.garbage"
+        }
+      ],
+      "history": [],
+      "firstSeen": "2026-11-08T09:52:00",
+      "lastSeen": "2026-11-08T10:00:00",
+      "act": false
+    },
+    {
+      "id": "happiness:low:harbor-flats",
+      "domain": "happiness",
+      "kind": "low-happiness",
+      "title": "Happiness in Harbor Flats at 3.4/5 (target 4)",
+      "where": {
+        "center": {
+          "x": -380.0,
+          "z": 360.0
+        },
+        "radius": 300.0,
+        "district": "Harbor Flats"
+      },
+      "severity": 40.0,
+      "reach": {
+        "citizens": 1500,
+        "trips": 0,
+        "buildings": 0
+      },
+      "trend": 0.4,
+      "solvability": 0.6,
+      "confidence": 0.7,
+      "priority": 47.0,
+      "status": "open",
+      "boundViolated": true,
+      "causedBy": [
+        {
+          "issueId": "services:garbage-backlog:harbor-flats",
+          "confidence": 0.7,
+          "rule": "happiness-factor-garbage",
+          "reason": "garbage is the largest negative happiness factor here (-9)"
+        }
+      ],
+      "symptoms": [],
+      "evidence": [],
+      "history": [],
+      "firstSeen": "2026-11-08T09:55:00",
+      "lastSeen": "2026-11-08T10:00:00",
+      "act": false
+    }
+  ],
+  "stub": true
+}

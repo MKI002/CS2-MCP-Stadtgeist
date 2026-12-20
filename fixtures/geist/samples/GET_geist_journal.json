@@ -1,0 +1,73 @@
+{
+  "entries": [
+    {
+      "id": "j-000013",
+      "time": "2026-11-08T10:00:00",
+      "gameTime": "2027-03-14 08:30",
+      "population": 6400,
+      "kind": "decision",
+      "issueType": "traffic",
+      "at": {
+        "x": -420.0,
+        "z": 310.0
+      },
+      "radius": 180.0,
+      "entities": [],
+      "title": "Try a source link instead of more junction work",
+      "reason": "58% through-traffic from the north-east; junction fixes already failed (j-000012)",
+      "action": {
+        "path": "/build/net",
+        "summary": "collector C2 to the interchange",
+        "level": 3,
+        "generator": "source-link"
+      },
+      "refs": {
+        "issue": "traffic:congestion:corridor-18233",
+        "candidate": "traffic:congestion:corridor-18233/source-link/1",
+        "planRevision": 1
+      },
+      "tags": []
+    },
+    {
+      "id": "j-000012",
+      "time": "2026-11-08T09:10:00",
+      "gameTime": "2027-03-10 17:00",
+      "population": 6200,
+      "kind": "experiment",
+      "issueType": "traffic",
+      "at": {
+        "x": -380.0,
+        "z": 330.0
+      },
+      "radius": 60.0,
+      "entities": [
+        "18240:1"
+      ],
+      "title": "Traffic lights at Harbor Rd / Elm St",
+      "reason": "stuck share 0.58 -> 0.57, inside noise 0.06",
+      "action": {
+        "path": "/traffic/control",
+        "summary": "traffic lights",
+        "level": 1,
+        "generator": "traffic-doctor"
+      },
+      "result": {
+        "outcome": "no-effect",
+        "metric": "traffic.stuckShare",
+        "before": 0.58,
+        "after": 0.57,
+        "delta": -0.01,
+        "confidence": 0.8
+      },
+      "refs": {
+        "issue": "traffic:congestion:corridor-18233",
+        "experiment": "exp-0"
+      },
+      "tags": [
+        "junction"
+      ]
+    }
+  ],
+  "total": 2,
+  "stub": true
+}

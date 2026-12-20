@@ -1,0 +1,348 @@
+{
+ "Name": "Commuters from the south-west estate to the north-east industry jam one signalised junction; the cause is the missing direct link where they come from",
+ "Snapshot": {
+  "Problem": {
+   "Id": "traffic:congestion:f1",
+   "Kind": "traffic",
+   "X": 600,
+   "Z": 300,
+   "Radius": 250,
+   "Severity": 85,
+   "Segs": [
+    "fg",
+    "cf"
+   ],
+   "Nodes": [
+    "f"
+   ]
+  },
+  "Nodes": [
+   {
+    "Id": "a",
+    "X": 0,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "b",
+    "X": 300,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "c",
+    "X": 600,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "d",
+    "X": 0,
+    "Z": 300,
+    "Control": "none"
+   },
+   {
+    "Id": "e",
+    "X": 300,
+    "Z": 300,
+    "Control": "none"
+   },
+   {
+    "Id": "f",
+    "X": 600,
+    "Z": 300,
+    "Control": "Traffic Lights"
+   },
+   {
+    "Id": "g",
+    "X": 900,
+    "Z": 300,
+    "Control": "none"
+   },
+   {
+    "Id": "h",
+    "X": 1200,
+    "Z": 300,
+    "Control": "none"
+   },
+   {
+    "Id": "i",
+    "X": 900,
+    "Z": 600,
+    "Control": "none"
+   },
+   {
+    "Id": "j",
+    "X": 1200,
+    "Z": 600,
+    "Control": "none"
+   }
+  ],
+  "Segs": [
+   {
+    "Id": "ab",
+    "A": "a",
+    "B": "b",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 900,
+    "Capacity": 500.0,
+    "SpeedRatio": 0.2,
+    "Homes": 30
+   },
+   {
+    "Id": "bc",
+    "A": "b",
+    "B": "c",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 900,
+    "Capacity": 500.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "cf",
+    "A": "c",
+    "B": "f",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 1100,
+    "Capacity": 500.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "ad",
+    "A": "a",
+    "B": "d",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 100,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0,
+    "Homes": 20
+   },
+   {
+    "Id": "de",
+    "A": "d",
+    "B": "e",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 300,
+    "Flow": 500,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "ef",
+    "A": "e",
+    "B": "f",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 300,
+    "Flow": 900,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "be",
+    "A": "b",
+    "B": "e",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 400,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0,
+    "Homes": 24
+   },
+   {
+    "Id": "fg",
+    "A": "f",
+    "B": "g",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 300,
+    "Flow": 2000,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "gh",
+    "A": "g",
+    "B": "h",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 300,
+    "Flow": 900,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "gi",
+    "A": "g",
+    "B": "i",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 1100,
+    "Capacity": 500.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "ij",
+    "A": "i",
+    "B": "j",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 1100,
+    "Capacity": 500.0,
+    "SpeedRatio": 0.2,
+    "Jobs": 300
+   },
+   {
+    "Id": "hj",
+    "A": "h",
+    "B": "j",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 300,
+    "Flow": 100,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0
+   }
+  ],
+  "Routes": [
+   {
+    "Id": "sw-ne",
+    "Segs": [
+     "ab",
+     "bc",
+     "cf",
+     "fg",
+     "gi",
+     "ij"
+    ],
+    "Vph": 900,
+    "FromArea": "Southwest estate",
+    "ToArea": "Northeast industry",
+    "FromX": 0,
+    "FromZ": 0,
+    "ToX": 1200,
+    "ToZ": 600
+   },
+   {
+    "Id": "w-e",
+    "Segs": [
+     "de",
+     "ef",
+     "fg",
+     "gh"
+    ],
+    "Vph": 500,
+    "FromArea": "Westend",
+    "ToArea": "East gate",
+    "FromX": 0,
+    "FromZ": 300,
+    "ToX": 1200,
+    "ToZ": 300
+   },
+   {
+    "Id": "sw-e",
+    "Segs": [
+     "ab",
+     "be",
+     "ef",
+     "fg",
+     "gh"
+    ],
+    "Vph": 400,
+    "FromArea": "Southwest estate",
+    "ToArea": "East gate",
+    "FromX": 0,
+    "FromZ": 0,
+    "ToX": 1200,
+    "ToZ": 300
+   },
+   {
+    "Id": "sw-ne2",
+    "Segs": [
+     "bc",
+     "cf",
+     "fg",
+     "gi"
+    ],
+    "Vph": 200,
+    "FromArea": "Southwest estate",
+    "ToArea": "Northeast industry",
+    "FromX": 300,
+    "FromZ": 0,
+    "ToX": 900,
+    "ToZ": 600
+   }
+  ],
+  "Movements": [
+   {
+    "Node": "f",
+    "From": "cf",
+    "To": "fg",
+    "Turn": "L",
+    "Vph": 1100
+   },
+   {
+    "Node": "f",
+    "From": "ef",
+    "To": "fg",
+    "Turn": "S",
+    "Vph": 900
+   }
+  ],
+  "Buildings": [
+   {
+    "Id": "h1",
+    "Name": "house",
+    "X": 450,
+    "Z": 150,
+    "W": 16,
+    "D": 16,
+    "Homes": 4
+   }
+  ],
+  "Money": 2000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 3,
+    "Generator": "source-link"
+   },
+   {
+    "Rung": 4
+   },
+   {
+    "Rung": 5,
+    "Generator": "removal"
+   },
+   {
+    "Rung": 1
+   }
+  ],
+  "Current": 3
+ }
+}

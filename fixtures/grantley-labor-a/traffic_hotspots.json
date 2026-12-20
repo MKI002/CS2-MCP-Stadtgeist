@@ -1,0 +1,1178 @@
+{
+ "hotspots": [
+  {
+   "id": "hs-1156950:3",
+   "kind": "highway",
+   "at": {
+    "x": -258.0,
+    "z": -1470.0
+   },
+   "radius": 227.0,
+   "impact": 3383.0,
+   "qualifies": true,
+   "why": [
+    "4120 vehicles/h through it",
+    "298 m queue, 31 cars stopped, speed 8 % of the limit",
+    "the game shows a jam here (1 bottleneck sign(s), 1 bottleneck lane(s))",
+    "highway (weight 2)"
+   ],
+   "volumePerHour": 4120.0,
+   "severity": 64.6,
+   "chirperComplaints": 0,
+   "vehicles": 67,
+   "stopped": 31,
+   "speedRatio": 0.08,
+   "lengthM": 477.0,
+   "roads": {
+    "Highway Twoway - 4 lanes": 4
+   },
+   "segments": [
+    "870059:3",
+    "870309:3",
+    "870267:3",
+    "870282:3"
+   ],
+   "worstJunction": {
+    "id": "1156950:3",
+    "at": {
+     "x": -21.0,
+     "z": -1470.0
+    },
+    "legs": 4,
+    "control": "all-way stop, lights removed",
+    "waiting": 13.3
+   },
+   "suggestedRemedy": "entry-lights: switch off the lights at 1208053:3, 1208064:3 behind the exit",
+   "alreadyTried": [],
+   "plan": [
+    {
+     "step": "entry-capacity",
+     "ok": false,
+     "detail": "nothing at the queue head can get more lanes on owned land"
+    },
+    {
+     "step": "entry-lights",
+     "ok": true,
+     "detail": "switch off the lights at 1208053:3, 1208064:3 behind the exit"
+    },
+    {
+     "step": "extra-ramp",
+     "ok": false,
+     "detail": "recommendation only - no city road 150-700 m to the right of the highway 600-1500 m before the jam"
+    },
+    {
+     "step": "spread-load",
+     "ok": false,
+     "detail": "the idle connection at (2311,7172) already has the biggest roads on its route"
+    },
+    {
+     "step": "recommend",
+     "ok": false,
+     "detail": ""
+    }
+   ],
+   "approach": {
+    "road": "Highway Twoway - 4 lanes",
+    "mapEdge": {
+     "x": -495.0,
+     "z": -1470.0
+    },
+    "tracedM": 298.0,
+    "firstEntry": {
+     "node": "962361:3",
+     "x": -200.0,
+     "z": -1470.0,
+     "fromMapEdgeM": -1.0
+    },
+    "last2km": {
+     "vehicles": 0.0,
+     "stoppedShare": 0.0,
+     "speedRatio": 1.0
+    },
+    "queueM": 298.0,
+    "queueStarts": "(-200,-1470): end of the jammed highway stretch",
+    "queues": [
+     {
+      "lengthM": 298.0,
+      "sev": 64.6,
+      "head": "(-200,-1470): end of the jammed highway stretch"
+     }
+    ],
+    "jamAtEntry": false,
+    "severity": 64.6,
+    "ownedShareOfQueue": 1.0
+   }
+  },
+  {
+   "id": "hs-1137340:3",
+   "kind": "highway",
+   "at": {
+    "x": -4454.0,
+    "z": -1261.0
+   },
+   "radius": 213.0,
+   "impact": 3055.0,
+   "qualifies": true,
+   "why": [
+    "2705 vehicles/h through it",
+    "388 m queue, 60 cars stopped, speed 3 % of the limit",
+    "the game shows a jam here (1 bottleneck sign(s), 2 bottleneck lane(s))",
+    "highway (weight 2)"
+   ],
+   "volumePerHour": 2705.0,
+   "severity": 93.7,
+   "chirperComplaints": 0,
+   "vehicles": 89,
+   "stopped": 60,
+   "speedRatio": 0.03,
+   "lengthM": 388.0,
+   "roads": {
+    "Highway Oneway - 3 lanes": 7
+   },
+   "segments": [
+    "870152:3",
+    "870240:3",
+    "870153:3",
+    "870242:3",
+    "1137801:3",
+    "870241:3",
+    "1137812:3"
+   ],
+   "worstJunction": {
+    "id": "1137340:3",
+    "at": {
+     "x": -4490.0,
+     "z": -1257.0
+    },
+    "legs": 3,
+    "control": "uncontrolled",
+    "waiting": 21.8
+   },
+   "suggestedRemedy": "entry-capacity: 3 x Highway Oneway - 3 lanes -> Highway Oneway - 4 lanes at the queue head (-4646,-1231): end of the jammed highway stretch at a junction / ramp",
+   "alreadyTried": [],
+   "plan": [
+    {
+     "step": "entry-capacity",
+     "ok": true,
+     "detail": "3 x Highway Oneway - 3 lanes -> Highway Oneway - 4 lanes at the queue head (-4646,-1231): end of the jammed highway stretch at a junction / ramp"
+    },
+    {
+     "step": "entry-lights",
+     "ok": true,
+     "detail": "switch off the lights at 1208134:3, 1208135:3 behind the exit"
+    },
+    {
+     "step": "extra-ramp",
+     "ok": false,
+     "detail": "recommendation only - no city road 150-700 m to the right of the highway 600-1500 m before the jam"
+    },
+    {
+     "step": "spread-load",
+     "ok": false,
+     "detail": "the idle connection at (2311,7172) already has the biggest roads on its route"
+    },
+    {
+     "step": "recommend",
+     "ok": false,
+     "detail": ""
+    }
+   ],
+   "approach": {
+    "road": "Highway Oneway - 3 lanes",
+    "mapEdge": {
+     "x": -4262.0,
+     "z": -1288.0
+    },
+    "tracedM": 388.0,
+    "firstEntry": {
+     "node": "1208134:3",
+     "x": -4646.0,
+     "z": -1231.0,
+     "fromMapEdgeM": -1.0
+    },
+    "last2km": {
+     "vehicles": 0.0,
+     "stoppedShare": 0.0,
+     "speedRatio": 1.0
+    },
+    "queueM": 388.0,
+    "queueStarts": "(-4646,-1231): end of the jammed highway stretch at a junction / ramp",
+    "queues": [
+     {
+      "lengthM": 388.0,
+      "sev": 93.7,
+      "head": "(-4646,-1231): end of the jammed highway stretch at a junction / ramp"
+     }
+    ],
+    "jamAtEntry": true,
+    "severity": 93.7,
+    "ownedShareOfQueue": 1.0
+   }
+  },
+  {
+   "id": "hs-1208139:3",
+   "kind": "local",
+   "at": {
+    "x": -4444.0,
+    "z": -368.0
+   },
+   "radius": 276.0,
+   "impact": 2401.0,
+   "qualifies": true,
+   "why": [
+    "1725 vehicles/h through it",
+    "1237 m queue, 22 cars stopped, speed 25 % of the limit",
+    "arterial road (weight 1.5)"
+   ],
+   "volumePerHour": 1725.0,
+   "severity": 38.3,
+   "chirperComplaints": 0,
+   "vehicles": 47,
+   "stopped": 22,
+   "speedRatio": 0.25,
+   "lengthM": 1237.0,
+   "roads": {
+    "Medium Road": 9,
+    "XL Road Divided": 2
+   },
+   "segments": [
+    "1211984:3",
+    "1212413:3",
+    "1213029:3",
+    "1212235:3",
+    "1212694:3",
+    "1212085:3",
+    "1212060:3",
+    "1211986:3",
+    "1212237:3",
+    "1212088:3",
+    "1212032:3"
+   ],
+   "worstJunction": {
+    "id": "1208139:3",
+    "at": {
+     "x": -4549.0,
+     "z": -534.0
+    },
+    "legs": 3,
+    "control": "traffic lights",
+    "waiting": 4.5
+   },
+   "suggestedRemedy": "controls: 1208139:3: Traffic Lights -> Roundabout (0,85, similar roads with balanced flows (busiest leg 43 % of 17 cars) and many left turns (74 %): a roundabout keeps everyone moving)",
+   "alreadyTried": [],
+   "plan": [
+    {
+     "step": "controls",
+     "ok": true,
+     "detail": "1208139:3: Traffic Lights -> Roundabout (0,85, similar roads with balanced flows (busiest leg 43 % of 17 cars) and many left turns (74 %): a roundabout keeps everyone moving)"
+    },
+    {
+     "step": "trial",
+     "ok": true,
+     "detail": "A/B trial at 1208141:3: Traffic Lights vs No Lights (model only 0,50 sure: equal roads, moderate traffic (14 cars))"
+    },
+    {
+     "step": "trial",
+     "ok": true,
+     "detail": "A/B trial at 1207960:3: Traffic Lights vs No Lights (model only 0,50 sure: equal roads, moderate traffic (13 cars))"
+    },
+    {
+     "step": "upgrade",
+     "ok": true,
+     "detail": "9 x Medium Road -> Large Road along the corridor (segments that would hit buildings are skipped)"
+    },
+    {
+     "step": "one-way-pair",
+     "ok": true,
+     "detail": "make the corridor (4 segments) one-way towards (-4454,-660) and the parallel street 105 m away (4 segments) one-way back"
+    },
+    {
+     "step": "bypass-road",
+     "ok": false,
+     "detail": "recommendation only - no free strip for a parallel road: an existing road runs right there at (-4514,-216)"
+    },
+    {
+     "step": "highway-link",
+     "ok": true,
+     "detail": "build a Medium Road link (602 m) from the corridor end (-4454,-660) to highway access 1208134:3 (-4646,-1231)"
+    }
+   ],
+   "junctions": [
+    {
+     "node": "1208139:3",
+     "at": {
+      "x": -4549.0,
+      "z": -534.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "Roundabout",
+     "size": "medium",
+     "confidence": 0.85,
+     "volume": 17.3,
+     "minorShare": 0.0,
+     "leftShare": 0.74,
+     "busiestLegShare": 0.43,
+     "why": [
+      "similar roads with balanced flows (busiest leg 43 % of 17 cars) and many left turns (74 %): a roundabout keeps everyone moving"
+     ]
+    },
+    {
+     "node": "1208141:3",
+     "at": {
+      "x": -4438.0,
+      "z": -549.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "No Lights",
+     "size": "medium",
+     "confidence": 0.5,
+     "volume": 14.3,
+     "minorShare": 0.0,
+     "leftShare": 0.43,
+     "busiestLegShare": 0.43,
+     "why": [
+      "equal roads, moderate traffic (14 cars)"
+     ]
+    },
+    {
+     "node": "1207958:3",
+     "at": {
+      "x": -4393.0,
+      "z": -216.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "Traffic Lights",
+     "size": "large",
+     "confidence": 0.7,
+     "volume": 15.8,
+     "minorShare": 0.37,
+     "leftShare": 0.32,
+     "busiestLegShare": 0.41,
+     "why": [
+      "main road meets side roads with heavy cross traffic (37 % of 16 cars from the side roads): they need their own green phase"
+     ]
+    },
+    {
+     "node": "1207952:3",
+     "at": {
+      "x": -4504.0,
+      "z": -201.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "Traffic Lights",
+     "size": "large",
+     "confidence": 0.7,
+     "volume": 13.8,
+     "minorShare": 0.54,
+     "leftShare": 0.65,
+     "busiestLegShare": 0.46,
+     "why": [
+      "main road meets side roads with heavy cross traffic (54 % of 14 cars from the side roads): they need their own green phase"
+     ]
+    },
+    {
+     "node": "1208036:3",
+     "at": {
+      "x": -4171.0,
+      "z": -247.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "Traffic Lights",
+     "size": "large",
+     "confidence": 0.7,
+     "volume": 16.4,
+     "minorShare": 0.48,
+     "leftShare": 0.41,
+     "busiestLegShare": 0.31,
+     "why": [
+      "main road meets side roads with heavy cross traffic (48 % of 16 cars from the side roads): they need their own green phase"
+     ]
+    },
+    {
+     "node": "1207960:3",
+     "at": {
+      "x": -4534.0,
+      "z": -423.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "No Lights",
+     "size": "medium",
+     "confidence": 0.5,
+     "volume": 12.5,
+     "minorShare": 0.0,
+     "leftShare": 0.0,
+     "busiestLegShare": 0.59,
+     "why": [
+      "equal roads, moderate traffic (13 cars)"
+     ]
+    },
+    {
+     "node": "1207895:3",
+     "at": {
+      "x": -4565.0,
+      "z": -645.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "Traffic Lights",
+     "size": "large",
+     "confidence": 0.7,
+     "volume": 18.9,
+     "minorShare": 0.33,
+     "leftShare": 0.21,
+     "busiestLegShare": 0.49,
+     "why": [
+      "main road meets side roads with heavy cross traffic (33 % of 19 cars from the side roads): they need their own green phase"
+     ]
+    },
+    {
+     "node": "1207961:3",
+     "at": {
+      "x": -4423.0,
+      "z": -438.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "No Lights",
+     "size": "medium",
+     "confidence": 0.5,
+     "volume": 11.9,
+     "minorShare": 0.0,
+     "leftShare": 0.0,
+     "busiestLegShare": 0.31,
+     "why": [
+      "equal roads, moderate traffic (12 cars); no roundabout: the ring would replace ~7 buildings"
+     ]
+    },
+    {
+     "node": "1207904:3",
+     "at": {
+      "x": -4454.0,
+      "z": -660.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "No Lights",
+     "size": "large",
+     "confidence": 0.55,
+     "volume": 11.2,
+     "minorShare": 0.55,
+     "leftShare": 0.38,
+     "busiestLegShare": 0.55,
+     "why": [
+      "side roads bring 55 % of only 11 cars: yielding should still work, lights would be borderline"
+     ]
+    },
+    {
+     "node": "1207983:3",
+     "at": {
+      "x": -4488.0,
+      "z": -90.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "No Lights",
+     "size": "medium",
+     "confidence": 0.5,
+     "volume": 16.9,
+     "minorShare": 0.0,
+     "leftShare": 0.38,
+     "busiestLegShare": 0.55,
+     "why": [
+      "equal roads, moderate traffic (17 cars)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hw-870039:3",
+   "kind": "highway-approach",
+   "at": {
+    "x": -2958.0,
+    "z": -782.0
+   },
+   "radius": 863.0,
+   "impact": 2341.0,
+   "qualifies": true,
+   "why": [
+    "5195 vehicles/h through it",
+    "1126 m queue, 20 cars stopped, speed 84 % of the limit",
+    "highway approach / city entrance (weight 2.5)"
+   ],
+   "volumePerHour": 5195.0,
+   "severity": 102.7,
+   "chirperComplaints": 0,
+   "vehicles": 113,
+   "stopped": 20,
+   "speedRatio": 0.84,
+   "lengthM": 1126.0,
+   "roads": {
+    "Highway Oneway - 3 lanes": 8,
+    "Highway Oneway - 2 lanes": 1
+   },
+   "segments": [
+    "1137782:3",
+    "870062:3",
+    "1137749:3",
+    "1137752:3",
+    "1137753:3",
+    "1137751:3",
+    "870217:3",
+    "1137808:3",
+    "870255:3"
+   ],
+   "worstJunction": {
+    "id": "729738:3",
+    "at": {
+     "x": -2958.0,
+     "z": -782.0
+    },
+    "legs": 2,
+    "control": "uncontrolled",
+    "waiting": 0.1
+   },
+   "suggestedRemedy": "entry-capacity: 8 x Highway Oneway - 2 lanes -> Highway Oneway - 3 lanes, 3 x Highway Oneway - 3 lanes -> Highway Oneway - 4 lanes at the queue head (-2958,-782), 6916 m in from the map edge: a lane drop (Highway Oneway - 3 lanes -> Highway Oneway - 2 lanes)",
+   "alreadyTried": [],
+   "plan": [
+    {
+     "step": "entry-capacity",
+     "ok": true,
+     "detail": "8 x Highway Oneway - 2 lanes -> Highway Oneway - 3 lanes, 3 x Highway Oneway - 3 lanes -> Highway Oneway - 4 lanes at the queue head (-2958,-782), 6916 m in from the map edge: a lane drop (Highway Oneway - 3 lanes -> Highway Oneway - 2 lanes)"
+    },
+    {
+     "step": "entry-lights",
+     "ok": false,
+     "detail": "no traffic lights right behind the exit"
+    },
+    {
+     "step": "extra-ramp",
+     "ok": false,
+     "detail": "recommendation only - the highway is a bridge / elevated there"
+    },
+    {
+     "step": "spread-load",
+     "ok": false,
+     "detail": "the idle connection at (2311,7172) already has the biggest roads on its route"
+    },
+    {
+     "step": "recommend",
+     "ok": false,
+     "detail": ""
+    }
+   ],
+   "approach": {
+    "connection": "718596:3",
+    "road": "Highway Oneway - 2 lanes",
+    "mapEdge": {
+     "x": -5058.0,
+     "z": -7172.0
+    },
+    "tracedM": 7437.0,
+    "firstEntry": {
+     "node": "489432:3",
+     "x": -3508.0,
+     "z": -3124.0,
+     "fromMapEdgeM": 4427.0
+    },
+    "last2km": {
+     "vehicles": 19.6,
+     "stoppedShare": 0.0,
+     "speedRatio": 0.84
+    },
+    "queueM": 1126.0,
+    "queueStarts": "(-2958,-782), 6916 m in from the map edge: a lane drop (Highway Oneway - 3 lanes -> Highway Oneway - 2 lanes)",
+    "queues": [
+     {
+      "lengthM": 1074.0,
+      "sev": 100.1,
+      "head": "(-2958,-782), 6916 m in from the map edge: a lane drop (Highway Oneway - 3 lanes -> Highway Oneway - 2 lanes)"
+     },
+     {
+      "lengthM": 53.0,
+      "sev": 2.6,
+      "head": "(-3164,-2110), 5534 m in from the map edge: at a city entry (ramp / junction)"
+     }
+    ],
+    "jamAtEntry": false,
+    "severity": 102.7,
+    "ownedShareOfQueue": 1.0
+   }
+  },
+  {
+   "id": "hs-1207897:3",
+   "kind": "highway",
+   "at": {
+    "x": -3821.0,
+    "z": -171.0
+   },
+   "radius": 296.0,
+   "impact": 1121.0,
+   "qualifies": true,
+   "why": [
+    "947 vehicles/h through it",
+    "651 m queue, 11 cars stopped, speed 9 % of the limit",
+    "highway (weight 2)"
+   ],
+   "volumePerHour": 947.0,
+   "severity": 16.3,
+   "chirperComplaints": 0,
+   "vehicles": 18,
+   "stopped": 11,
+   "speedRatio": 0.09,
+   "lengthM": 651.0,
+   "roads": {
+    "Highway Oneway - 3 lanes": 4
+   },
+   "segments": [
+    "870288:3",
+    "1137758:3",
+    "1137802:3",
+    "1137774:3"
+   ],
+   "worstJunction": {
+    "id": "1207897:3",
+    "at": {
+     "x": -3777.0,
+     "z": 151.0
+    },
+    "legs": 3,
+    "control": "traffic lights",
+    "waiting": 2.0
+   },
+   "suggestedRemedy": "entry-capacity: 6 x Highway Oneway - 3 lanes -> Highway Oneway - 4 lanes at the queue head (-3777,151): end of the jammed highway stretch at a junction / ramp",
+   "alreadyTried": [],
+   "plan": [
+    {
+     "step": "entry-capacity",
+     "ok": true,
+     "detail": "6 x Highway Oneway - 3 lanes -> Highway Oneway - 4 lanes at the queue head (-3777,151): end of the jammed highway stretch at a junction / ramp"
+    },
+    {
+     "step": "entry-lights",
+     "ok": true,
+     "detail": "switch off the lights at 1207897:3, 1207901:3, 1207912:3, 1207941:3, 1207913:3, 1208102:3, 1208073:3, 1207972:3, 1208100:3, 1207916:3, 1208090:3, 1207943:3, 1208058:3, 1208044:3, 1208101:3, 1208091:3, 1207971:3, 1208033:3, 1207944:3 behind the exit"
+    },
+    {
+     "step": "extra-ramp",
+     "ok": true,
+     "detail": "new exit ramp (Highway Oneway - 1 lane) from the highway at (-3859,-443), 600 m before the jam, to the city road at (-3738,-306), so traffic splits before the bottleneck"
+    },
+    {
+     "step": "spread-load",
+     "ok": false,
+     "detail": "the idle connection at (2311,7172) already has the biggest roads on its route"
+    },
+    {
+     "step": "recommend",
+     "ok": false,
+     "detail": ""
+    }
+   ],
+   "approach": {
+    "road": "Highway Oneway - 3 lanes",
+    "mapEdge": {
+     "x": -3866.0,
+     "z": -493.0
+    },
+    "tracedM": 651.0,
+    "firstEntry": {
+     "node": "1207897:3",
+     "x": -3777.0,
+     "z": 151.0,
+     "fromMapEdgeM": -1.0
+    },
+    "last2km": {
+     "vehicles": 0.0,
+     "stoppedShare": 0.0,
+     "speedRatio": 1.0
+    },
+    "queueM": 651.0,
+    "queueStarts": "(-3777,151): end of the jammed highway stretch at a junction / ramp",
+    "queues": [
+     {
+      "lengthM": 651.0,
+      "sev": 16.3,
+      "head": "(-3777,151): end of the jammed highway stretch at a junction / ramp"
+     }
+    ],
+    "jamAtEntry": true,
+    "severity": 16.3,
+    "ownedShareOfQueue": 1.0
+   }
+  },
+  {
+   "id": "hs-1208053:3",
+   "kind": "local",
+   "at": {
+    "x": -21.0,
+    "z": -1698.0
+   },
+   "radius": 40.0,
+   "impact": 263.0,
+   "qualifies": true,
+   "why": [
+    "1929 vehicles/h through it",
+    "112 m queue, 6 cars stopped, speed 19 % of the limit",
+    "arterial road (weight 1.5)"
+   ],
+   "volumePerHour": 1929.0,
+   "severity": 9.5,
+   "chirperComplaints": 0,
+   "vehicles": 12,
+   "stopped": 6,
+   "speedRatio": 0.19,
+   "lengthM": 112.0,
+   "roads": {
+    "Large Road": 1
+   },
+   "segments": [
+    "729526:3"
+   ],
+   "worstJunction": {
+    "id": "1208053:3",
+    "at": {
+     "x": -21.0,
+     "z": -1642.0
+    },
+    "legs": 4,
+    "control": "traffic lights",
+    "waiting": 5.3
+   },
+   "suggestedRemedy": "controls: 1208053:3: Traffic Lights -> No Lights (0,70, main road with light side traffic (10 % of 31 cars from the side roads): side roads yield, the main flow never stops); 1208130:3: Traffic Lights -> No Lights (0,70, main road with light side traffic (5 % of 17 cars from the side roads): side roads yield, the main flow never stops)",
+   "alreadyTried": [],
+   "plan": [
+    {
+     "step": "controls",
+     "ok": true,
+     "detail": "1208053:3: Traffic Lights -> No Lights (0,70, main road with light side traffic (10 % of 31 cars from the side roads): side roads yield, the main flow never stops); 1208130:3: Traffic Lights -> No Lights (0,70, main road with light side traffic (5 % of 17 cars from the side roads): side roads yield, the main flow never stops)"
+    },
+    {
+     "step": "upgrade",
+     "ok": false,
+     "detail": "no segment has a bigger unlocked road type"
+    },
+    {
+     "step": "one-way-pair",
+     "ok": true,
+     "detail": "make the corridor (1 segments) one-way towards (-21,-1754) and the parallel street 105 m away (1 segments) one-way back"
+    },
+    {
+     "step": "bypass-road",
+     "ok": false,
+     "detail": "recommendation only - no free strip for a parallel road: an existing road runs right there at (-141,-1658)"
+    },
+    {
+     "step": "highway-link",
+     "ok": true,
+     "detail": "build a Medium Road link (172 m) from the corridor end (-21,-1642) to highway access 1156950:3 (-21,-1470)"
+    }
+   ],
+   "junctions": [
+    {
+     "node": "1208053:3",
+     "at": {
+      "x": -21.0,
+      "z": -1642.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "No Lights",
+     "size": "large",
+     "confidence": 0.7,
+     "volume": 30.9,
+     "minorShare": 0.1,
+     "leftShare": 0.0,
+     "busiestLegShare": 0.52,
+     "why": [
+      "main road with light side traffic (10 % of 31 cars from the side roads): side roads yield, the main flow never stops"
+     ]
+    },
+    {
+     "node": "1208130:3",
+     "at": {
+      "x": -21.0,
+      "z": -1754.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "No Lights",
+     "size": "large",
+     "confidence": 0.7,
+     "volume": 16.7,
+     "minorShare": 0.05,
+     "leftShare": 0.0,
+     "busiestLegShare": 0.7,
+     "why": [
+      "main road with light side traffic (5 % of 17 cars from the side roads): side roads yield, the main flow never stops"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chirp-264_-3848",
+   "kind": "local",
+   "at": {
+    "x": 341.0,
+    "z": -3848.0
+   },
+   "radius": 121.0,
+   "impact": 259.0,
+   "qualifies": true,
+   "why": [
+    "834 vehicles/h through it",
+    "536 m queue, 0 cars stopped, speed 42 % of the limit",
+    "local street (weight 1)"
+   ],
+   "volumePerHour": 834.0,
+   "severity": 11.1,
+   "chirperComplaints": 2,
+   "vehicles": 8,
+   "stopped": 0,
+   "speedRatio": 0.42,
+   "lengthM": 536.0,
+   "roads": {
+    "Small Road": 4
+   },
+   "segments": [
+    "1212266:3",
+    "1212322:3",
+    "1212824:3",
+    "1213148:3"
+   ],
+   "worstJunction": {
+    "id": "962378:3",
+    "at": {
+     "x": 320.0,
+     "z": -3848.0
+    },
+    "legs": 4,
+    "control": "uncontrolled",
+    "waiting": 0.3
+   },
+   "suggestedRemedy": "controls: 1207894:3: Traffic Lights -> Roundabout (0,60, similar roads with balanced flows (busiest leg 37 % of 7 cars): a roundabout keeps everyone moving); 962572:3: No Lights -> Roundabout (0,75, similar roads with balanced flows (busiest leg 36 % of 7 cars) and many left turns (63 %): a roundabout keeps everyone moving); 962378:3: No Lights -> Roundabout (0,60, similar roads with balanced flows (busiest leg 38 % of 8 cars): a roundabout keeps everyone moving); 962391:7: No Lights -> Roundabout (0,60, similar roads with balanced flows (busiest leg 39 % of 6 cars): a roundabout keeps everyone moving); 962273:3: No Lights -> Roundabout (0,60, similar roads with balanced flows (busiest leg 34 % of 9 cars): a roundabout keeps everyone moving)",
+   "alreadyTried": [],
+   "plan": [
+    {
+     "step": "controls",
+     "ok": true,
+     "detail": "1207894:3: Traffic Lights -> Roundabout (0,60, similar roads with balanced flows (busiest leg 37 % of 7 cars): a roundabout keeps everyone moving); 962572:3: No Lights -> Roundabout (0,75, similar roads with balanced flows (busiest leg 36 % of 7 cars) and many left turns (63 %): a roundabout keeps everyone moving); 962378:3: No Lights -> Roundabout (0,60, similar roads with balanced flows (busiest leg 38 % of 8 cars): a roundabout keeps everyone moving); 962391:7: No Lights -> Roundabout (0,60, similar roads with balanced flows (busiest leg 39 % of 6 cars): a roundabout keeps everyone moving); 962273:3: No Lights -> Roundabout (0,60, similar roads with balanced flows (busiest leg 34 % of 9 cars): a roundabout keeps everyone moving)"
+    },
+    {
+     "step": "upgrade",
+     "ok": true,
+     "detail": "4 x Small Road -> Medium Road along the corridor (segments that would hit buildings are skipped)"
+    },
+    {
+     "step": "one-way-pair",
+     "ok": true,
+     "detail": "make the corridor (2 segments) one-way towards (512,-3848) and the parallel street 105 m away (2 segments) one-way back"
+    },
+    {
+     "step": "bypass-road",
+     "ok": false,
+     "detail": "recommendation only - no free strip for a parallel road: an existing road runs right there at (216,-3968)"
+    },
+    {
+     "step": "highway-link",
+     "ok": false,
+     "detail": "no highway access within 900 m"
+    }
+   ],
+   "junctions": [
+    {
+     "node": "1207894:3",
+     "at": {
+      "x": 512.0,
+      "z": -3848.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "Roundabout",
+     "size": "medium",
+     "confidence": 0.6,
+     "volume": 7.4,
+     "minorShare": 0.68,
+     "leftShare": 0.0,
+     "busiestLegShare": 0.37,
+     "why": [
+      "similar roads with balanced flows (busiest leg 37 % of 7 cars): a roundabout keeps everyone moving"
+     ]
+    },
+    {
+     "node": "962572:3",
+     "at": {
+      "x": 320.0,
+      "z": -3736.0
+     },
+     "current": "No Lights",
+     "predicted": "Roundabout",
+     "size": "small",
+     "confidence": 0.75,
+     "volume": 6.8,
+     "minorShare": 0.0,
+     "leftShare": 0.63,
+     "busiestLegShare": 0.36,
+     "why": [
+      "similar roads with balanced flows (busiest leg 36 % of 7 cars) and many left turns (63 %): a roundabout keeps everyone moving"
+     ]
+    },
+    {
+     "node": "962378:3",
+     "at": {
+      "x": 320.0,
+      "z": -3848.0
+     },
+     "current": "No Lights",
+     "predicted": "Roundabout",
+     "size": "small",
+     "confidence": 0.6,
+     "volume": 8.3,
+     "minorShare": 0.0,
+     "leftShare": 0.0,
+     "busiestLegShare": 0.38,
+     "why": [
+      "similar roads with balanced flows (busiest leg 38 % of 8 cars): a roundabout keeps everyone moving"
+     ]
+    },
+    {
+     "node": "962484:3",
+     "at": {
+      "x": 200.0,
+      "z": -3960.0
+     },
+     "current": "No Lights",
+     "predicted": "No Lights",
+     "size": "small",
+     "confidence": 0.5,
+     "volume": 7.4,
+     "minorShare": 0.0,
+     "leftShare": 0.0,
+     "busiestLegShare": 0.41,
+     "why": [
+      "equal roads, moderate traffic (7 cars)"
+     ]
+    },
+    {
+     "node": "962391:7",
+     "at": {
+      "x": 200.0,
+      "z": -3736.0
+     },
+     "current": "No Lights",
+     "predicted": "Roundabout",
+     "size": "small",
+     "confidence": 0.6,
+     "volume": 5.8,
+     "minorShare": 0.0,
+     "leftShare": 0.0,
+     "busiestLegShare": 0.39,
+     "why": [
+      "similar roads with balanced flows (busiest leg 39 % of 6 cars): a roundabout keeps everyone moving"
+     ]
+    },
+    {
+     "node": "962273:3",
+     "at": {
+      "x": 200.0,
+      "z": -3848.0
+     },
+     "current": "No Lights",
+     "predicted": "Roundabout",
+     "size": "small",
+     "confidence": 0.6,
+     "volume": 9.3,
+     "minorShare": 0.0,
+     "leftShare": 0.0,
+     "busiestLegShare": 0.34,
+     "why": [
+      "similar roads with balanced flows (busiest leg 34 % of 9 cars): a roundabout keeps everyone moving"
+     ]
+    },
+    {
+     "node": "962365:3",
+     "at": {
+      "x": 320.0,
+      "z": -3960.0
+     },
+     "current": "No Lights",
+     "predicted": "No Lights",
+     "size": "small",
+     "confidence": 0.7,
+     "volume": 3.2,
+     "minorShare": 0.0,
+     "leftShare": 0.0,
+     "busiestLegShare": 0.55,
+     "why": [
+      "light traffic (3 cars on the approaches): priority rules are enough, lights or stops only add waiting"
+     ]
+    },
+    {
+     "node": "962373:3",
+     "at": {
+      "x": 296.0,
+      "z": -3960.0
+     },
+     "current": "No Lights",
+     "predicted": "No Lights",
+     "size": "small",
+     "confidence": 0.7,
+     "volume": 3.9,
+     "minorShare": 0.0,
+     "leftShare": 0.0,
+     "busiestLegShare": 0.62,
+     "why": [
+      "light traffic (4 cars on the approaches): priority rules are enough, lights or stops only add waiting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hs-1208036:3",
+   "kind": "local",
+   "at": {
+    "x": -4148.0,
+    "z": -278.0
+   },
+   "radius": 79.0,
+   "impact": 246.0,
+   "qualifies": true,
+   "why": [
+    "899 vehicles/h through it",
+    "223 m queue, 4 cars stopped, speed 18 % of the limit",
+    "arterial road (weight 1.5)"
+   ],
+   "volumePerHour": 899.0,
+   "severity": 7.2,
+   "chirperComplaints": 0,
+   "vehicles": 8,
+   "stopped": 4,
+   "speedRatio": 0.18,
+   "lengthM": 223.0,
+   "roads": {
+    "XL Road Divided": 1,
+    "Medium Road": 1
+   },
+   "segments": [
+    "1212427:3",
+    "1212742:3"
+   ],
+   "worstJunction": {
+    "id": "1208036:3",
+    "at": {
+     "x": -4171.0,
+     "z": -247.0
+    },
+    "legs": 4,
+    "control": "traffic lights",
+    "waiting": 3.3
+   },
+   "suggestedRemedy": "controls: 1208127:3: Traffic Lights -> Roundabout (0,85, similar roads with balanced flows (busiest leg 40 % of 11 cars) and many left turns (38 %): a roundabout keeps everyone moving); 1208124:3: Traffic Lights -> Roundabout (0,75, similar roads with balanced flows (busiest leg 37 % of 9 cars) and many left turns (53 %): a roundabout keeps everyone moving)",
+   "alreadyTried": [],
+   "plan": [
+    {
+     "step": "controls",
+     "ok": true,
+     "detail": "1208127:3: Traffic Lights -> Roundabout (0,85, similar roads with balanced flows (busiest leg 40 % of 11 cars) and many left turns (38 %): a roundabout keeps everyone moving); 1208124:3: Traffic Lights -> Roundabout (0,75, similar roads with balanced flows (busiest leg 37 % of 9 cars) and many left turns (53 %): a roundabout keeps everyone moving)"
+    },
+    {
+     "step": "trial",
+     "ok": true,
+     "detail": "A/B trial at 1208037:3: Traffic Lights vs No Lights (model only 0,55 sure: side roads bring 52 % of only 12 cars: yielding should still work, lights would be borderline)"
+    },
+    {
+     "step": "upgrade",
+     "ok": true,
+     "detail": "1 x Medium Road -> Large Road along the corridor (segments that would hit buildings are skipped)"
+    },
+    {
+     "step": "one-way-pair",
+     "ok": true,
+     "detail": "make the corridor (1 segments) one-way towards (-4171,-247) and the parallel street 105 m away (1 segments) one-way back"
+    },
+    {
+     "step": "bypass-road",
+     "ok": true,
+     "detail": "build a Medium Road 120 m beside the corridor, joined to its ends ((-4305,-341) -> (-4290,-230))"
+    },
+    {
+     "step": "highway-link",
+     "ok": true,
+     "detail": "build a Medium Road link (547 m) from the corridor end (-4171,-247) to highway access 1207901:3 (-3799,154)"
+    }
+   ],
+   "junctions": [
+    {
+     "node": "1208036:3",
+     "at": {
+      "x": -4171.0,
+      "z": -247.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "Traffic Lights",
+     "size": "large",
+     "confidence": 0.7,
+     "volume": 16.4,
+     "minorShare": 0.48,
+     "leftShare": 0.41,
+     "busiestLegShare": 0.31,
+     "why": [
+      "main road meets side roads with heavy cross traffic (48 % of 16 cars from the side roads): they need their own green phase"
+     ]
+    },
+    {
+     "node": "1208037:3",
+     "at": {
+      "x": -4062.0,
+      "z": -262.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "No Lights",
+     "size": "large",
+     "confidence": 0.55,
+     "volume": 11.8,
+     "minorShare": 0.52,
+     "leftShare": 0.74,
+     "busiestLegShare": 0.43,
+     "why": [
+      "side roads bring 52 % of only 12 cars: yielding should still work, lights would be borderline"
+     ]
+    },
+    {
+     "node": "1208127:3",
+     "at": {
+      "x": -4078.0,
+      "z": -373.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "Roundabout",
+     "size": "medium",
+     "confidence": 0.85,
+     "volume": 11.0,
+     "minorShare": 0.0,
+     "leftShare": 0.38,
+     "busiestLegShare": 0.4,
+     "why": [
+      "similar roads with balanced flows (busiest leg 40 % of 11 cars) and many left turns (38 %): a roundabout keeps everyone moving"
+     ]
+    },
+    {
+     "node": "1208124:3",
+     "at": {
+      "x": -4186.0,
+      "z": -358.0
+     },
+     "current": "Traffic Lights",
+     "predicted": "Roundabout",
+     "size": "medium",
+     "confidence": 0.75,
+     "volume": 9.5,
+     "minorShare": 0.0,
+     "leftShare": 0.53,
+     "busiestLegShare": 0.37,
+     "why": [
+      "similar roads with balanced flows (busiest leg 37 % of 9 cars) and many left turns (53 %): a roundabout keeps everyone moving"
+     ]
+    }
+   ]
+  }
+ ],
+ "severeAbove": 40.0,
+ "roundabouts": {
+  "tried": 18,
+  "kept": 3
+ },
+ "autoTraffic": false
+}

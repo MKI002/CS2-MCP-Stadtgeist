@@ -1,0 +1,127 @@
+{
+ "vehicles": 140,
+ "delayIndex": 0.864,
+ "stoppedShare": 0.386,
+ "vehiclesWaitingAtJunctions": 6,
+ "queuedBehind": {
+  "Continuing": 82,
+  "Crossing": 7
+ },
+ "bottlenecks": 2,
+ "accidents": 0,
+ "flowIndex": 0.203,
+ "worstSegments": [
+  {
+   "id": "870267:3",
+   "prefab": "Highway Twoway - 4 lanes",
+   "at": {
+    "x": -110.0,
+    "z": -1470.0
+   },
+   "flowIndex": 0.06,
+   "vehicles": 41,
+   "stopped": 16,
+   "lanes": 8,
+   "speedRatio": 0.03,
+   "vehiclesPerLaneKm": 28.6
+  },
+  {
+   "id": "870059:3",
+   "prefab": "Highway Twoway - 4 lanes",
+   "at": {
+    "x": -249.0,
+    "z": -1470.0
+   },
+   "flowIndex": 0.07,
+   "vehicles": 21,
+   "stopped": 18,
+   "lanes": 8,
+   "speedRatio": 0.01,
+   "vehiclesPerLaneKm": 26.5
+  },
+  {
+   "id": "870309:3",
+   "prefab": "Highway Twoway - 4 lanes",
+   "at": {
+    "x": -347.0,
+    "z": -1470.0
+   },
+   "flowIndex": 0.07,
+   "vehicles": 8,
+   "stopped": 3,
+   "lanes": 4,
+   "speedRatio": 0.18,
+   "vehiclesPerLaneKm": 20.2
+  },
+  {
+   "id": "870282:3",
+   "prefab": "Highway Twoway - 4 lanes",
+   "at": {
+    "x": -446.0,
+    "z": -1470.0
+   },
+   "flowIndex": 0.09,
+   "vehicles": 2,
+   "stopped": 0,
+   "lanes": 4,
+   "speedRatio": 0.25,
+   "vehiclesPerLaneKm": 5.0
+  },
+  {
+   "id": "1212857:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": -86.0,
+    "z": -1754.0
+   },
+   "flowIndex": 0.11,
+   "vehicles": 0,
+   "stopped": 0,
+   "lanes": 24,
+   "speedRatio": 1.0,
+   "vehiclesPerLaneKm": 0.0
+  },
+  {
+   "id": "870227:3",
+   "prefab": "Highway Twoway - 4 lanes",
+   "at": {
+    "x": -544.0,
+    "z": -1470.0
+   },
+   "flowIndex": 0.11,
+   "vehicles": 2,
+   "stopped": 0,
+   "lanes": 8,
+   "speedRatio": 0.5,
+   "vehiclesPerLaneKm": 2.5
+  },
+  {
+   "id": "1213068:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 34.0,
+    "z": -1642.0
+   },
+   "flowIndex": 0.12,
+   "vehicles": 2,
+   "stopped": 0,
+   "lanes": 12,
+   "speedRatio": 0.5,
+   "vehiclesPerLaneKm": 1.5
+  },
+  {
+   "id": "729526:3",
+   "prefab": "Large Road",
+   "at": {
+    "x": -21.0,
+    "z": -1698.0
+   },
+   "flowIndex": 0.14,
+   "vehicles": 14,
+   "stopped": 9,
+   "lanes": 32,
+   "speedRatio": 0.13,
+   "vehiclesPerLaneKm": 3.9
+  }
+ ]
+}

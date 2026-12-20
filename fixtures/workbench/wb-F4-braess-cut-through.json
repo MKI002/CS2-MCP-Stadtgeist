@@ -1,0 +1,297 @@
+{
+ "Name": "A short estate cut-through pours cars into the jammed arterial junction; roundabouts and widening were already tried",
+ "Snapshot": {
+  "Problem": {
+   "Id": "traffic:congestion:f4",
+   "Kind": "traffic",
+   "X": 0,
+   "Z": 0,
+   "Radius": 200,
+   "Severity": 90,
+   "Segs": [
+    "hy"
+   ],
+   "Nodes": [
+    "h"
+   ]
+  },
+  "Nodes": [
+   {
+    "Id": "h",
+    "X": 0,
+    "Z": 0,
+    "Control": "Traffic Lights"
+   },
+   {
+    "Id": "x",
+    "X": -200,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "y",
+    "X": 400,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "k",
+    "X": 0,
+    "Z": -150,
+    "Control": "none"
+   },
+   {
+    "Id": "m",
+    "X": -200,
+    "Z": -150,
+    "Control": "none"
+   },
+   {
+    "Id": "q",
+    "X": -200,
+    "Z": -600,
+    "Control": "none"
+   },
+   {
+    "Id": "r",
+    "X": 400,
+    "Z": -600,
+    "Control": "none"
+   },
+   {
+    "Id": "t",
+    "X": 0,
+    "Z": 200,
+    "Control": "none"
+   }
+  ],
+  "Segs": [
+   {
+    "Id": "xh",
+    "A": "x",
+    "B": "h",
+    "Prefab": "Large Road",
+    "Cls": 2,
+    "Lanes": 6,
+    "Length": 200,
+    "Flow": 1500,
+    "Capacity": 2700.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "hy",
+    "A": "h",
+    "B": "y",
+    "Prefab": "Large Road",
+    "Cls": 2,
+    "Lanes": 6,
+    "Length": 400,
+    "Flow": 2900,
+    "Capacity": 2700.0,
+    "SpeedRatio": 0.33
+   },
+   {
+    "Id": "kh",
+    "A": "k",
+    "B": "h",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 150,
+    "Flow": 700,
+    "Capacity": 500.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "mk",
+    "A": "m",
+    "B": "k",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 200,
+    "Flow": 700,
+    "Capacity": 500.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "mq",
+    "A": "m",
+    "B": "q",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 450,
+    "Flow": 300,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0,
+    "Homes": 16
+   },
+   {
+    "Id": "qr",
+    "A": "q",
+    "B": "r",
+    "Prefab": "Large Road",
+    "Cls": 2,
+    "Lanes": 6,
+    "Length": 600,
+    "Flow": 400,
+    "Capacity": 2700.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "ry",
+    "A": "r",
+    "B": "y",
+    "Prefab": "Large Road",
+    "Cls": 2,
+    "Lanes": 6,
+    "Length": 600,
+    "Flow": 500,
+    "Capacity": 2700.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "ht",
+    "A": "h",
+    "B": "t",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 200,
+    "Flow": 200,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0
+   }
+  ],
+  "Routes": [
+   {
+    "Id": "estate-east",
+    "Segs": [
+     "mk",
+     "kh",
+     "hy"
+    ],
+    "Vph": 700,
+    "FromArea": "Estate",
+    "ToArea": "East",
+    "FromX": -200,
+    "FromZ": -150,
+    "ToX": 400,
+    "ToZ": 0
+   },
+   {
+    "Id": "west-east",
+    "Segs": [
+     "xh",
+     "hy"
+    ],
+    "Vph": 2200,
+    "FromArea": "West",
+    "ToArea": "East",
+    "FromX": -200,
+    "FromZ": 0,
+    "ToX": 400,
+    "ToZ": 0
+   },
+   {
+    "Id": "north",
+    "Segs": [
+     "xh",
+     "ht"
+    ],
+    "Vph": 200,
+    "FromArea": "West",
+    "ToArea": "North",
+    "FromX": -200,
+    "FromZ": 0,
+    "ToX": 0,
+    "ToZ": 200
+   }
+  ],
+  "Movements": [
+   {
+    "Node": "h",
+    "From": "kh",
+    "To": "hy",
+    "Turn": "R",
+    "Vph": 700
+   },
+   {
+    "Node": "h",
+    "From": "xh",
+    "To": "hy",
+    "Turn": "S",
+    "Vph": 2200
+   },
+   {
+    "Node": "h",
+    "From": "xh",
+    "To": "ht",
+    "Turn": "L",
+    "Vph": 200
+   }
+  ],
+  "History": [
+   {
+    "Signature": "junction-redesign:small roundabout at junction h (0,0)",
+    "Result": "rolled-back",
+    "X": 0,
+    "Z": 0,
+    "SeverityAt": 90,
+    "Time": "2026-11-07T19:00:00"
+   },
+   {
+    "Signature": "junction-redesign:medium roundabout at junction h (0,0)",
+    "Result": "rolled-back",
+    "X": 0,
+    "Z": 0,
+    "SeverityAt": 90,
+    "Time": "2026-11-07T19:00:00"
+   },
+   {
+    "Signature": "junction-redesign:large roundabout at junction h (0,0)",
+    "Result": "rolled-back",
+    "X": 0,
+    "Z": 0,
+    "SeverityAt": 90,
+    "Time": "2026-11-07T19:30:00"
+   },
+   {
+    "Signature": "junction-redesign:diamond interchange at junction h (0,0)",
+    "Result": "rolled-back",
+    "X": 0,
+    "Z": 0,
+    "SeverityAt": 88,
+    "Time": "2026-11-07T20:30:00"
+   },
+   {
+    "Signature": "hierarchy:upgrade 1 corridor segment(s) to the next road class",
+    "Result": "failed",
+    "X": 0,
+    "Z": 0,
+    "SeverityAt": 90,
+    "Time": "2026-11-07T20:00:00"
+   }
+  ],
+  "Money": 3000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 5,
+    "Generator": "removal",
+    "TitleContains": "kh",
+    "Viable": true
+   },
+   {
+    "Rung": 4
+   }
+  ],
+  "Blocked": [
+   "large roundabout at junction h (0,0)",
+   "diamond interchange at junction h (0,0)"
+  ],
+  "Current": 5
+ }
+}

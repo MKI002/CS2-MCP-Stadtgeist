@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "revision": 1,
+  "city": "Teststadt",
+  "created": "2026-11-08T10:00:00",
+  "goal": {
+    "text": "Build a city of 10 000 residents, money stable, happiness at least 4/5",
+    "population": 10000,
+    "reserveFor": 250000,
+    "speed": "asap",
+    "bounds": {
+      "minHappiness": 4.0,
+      "moneyStable": true,
+      "minMoney": 0
+    }
+  },
+  "basis": {
+    "population": 6400,
+    "wind": {
+      "x": 0.7,
+      "z": -0.2
+    },
+    "center": {
+      "x": 120.0,
+      "z": -300.0
+    },
+    "bounds": {
+      "min": {
+        "x": -3000.0,
+        "z": -3000.0
+      },
+      "max": {
+        "x": 3000.0,
+        "z": 3000.0
+      }
+    },
+    "cell": 128.0
+  },
+  "phases": [
+    {
+      "id": "P1",
+      "population": 10000,
+      "radius": 1400.0
+    },
+    {
+      "id": "P2",
+      "population": 50000
+    }
+  ],
+  "corridors": [
+    {
+      "id": "A1",
+      "kind": "arterial",
+      "points": [
+        {
+          "x": -900.0,
+          "z": 300.0
+        },
+        {
+          "x": 900.0,
+          "z": 300.0
+        }
+      ],
+      "reserve": 40.0,
+      "phase": "P1",
+      "prefab": "Four-Lane Road",
+      "upgradeTo": "Six-Lane Road",
+      "why": "east-west spine through Harbor Flats"
+    },
+    {
+      "id": "C2",
+      "kind": "collector",
+      "points": [
+        {
+          "x": -150.0,
+          "z": 620.0
+        },
+        {
+          "x": 420.0,
+          "z": 640.0
+        }
+      ],
+      "reserve": 25.0,
+      "phase": "P1",
+      "prefab": "Medium Road",
+      "why": "takes the north-east suburbs to the highway"
+    }
+  ],
+  "sites": [
+    {
+      "id": "X1",
+      "kind": "interchange",
+      "at": {
+        "x": 450.0,
+        "z": 650.0
+      },
+      "radius": 180.0,
+      "phase": "P2",
+      "corridors": [
+        "C2"
+      ],
+      "why": "highway access for the north-east"
+    }
+  ],
+  "districts": [
+    {
+      "id": "D1",
+      "name": "Harbor Flats",
+      "role": "residential-medium",
+      "polygon": [
+        {
+          "x": -680.0,
+          "z": 60.0
+        },
+        {
+          "x": -80.0,
+          "z": 60.0
+        },
+        {
+          "x": -80.0,
+          "z": 660.0
+        },
+        {
+          "x": -680.0,
+          "z": 660.0
+        }
+      ],
+      "phase": "P1",
+      "capacity": 6000,
+      "why": "flat land upwind of the port industry"
+    }
+  ],
+  "transit": [
+    {
+      "id": "T1",
+      "mode": "bus",
+      "corridor": "A1",
+      "stops": [
+        {
+          "x": -400.0,
+          "z": 300.0
+        },
+        {
+          "x": 0.0,
+          "z": 300.0
+        },
+        {
+          "x": 400.0,
+          "z": 300.0
+        }
+      ],
+      "phase": "P1"
+    }
+  ],
+  "rules": {
+    "industryPlume": 700.0,
+    "minBuffer": 300.0
+  },
+  "revisions": [
+    {
+      "revision": 1,
+      "population": 0,
+      "trigger": "initial plan from goal and map",
+      "changes": [
+        "spine A1",
+        "district D1"
+      ]
+    }
+  ],
+  "stub": true
+}

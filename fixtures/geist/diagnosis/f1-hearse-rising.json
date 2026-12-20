@@ -1,0 +1,7693 @@
+{
+ "description": "F1: hearse backlog grows 50-fold within hours (real counts 18.10. 19:29-20:51); capacity, not traffic, is the cause.",
+ "goal": {
+  "text": "250k residents as fast as possible, stable income, happiness at least 4/5",
+  "population": 250000,
+  "speed": "asap",
+  "bounds": {
+   "minHappiness": 4,
+   "moneyStable": true,
+   "minMoney": 0
+  }
+ },
+ "frames": [
+  {
+   "hour": 20,
+   "gameTime": "2028-01-10 20:00",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 5,
+     "counts": {
+      "Hearse Notification": 5
+     },
+     "items": [
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4574.6,
+        "y": 50.0,
+        "z": -699.1
+       },
+       "target": "31539:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4499.3,
+        "y": 50.0,
+        "z": -741.5
+       },
+       "target": "79116:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4701.2,
+        "y": 50.0,
+        "z": -300.8
+       },
+       "target": "19964:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4090.7,
+        "y": 50.0,
+        "z": -498.1
+       },
+       "target": "23871:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4634.8,
+        "y": 50.0,
+        "z": -295.8
+       },
+       "target": "18275:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-748531",
+       "kind": "local",
+       "at": {
+        "x": -101,
+        "z": -5
+       },
+       "radius": 160,
+       "impact": 630,
+       "qualifies": true,
+       "why": [
+        "1500 vehicles/h through it",
+        "600 m queue, 40 cars stopped, speed 30% of the limit"
+       ],
+       "volumePerHour": 1500,
+       "severity": 120,
+       "chirperComplaints": 0,
+       "vehicles": 80,
+       "stopped": 40,
+       "speedRatio": 0.3,
+       "lengthM": 600,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [
+     {
+      "key": "service-outgrown:deathcare:41210:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~30, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 240,
+       "z": -2138
+      },
+      "building": "41210:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 30,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:deathcare:88123:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~22, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 251,
+       "z": -4304
+      },
+      "building": "88123:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 22,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:garbage:30111:2",
+      "text": "Building (garbage) is outgrown: capacity 20, area need ~31, in use 20.",
+      "count": 1,
+      "where": {
+       "x": 80,
+       "z": -1128
+      },
+      "building": "30111:2",
+      "service": "garbage",
+      "verdict": "outgrown",
+      "capacity": 20,
+      "need": 31,
+      "inUse": 20,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:elementary:51000:1",
+      "text": "Building (elementary) is outgrown: capacity 300, area need ~520, in use 300.",
+      "count": 1,
+      "where": {
+       "x": -600,
+       "z": -900
+      },
+      "building": "51000:1",
+      "service": "elementary",
+      "verdict": "outgrown",
+      "capacity": 300,
+      "need": 520,
+      "inUse": 300,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-oversized:police:61000:1",
+      "text": "Building (police) is oversized: capacity 20, area need ~3, in use 2.",
+      "count": 1,
+      "where": {
+       "x": 1800,
+       "z": 1200
+      },
+      "building": "61000:1",
+      "service": "police",
+      "verdict": "oversized",
+      "capacity": 20,
+      "need": 3,
+      "inUse": 2,
+      "proposal": "move it where more people live"
+     }
+    ],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  },
+  {
+   "hour": 24,
+   "gameTime": "2028-01-10 00:00",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 18,
+     "counts": {
+      "Hearse Notification": 18
+     },
+     "items": [
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4719.0,
+        "y": 50.0,
+        "z": -328.1
+       },
+       "target": "32186:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4333.3,
+        "y": 50.0,
+        "z": -848.4
+       },
+       "target": "35782:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4693.8,
+        "y": 50.0,
+        "z": -360.6
+       },
+       "target": "69955:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4652.6,
+        "y": 50.0,
+        "z": -816.3
+       },
+       "target": "59756:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4206.2,
+        "y": 50.0,
+        "z": -514.1
+       },
+       "target": "15293:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4425.3,
+        "y": 50.0,
+        "z": -710.1
+       },
+       "target": "81623:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4699.9,
+        "y": 50.0,
+        "z": -332.7
+       },
+       "target": "87363:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4378.6,
+        "y": 50.0,
+        "z": -551.2
+       },
+       "target": "5082:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4688.1,
+        "y": 50.0,
+        "z": -537.1
+       },
+       "target": "53640:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4442.5,
+        "y": 50.0,
+        "z": -786.4
+       },
+       "target": "94375:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4117.7,
+        "y": 50.0,
+        "z": -809.6
+       },
+       "target": "11589:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4512.5,
+        "y": 50.0,
+        "z": -759.3
+       },
+       "target": "17540:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4544.2,
+        "y": 50.0,
+        "z": -433.6
+       },
+       "target": "72874:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4250.4,
+        "y": 50.0,
+        "z": -603.0
+       },
+       "target": "79301:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4372.5,
+        "y": 50.0,
+        "z": -554.1
+       },
+       "target": "80354:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4439.9,
+        "y": 50.0,
+        "z": -326.0
+       },
+       "target": "15996:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4155.9,
+        "y": 50.0,
+        "z": -421.6
+       },
+       "target": "73264:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4244.6,
+        "y": 50.0,
+        "z": -714.5
+       },
+       "target": "60186:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-748531",
+       "kind": "local",
+       "at": {
+        "x": -101,
+        "z": -5
+       },
+       "radius": 160,
+       "impact": 630,
+       "qualifies": true,
+       "why": [
+        "1500 vehicles/h through it",
+        "600 m queue, 40 cars stopped, speed 30% of the limit"
+       ],
+       "volumePerHour": 1500,
+       "severity": 120,
+       "chirperComplaints": 0,
+       "vehicles": 80,
+       "stopped": 40,
+       "speedRatio": 0.3,
+       "lengthM": 600,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [
+     {
+      "key": "service-outgrown:deathcare:41210:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~30, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 240,
+       "z": -2138
+      },
+      "building": "41210:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 30,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:deathcare:88123:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~22, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 251,
+       "z": -4304
+      },
+      "building": "88123:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 22,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:garbage:30111:2",
+      "text": "Building (garbage) is outgrown: capacity 20, area need ~31, in use 20.",
+      "count": 1,
+      "where": {
+       "x": 80,
+       "z": -1128
+      },
+      "building": "30111:2",
+      "service": "garbage",
+      "verdict": "outgrown",
+      "capacity": 20,
+      "need": 31,
+      "inUse": 20,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:elementary:51000:1",
+      "text": "Building (elementary) is outgrown: capacity 300, area need ~520, in use 300.",
+      "count": 1,
+      "where": {
+       "x": -600,
+       "z": -900
+      },
+      "building": "51000:1",
+      "service": "elementary",
+      "verdict": "outgrown",
+      "capacity": 300,
+      "need": 520,
+      "inUse": 300,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-oversized:police:61000:1",
+      "text": "Building (police) is oversized: capacity 20, area need ~3, in use 2.",
+      "count": 1,
+      "where": {
+       "x": 1800,
+       "z": 1200
+      },
+      "building": "61000:1",
+      "service": "police",
+      "verdict": "oversized",
+      "capacity": 20,
+      "need": 3,
+      "inUse": 2,
+      "proposal": "move it where more people live"
+     }
+    ],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  },
+  {
+   "hour": 28,
+   "gameTime": "2028-01-10 04:00",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 78,
+     "counts": {
+      "Hearse Notification": 78
+     },
+     "items": [
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4039.1,
+        "y": 50.0,
+        "z": -601.6
+       },
+       "target": "60441:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4485.4,
+        "y": 50.0,
+        "z": -313.6
+       },
+       "target": "41966:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4459.8,
+        "y": 50.0,
+        "z": -372.4
+       },
+       "target": "50060:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3979.3,
+        "y": 50.0,
+        "z": -352.6
+       },
+       "target": "63163:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4787.8,
+        "y": 50.0,
+        "z": -220.4
+       },
+       "target": "13219:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4455.1,
+        "y": 50.0,
+        "z": -299.9
+       },
+       "target": "49843:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4108.7,
+        "y": 50.0,
+        "z": -471.6
+       },
+       "target": "77869:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3976.6,
+        "y": 50.0,
+        "z": -466.7
+       },
+       "target": "88819:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4737.5,
+        "y": 50.0,
+        "z": -656.5
+       },
+       "target": "88207:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3990.7,
+        "y": 50.0,
+        "z": -593.3
+       },
+       "target": "95510:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4802.1,
+        "y": 50.0,
+        "z": -716.7
+       },
+       "target": "41953:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4528.3,
+        "y": 50.0,
+        "z": -451.9
+       },
+       "target": "28884:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4707.9,
+        "y": 50.0,
+        "z": -539.2
+       },
+       "target": "15184:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4529.7,
+        "y": 50.0,
+        "z": -471.7
+       },
+       "target": "16058:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4153.5,
+        "y": 50.0,
+        "z": -455.4
+       },
+       "target": "57244:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4078.2,
+        "y": 50.0,
+        "z": -90.2
+       },
+       "target": "82490:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4289.4,
+        "y": 50.0,
+        "z": -392.9
+       },
+       "target": "4441:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4293.6,
+        "y": 50.0,
+        "z": -379.1
+       },
+       "target": "91894:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4605.1,
+        "y": 50.0,
+        "z": -814.5
+       },
+       "target": "93104:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4153.7,
+        "y": 50.0,
+        "z": -138.6
+       },
+       "target": "47009:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4843.4,
+        "y": 50.0,
+        "z": -185.7
+       },
+       "target": "75228:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4249.5,
+        "y": 50.0,
+        "z": -915.5
+       },
+       "target": "98120:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4271.5,
+        "y": 50.0,
+        "z": -951.0
+       },
+       "target": "98794:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4365.2,
+        "y": 50.0,
+        "z": -635.9
+       },
+       "target": "60460:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4538.1,
+        "y": 50.0,
+        "z": -641.5
+       },
+       "target": "95581:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4553.2,
+        "y": 50.0,
+        "z": -120.4
+       },
+       "target": "79148:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4771.5,
+        "y": 50.0,
+        "z": -931.0
+       },
+       "target": "21632:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4161.0,
+        "y": 50.0,
+        "z": -933.6
+       },
+       "target": "11693:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4600.8,
+        "y": 50.0,
+        "z": -375.3
+       },
+       "target": "64656:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4295.3,
+        "y": 50.0,
+        "z": -601.3
+       },
+       "target": "29255:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4160.5,
+        "y": 50.0,
+        "z": -875.2
+       },
+       "target": "57349:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4747.9,
+        "y": 50.0,
+        "z": -360.5
+       },
+       "target": "78743:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4405.2,
+        "y": 50.0,
+        "z": -370.6
+       },
+       "target": "6952:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4647.9,
+        "y": 50.0,
+        "z": -81.2
+       },
+       "target": "8180:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4842.0,
+        "y": 50.0,
+        "z": -704.1
+       },
+       "target": "28686:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4149.2,
+        "y": 50.0,
+        "z": -282.1
+       },
+       "target": "38938:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4549.8,
+        "y": 50.0,
+        "z": -972.0
+       },
+       "target": "98912:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4456.2,
+        "y": 50.0,
+        "z": -861.2
+       },
+       "target": "70806:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4207.3,
+        "y": 50.0,
+        "z": -522.8
+       },
+       "target": "88562:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4113.7,
+        "y": 50.0,
+        "z": -913.3
+       },
+       "target": "98260:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4810.4,
+        "y": 50.0,
+        "z": -961.9
+       },
+       "target": "11205:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4062.8,
+        "y": 50.0,
+        "z": -453.9
+       },
+       "target": "76156:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4480.2,
+        "y": 50.0,
+        "z": -395.2
+       },
+       "target": "38947:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4744.0,
+        "y": 50.0,
+        "z": -960.0
+       },
+       "target": "43568:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4692.3,
+        "y": 50.0,
+        "z": -114.8
+       },
+       "target": "61305:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4090.2,
+        "y": 50.0,
+        "z": -140.2
+       },
+       "target": "12551:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4450.7,
+        "y": 50.0,
+        "z": -882.5
+       },
+       "target": "58104:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4311.9,
+        "y": 50.0,
+        "z": -501.1
+       },
+       "target": "52873:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4055.1,
+        "y": 50.0,
+        "z": -298.8
+       },
+       "target": "30041:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4545.2,
+        "y": 50.0,
+        "z": -825.7
+       },
+       "target": "67910:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4271.5,
+        "y": 50.0,
+        "z": -495.1
+       },
+       "target": "26415:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4022.8,
+        "y": 50.0,
+        "z": -660.4
+       },
+       "target": "96339:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3975.1,
+        "y": 50.0,
+        "z": -390.4
+       },
+       "target": "20358:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4633.5,
+        "y": 50.0,
+        "z": -845.4
+       },
+       "target": "26856:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4690.8,
+        "y": 50.0,
+        "z": -839.6
+       },
+       "target": "86918:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4780.3,
+        "y": 50.0,
+        "z": -111.4
+       },
+       "target": "83306:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4398.4,
+        "y": 50.0,
+        "z": -290.9
+       },
+       "target": "76952:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4439.6,
+        "y": 50.0,
+        "z": -136.2
+       },
+       "target": "74989:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4262.6,
+        "y": 50.0,
+        "z": -79.3
+       },
+       "target": "43363:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4060.8,
+        "y": 50.0,
+        "z": -407.0
+       },
+       "target": "20786:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4447.9,
+        "y": 50.0,
+        "z": -551.3
+       },
+       "target": "83756:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4572.8,
+        "y": 50.0,
+        "z": -728.5
+       },
+       "target": "8362:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4528.0,
+        "y": 50.0,
+        "z": -911.3
+       },
+       "target": "61521:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4436.9,
+        "y": 50.0,
+        "z": -927.1
+       },
+       "target": "38627:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4779.0,
+        "y": 50.0,
+        "z": -190.8
+       },
+       "target": "12835:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4288.1,
+        "y": 50.0,
+        "z": -516.6
+       },
+       "target": "61648:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4319.7,
+        "y": 50.0,
+        "z": -108.7
+       },
+       "target": "97851:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4032.0,
+        "y": 50.0,
+        "z": -568.8
+       },
+       "target": "75928:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4254.5,
+        "y": 50.0,
+        "z": -685.8
+       },
+       "target": "63341:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4391.8,
+        "y": 50.0,
+        "z": -105.6
+       },
+       "target": "60050:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4754.6,
+        "y": 50.0,
+        "z": -159.0
+       },
+       "target": "46015:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3953.1,
+        "y": 50.0,
+        "z": -902.1
+       },
+       "target": "85689:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4691.6,
+        "y": 50.0,
+        "z": -753.1
+       },
+       "target": "58377:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3945.2,
+        "y": 50.0,
+        "z": -501.0
+       },
+       "target": "80928:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4704.2,
+        "y": 50.0,
+        "z": -639.0
+       },
+       "target": "38079:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4495.7,
+        "y": 50.0,
+        "z": -272.7
+       },
+       "target": "89984:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4303.7,
+        "y": 50.0,
+        "z": -259.2
+       },
+       "target": "85843:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4543.8,
+        "y": 50.0,
+        "z": -678.3
+       },
+       "target": "74133:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-748531",
+       "kind": "local",
+       "at": {
+        "x": -101,
+        "z": -5
+       },
+       "radius": 160,
+       "impact": 630,
+       "qualifies": true,
+       "why": [
+        "1500 vehicles/h through it",
+        "600 m queue, 40 cars stopped, speed 30% of the limit"
+       ],
+       "volumePerHour": 1500,
+       "severity": 120,
+       "chirperComplaints": 0,
+       "vehicles": 80,
+       "stopped": 40,
+       "speedRatio": 0.3,
+       "lengthM": 600,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [
+     {
+      "key": "service-outgrown:deathcare:41210:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~30, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 240,
+       "z": -2138
+      },
+      "building": "41210:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 30,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:deathcare:88123:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~22, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 251,
+       "z": -4304
+      },
+      "building": "88123:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 22,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:garbage:30111:2",
+      "text": "Building (garbage) is outgrown: capacity 20, area need ~31, in use 20.",
+      "count": 1,
+      "where": {
+       "x": 80,
+       "z": -1128
+      },
+      "building": "30111:2",
+      "service": "garbage",
+      "verdict": "outgrown",
+      "capacity": 20,
+      "need": 31,
+      "inUse": 20,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:elementary:51000:1",
+      "text": "Building (elementary) is outgrown: capacity 300, area need ~520, in use 300.",
+      "count": 1,
+      "where": {
+       "x": -600,
+       "z": -900
+      },
+      "building": "51000:1",
+      "service": "elementary",
+      "verdict": "outgrown",
+      "capacity": 300,
+      "need": 520,
+      "inUse": 300,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-oversized:police:61000:1",
+      "text": "Building (police) is oversized: capacity 20, area need ~3, in use 2.",
+      "count": 1,
+      "where": {
+       "x": 1800,
+       "z": 1200
+      },
+      "building": "61000:1",
+      "service": "police",
+      "verdict": "oversized",
+      "capacity": 20,
+      "need": 3,
+      "inUse": 2,
+      "proposal": "move it where more people live"
+     }
+    ],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  },
+  {
+   "hour": 32,
+   "gameTime": "2028-01-10 08:00",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 178,
+     "counts": {
+      "Hearse Notification": 178
+     },
+     "items": [
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4159.0,
+        "y": 50.0,
+        "z": -806.2
+       },
+       "target": "95861:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3931.7,
+        "y": 50.0,
+        "z": 86.3
+       },
+       "target": "79997:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3903.3,
+        "y": 50.0,
+        "z": -741.6
+       },
+       "target": "77380:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4178.3,
+        "y": 50.0,
+        "z": 23.8
+       },
+       "target": "41662:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3779.4,
+        "y": 50.0,
+        "z": -262.6
+       },
+       "target": "52374:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4879.8,
+        "y": 50.0,
+        "z": -249.0
+       },
+       "target": "12104:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4642.8,
+        "y": 50.0,
+        "z": -684.8
+       },
+       "target": "44054:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3982.1,
+        "y": 50.0,
+        "z": -299.8
+       },
+       "target": "97832:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3740.7,
+        "y": 50.0,
+        "z": 18.1
+       },
+       "target": "13249:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4201.4,
+        "y": 50.0,
+        "z": -623.5
+       },
+       "target": "48425:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5025.1,
+        "y": 50.0,
+        "z": -773.8
+       },
+       "target": "29074:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4600.6,
+        "y": 50.0,
+        "z": -173.8
+       },
+       "target": "26166:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4751.8,
+        "y": 50.0,
+        "z": -998.5
+       },
+       "target": "11114:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4660.9,
+        "y": 50.0,
+        "z": -145.0
+       },
+       "target": "67543:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4037.6,
+        "y": 50.0,
+        "z": -83.3
+       },
+       "target": "70013:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4999.5,
+        "y": 50.0,
+        "z": -737.2
+       },
+       "target": "82006:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4877.1,
+        "y": 50.0,
+        "z": -684.7
+       },
+       "target": "22266:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4811.7,
+        "y": 50.0,
+        "z": -270.0
+       },
+       "target": "82885:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3987.5,
+        "y": 50.0,
+        "z": -961.8
+       },
+       "target": "58366:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4991.7,
+        "y": 50.0,
+        "z": -701.0
+       },
+       "target": "95317:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4737.4,
+        "y": 50.0,
+        "z": -596.2
+       },
+       "target": "38346:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4061.9,
+        "y": 50.0,
+        "z": -150.7
+       },
+       "target": "31671:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4348.4,
+        "y": 50.0,
+        "z": -773.0
+       },
+       "target": "62474:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3863.0,
+        "y": 50.0,
+        "z": -924.5
+       },
+       "target": "89907:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3806.4,
+        "y": 50.0,
+        "z": 112.6
+       },
+       "target": "61513:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4039.5,
+        "y": 50.0,
+        "z": -158.1
+       },
+       "target": "66916:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4357.0,
+        "y": 50.0,
+        "z": 88.7
+       },
+       "target": "27174:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3997.7,
+        "y": 50.0,
+        "z": -997.4
+       },
+       "target": "33768:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4980.5,
+        "y": 50.0,
+        "z": -548.5
+       },
+       "target": "49655:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4321.4,
+        "y": 50.0,
+        "z": -1044.4
+       },
+       "target": "68621:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3932.3,
+        "y": 50.0,
+        "z": -805.0
+       },
+       "target": "22012:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4691.1,
+        "y": 50.0,
+        "z": 8.8
+       },
+       "target": "20313:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3958.7,
+        "y": 50.0,
+        "z": -1058.7
+       },
+       "target": "30102:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3977.5,
+        "y": 50.0,
+        "z": -18.4
+       },
+       "target": "4495:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4504.7,
+        "y": 50.0,
+        "z": -658.9
+       },
+       "target": "50015:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4739.7,
+        "y": 50.0,
+        "z": 125.8
+       },
+       "target": "50140:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4754.4,
+        "y": 50.0,
+        "z": -760.9
+       },
+       "target": "13987:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3948.0,
+        "y": 50.0,
+        "z": -326.3
+       },
+       "target": "20142:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4868.5,
+        "y": 50.0,
+        "z": -802.6
+       },
+       "target": "62925:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4135.8,
+        "y": 50.0,
+        "z": -996.9
+       },
+       "target": "93476:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4433.5,
+        "y": 50.0,
+        "z": -371.7
+       },
+       "target": "11384:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5024.1,
+        "y": 50.0,
+        "z": -896.1
+       },
+       "target": "20597:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4329.0,
+        "y": 50.0,
+        "z": -224.9
+       },
+       "target": "70176:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4493.7,
+        "y": 50.0,
+        "z": -160.7
+       },
+       "target": "32147:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4653.9,
+        "y": 50.0,
+        "z": -1116.4
+       },
+       "target": "56027:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4210.7,
+        "y": 50.0,
+        "z": -361.9
+       },
+       "target": "9232:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4903.6,
+        "y": 50.0,
+        "z": 8.6
+       },
+       "target": "79215:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4345.7,
+        "y": 50.0,
+        "z": -349.9
+       },
+       "target": "76372:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4731.6,
+        "y": 50.0,
+        "z": -990.6
+       },
+       "target": "57261:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5046.9,
+        "y": 50.0,
+        "z": -716.1
+       },
+       "target": "75798:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4502.5,
+        "y": 50.0,
+        "z": -307.3
+       },
+       "target": "12221:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4362.2,
+        "y": 50.0,
+        "z": -705.9
+       },
+       "target": "69951:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4335.2,
+        "y": 50.0,
+        "z": -147.2
+       },
+       "target": "67535:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4322.0,
+        "y": 50.0,
+        "z": -666.7
+       },
+       "target": "62621:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4991.9,
+        "y": 50.0,
+        "z": -671.4
+       },
+       "target": "49929:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4716.2,
+        "y": 50.0,
+        "z": -1157.7
+       },
+       "target": "9855:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4596.6,
+        "y": 50.0,
+        "z": -217.4
+       },
+       "target": "83346:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4913.0,
+        "y": 50.0,
+        "z": -415.5
+       },
+       "target": "44583:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4874.0,
+        "y": 50.0,
+        "z": -716.8
+       },
+       "target": "45374:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3981.7,
+        "y": 50.0,
+        "z": -949.3
+       },
+       "target": "90742:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4439.4,
+        "y": 50.0,
+        "z": -266.6
+       },
+       "target": "83802:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4809.9,
+        "y": 50.0,
+        "z": -1002.1
+       },
+       "target": "94853:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4030.6,
+        "y": 50.0,
+        "z": -578.5
+       },
+       "target": "39462:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4784.5,
+        "y": 50.0,
+        "z": -141.1
+       },
+       "target": "6492:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4634.9,
+        "y": 50.0,
+        "z": -772.2
+       },
+       "target": "53196:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3751.3,
+        "y": 50.0,
+        "z": -466.5
+       },
+       "target": "34202:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5001.0,
+        "y": 50.0,
+        "z": -330.3
+       },
+       "target": "38501:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4580.6,
+        "y": 50.0,
+        "z": -154.5
+       },
+       "target": "86948:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4613.5,
+        "y": 50.0,
+        "z": -1015.7
+       },
+       "target": "49237:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4475.7,
+        "y": 50.0,
+        "z": -654.2
+       },
+       "target": "58637:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3875.2,
+        "y": 50.0,
+        "z": -671.7
+       },
+       "target": "25486:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4398.0,
+        "y": 50.0,
+        "z": -526.2
+       },
+       "target": "69062:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4699.1,
+        "y": 50.0,
+        "z": -1070.6
+       },
+       "target": "56640:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4945.4,
+        "y": 50.0,
+        "z": -388.6
+       },
+       "target": "24652:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4333.3,
+        "y": 50.0,
+        "z": -757.6
+       },
+       "target": "11494:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4618.8,
+        "y": 50.0,
+        "z": -791.1
+       },
+       "target": "59447:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4258.4,
+        "y": 50.0,
+        "z": -619.9
+       },
+       "target": "91408:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4466.6,
+        "y": 50.0,
+        "z": -592.4
+       },
+       "target": "96265:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3907.5,
+        "y": 50.0,
+        "z": -716.4
+       },
+       "target": "58008:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4688.8,
+        "y": 50.0,
+        "z": 106.8
+       },
+       "target": "8518:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4950.5,
+        "y": 50.0,
+        "z": -342.6
+       },
+       "target": "48619:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4375.8,
+        "y": 50.0,
+        "z": -195.1
+       },
+       "target": "21969:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3798.9,
+        "y": 50.0,
+        "z": -991.7
+       },
+       "target": "80635:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4159.3,
+        "y": 50.0,
+        "z": -604.1
+       },
+       "target": "17545:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4960.8,
+        "y": 50.0,
+        "z": -157.6
+       },
+       "target": "49015:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4573.9,
+        "y": 50.0,
+        "z": 66.7
+       },
+       "target": "5244:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4255.1,
+        "y": 50.0,
+        "z": -288.1
+       },
+       "target": "49623:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4560.9,
+        "y": 50.0,
+        "z": -177.8
+       },
+       "target": "76225:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4868.3,
+        "y": 50.0,
+        "z": -697.6
+       },
+       "target": "42207:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4196.8,
+        "y": 50.0,
+        "z": -851.5
+       },
+       "target": "15869:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5015.0,
+        "y": 50.0,
+        "z": -934.9
+       },
+       "target": "68861:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4541.3,
+        "y": 50.0,
+        "z": -442.1
+       },
+       "target": "35311:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4032.2,
+        "y": 50.0,
+        "z": -255.3
+       },
+       "target": "29124:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3741.8,
+        "y": 50.0,
+        "z": -804.3
+       },
+       "target": "65382:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4786.4,
+        "y": 50.0,
+        "z": -1000.9
+       },
+       "target": "10706:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4455.9,
+        "y": 50.0,
+        "z": 0.1
+       },
+       "target": "59341:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3740.6,
+        "y": 50.0,
+        "z": -115.6
+       },
+       "target": "42889:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4172.8,
+        "y": 50.0,
+        "z": -248.1
+       },
+       "target": "73089:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4337.7,
+        "y": 50.0,
+        "z": -9.6
+       },
+       "target": "21644:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4115.1,
+        "y": 50.0,
+        "z": 37.6
+       },
+       "target": "84584:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4820.6,
+        "y": 50.0,
+        "z": -704.7
+       },
+       "target": "30391:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4889.8,
+        "y": 50.0,
+        "z": -915.3
+       },
+       "target": "19202:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4738.4,
+        "y": 50.0,
+        "z": -530.8
+       },
+       "target": "48303:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4322.1,
+        "y": 50.0,
+        "z": -695.0
+       },
+       "target": "73305:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4878.7,
+        "y": 50.0,
+        "z": -18.9
+       },
+       "target": "9617:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4643.2,
+        "y": 50.0,
+        "z": 132.5
+       },
+       "target": "95223:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4421.0,
+        "y": 50.0,
+        "z": -640.0
+       },
+       "target": "54665:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3968.8,
+        "y": 50.0,
+        "z": -1082.2
+       },
+       "target": "42553:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4206.3,
+        "y": 50.0,
+        "z": -588.6
+       },
+       "target": "90143:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4370.2,
+        "y": 50.0,
+        "z": -1010.6
+       },
+       "target": "73260:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4209.6,
+        "y": 50.0,
+        "z": -940.3
+       },
+       "target": "17912:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4481.4,
+        "y": 50.0,
+        "z": 15.9
+       },
+       "target": "8263:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3958.2,
+        "y": 50.0,
+        "z": -499.3
+       },
+       "target": "40862:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4833.0,
+        "y": 50.0,
+        "z": -755.7
+       },
+       "target": "93973:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4753.2,
+        "y": 50.0,
+        "z": 64.1
+       },
+       "target": "69012:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3874.9,
+        "y": 50.0,
+        "z": -69.1
+       },
+       "target": "33847:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4791.5,
+        "y": 50.0,
+        "z": 75.7
+       },
+       "target": "36972:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4884.8,
+        "y": 50.0,
+        "z": -781.7
+       },
+       "target": "70924:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4926.4,
+        "y": 50.0,
+        "z": -338.0
+       },
+       "target": "78569:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3813.6,
+        "y": 50.0,
+        "z": -976.7
+       },
+       "target": "87341:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4229.7,
+        "y": 50.0,
+        "z": 4.4
+       },
+       "target": "45252:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3943.6,
+        "y": 50.0,
+        "z": -439.5
+       },
+       "target": "4718:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4942.4,
+        "y": 50.0,
+        "z": 65.5
+       },
+       "target": "76598:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4701.8,
+        "y": 50.0,
+        "z": -902.4
+       },
+       "target": "75991:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4502.4,
+        "y": 50.0,
+        "z": -340.6
+       },
+       "target": "66278:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3882.6,
+        "y": 50.0,
+        "z": -463.2
+       },
+       "target": "85136:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3793.9,
+        "y": 50.0,
+        "z": -545.4
+       },
+       "target": "90783:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4516.2,
+        "y": 50.0,
+        "z": -584.0
+       },
+       "target": "91257:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4970.4,
+        "y": 50.0,
+        "z": -602.2
+       },
+       "target": "64471:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4439.7,
+        "y": 50.0,
+        "z": -732.7
+       },
+       "target": "19830:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4638.9,
+        "y": 50.0,
+        "z": -236.5
+       },
+       "target": "97233:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3752.7,
+        "y": 50.0,
+        "z": -725.9
+       },
+       "target": "53260:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4877.4,
+        "y": 50.0,
+        "z": -692.9
+       },
+       "target": "74616:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4909.7,
+        "y": 50.0,
+        "z": -861.8
+       },
+       "target": "17059:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4698.1,
+        "y": 50.0,
+        "z": -853.7
+       },
+       "target": "13689:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4982.6,
+        "y": 50.0,
+        "z": 61.3
+       },
+       "target": "81658:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4500.4,
+        "y": 50.0,
+        "z": 84.0
+       },
+       "target": "21932:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3981.7,
+        "y": 50.0,
+        "z": 46.1
+       },
+       "target": "95519:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4638.7,
+        "y": 50.0,
+        "z": -177.8
+       },
+       "target": "66308:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3742.3,
+        "y": 50.0,
+        "z": -566.5
+       },
+       "target": "41441:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4396.5,
+        "y": 50.0,
+        "z": -1060.9
+       },
+       "target": "52543:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4385.9,
+        "y": 50.0,
+        "z": 89.3
+       },
+       "target": "29199:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4283.7,
+        "y": 50.0,
+        "z": -1115.2
+       },
+       "target": "37877:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4399.7,
+        "y": 50.0,
+        "z": -21.4
+       },
+       "target": "86755:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4166.7,
+        "y": 50.0,
+        "z": -804.1
+       },
+       "target": "2071:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3937.5,
+        "y": 50.0,
+        "z": -613.6
+       },
+       "target": "35664:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4094.5,
+        "y": 50.0,
+        "z": -176.8
+       },
+       "target": "48964:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4989.6,
+        "y": 50.0,
+        "z": -1111.9
+       },
+       "target": "74638:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4793.6,
+        "y": 50.0,
+        "z": -453.2
+       },
+       "target": "10637:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4542.1,
+        "y": 50.0,
+        "z": -588.1
+       },
+       "target": "73070:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4682.0,
+        "y": 50.0,
+        "z": 118.7
+       },
+       "target": "90181:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4247.3,
+        "y": 50.0,
+        "z": -1010.2
+       },
+       "target": "13672:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4532.2,
+        "y": 50.0,
+        "z": -136.1
+       },
+       "target": "45444:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4317.1,
+        "y": 50.0,
+        "z": -699.3
+       },
+       "target": "19909:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4787.8,
+        "y": 50.0,
+        "z": -511.0
+       },
+       "target": "66546:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4996.2,
+        "y": 50.0,
+        "z": -1127.9
+       },
+       "target": "94531:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4612.1,
+        "y": 50.0,
+        "z": -557.4
+       },
+       "target": "60898:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4853.6,
+        "y": 50.0,
+        "z": -7.2
+       },
+       "target": "19321:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4618.7,
+        "y": 50.0,
+        "z": -374.7
+       },
+       "target": "22299:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4533.4,
+        "y": 50.0,
+        "z": -370.2
+       },
+       "target": "40221:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4270.0,
+        "y": 50.0,
+        "z": -513.4
+       },
+       "target": "67809:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4350.6,
+        "y": 50.0,
+        "z": -249.1
+       },
+       "target": "40294:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4425.9,
+        "y": 50.0,
+        "z": -1157.2
+       },
+       "target": "44416:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4165.0,
+        "y": 50.0,
+        "z": 106.6
+       },
+       "target": "77507:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4645.3,
+        "y": 50.0,
+        "z": 0.2
+       },
+       "target": "91183:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4223.4,
+        "y": 50.0,
+        "z": -395.9
+       },
+       "target": "35803:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3780.2,
+        "y": 50.0,
+        "z": -151.8
+       },
+       "target": "76821:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4291.1,
+        "y": 50.0,
+        "z": -232.5
+       },
+       "target": "77483:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4418.7,
+        "y": 50.0,
+        "z": -491.2
+       },
+       "target": "95526:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4235.9,
+        "y": 50.0,
+        "z": -75.4
+       },
+       "target": "20369:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3971.0,
+        "y": 50.0,
+        "z": -861.2
+       },
+       "target": "76047:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3805.0,
+        "y": 50.0,
+        "z": -1034.8
+       },
+       "target": "3482:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4470.4,
+        "y": 50.0,
+        "z": -629.6
+       },
+       "target": "55127:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4143.1,
+        "y": 50.0,
+        "z": -640.6
+       },
+       "target": "81147:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3841.3,
+        "y": 50.0,
+        "z": -33.9
+       },
+       "target": "97447:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4094.6,
+        "y": 50.0,
+        "z": -253.0
+       },
+       "target": "68984:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4777.0,
+        "y": 50.0,
+        "z": -752.5
+       },
+       "target": "87799:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4421.4,
+        "y": 50.0,
+        "z": -684.6
+       },
+       "target": "23699:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-748531",
+       "kind": "local",
+       "at": {
+        "x": -101,
+        "z": -5
+       },
+       "radius": 160,
+       "impact": 630,
+       "qualifies": true,
+       "why": [
+        "1500 vehicles/h through it",
+        "600 m queue, 40 cars stopped, speed 30% of the limit"
+       ],
+       "volumePerHour": 1500,
+       "severity": 120,
+       "chirperComplaints": 0,
+       "vehicles": 80,
+       "stopped": 40,
+       "speedRatio": 0.3,
+       "lengthM": 600,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [
+     {
+      "key": "service-outgrown:deathcare:41210:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~30, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 240,
+       "z": -2138
+      },
+      "building": "41210:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 30,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:deathcare:88123:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~22, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 251,
+       "z": -4304
+      },
+      "building": "88123:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 22,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:garbage:30111:2",
+      "text": "Building (garbage) is outgrown: capacity 20, area need ~31, in use 20.",
+      "count": 1,
+      "where": {
+       "x": 80,
+       "z": -1128
+      },
+      "building": "30111:2",
+      "service": "garbage",
+      "verdict": "outgrown",
+      "capacity": 20,
+      "need": 31,
+      "inUse": 20,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:elementary:51000:1",
+      "text": "Building (elementary) is outgrown: capacity 300, area need ~520, in use 300.",
+      "count": 1,
+      "where": {
+       "x": -600,
+       "z": -900
+      },
+      "building": "51000:1",
+      "service": "elementary",
+      "verdict": "outgrown",
+      "capacity": 300,
+      "need": 520,
+      "inUse": 300,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-oversized:police:61000:1",
+      "text": "Building (police) is oversized: capacity 20, area need ~3, in use 2.",
+      "count": 1,
+      "where": {
+       "x": 1800,
+       "z": 1200
+      },
+      "building": "61000:1",
+      "service": "police",
+      "verdict": "oversized",
+      "capacity": 20,
+      "need": 3,
+      "inUse": 2,
+      "proposal": "move it where more people live"
+     }
+    ],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  },
+  {
+   "hour": 36,
+   "gameTime": "2028-01-10 12:00",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 259,
+     "counts": {
+      "Hearse Notification": 259
+     },
+     "items": [
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4459.0,
+        "y": 50.0,
+        "z": -468.8
+       },
+       "target": "72601:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4631.4,
+        "y": 50.0,
+        "z": -78.0
+       },
+       "target": "95493:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4097.3,
+        "y": 50.0,
+        "z": -26.2
+       },
+       "target": "35650:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4212.9,
+        "y": 50.0,
+        "z": -1026.5
+       },
+       "target": "33311:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4754.5,
+        "y": 50.0,
+        "z": -852.7
+       },
+       "target": "40008:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3949.4,
+        "y": 50.0,
+        "z": -187.8
+       },
+       "target": "91471:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4057.6,
+        "y": 50.0,
+        "z": -822.3
+       },
+       "target": "46718:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4294.0,
+        "y": 50.0,
+        "z": 187.8
+       },
+       "target": "95589:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4763.6,
+        "y": 50.0,
+        "z": -1141.6
+       },
+       "target": "89686:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4322.3,
+        "y": 50.0,
+        "z": 124.5
+       },
+       "target": "52712:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3872.1,
+        "y": 50.0,
+        "z": 220.7
+       },
+       "target": "20198:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4735.8,
+        "y": 50.0,
+        "z": -870.4
+       },
+       "target": "94603:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5081.7,
+        "y": 50.0,
+        "z": 170.7
+       },
+       "target": "86979:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4791.5,
+        "y": 50.0,
+        "z": -557.2
+       },
+       "target": "27485:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3856.5,
+        "y": 50.0,
+        "z": -897.4
+       },
+       "target": "74664:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4072.1,
+        "y": 50.0,
+        "z": -1116.4
+       },
+       "target": "81698:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3998.9,
+        "y": 50.0,
+        "z": -949.5
+       },
+       "target": "7653:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4115.2,
+        "y": 50.0,
+        "z": -472.2
+       },
+       "target": "84616:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4830.1,
+        "y": 50.0,
+        "z": -1177.1
+       },
+       "target": "44292:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4037.4,
+        "y": 50.0,
+        "z": -1176.5
+       },
+       "target": "19018:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5202.5,
+        "y": 50.0,
+        "z": -440.6
+       },
+       "target": "21701:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4545.3,
+        "y": 50.0,
+        "z": 188.7
+       },
+       "target": "63350:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4429.9,
+        "y": 50.0,
+        "z": -1014.7
+       },
+       "target": "38649:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4685.6,
+        "y": 50.0,
+        "z": -284.3
+       },
+       "target": "12725:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4143.8,
+        "y": 50.0,
+        "z": -961.1
+       },
+       "target": "97821:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4028.0,
+        "y": 50.0,
+        "z": 191.4
+       },
+       "target": "23946:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4527.3,
+        "y": 50.0,
+        "z": 29.3
+       },
+       "target": "5763:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3579.6,
+        "y": 50.0,
+        "z": -691.5
+       },
+       "target": "65930:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4906.2,
+        "y": 50.0,
+        "z": -115.6
+       },
+       "target": "38941:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3776.6,
+        "y": 50.0,
+        "z": -1325.8
+       },
+       "target": "75443:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4224.8,
+        "y": 50.0,
+        "z": 178.0
+       },
+       "target": "44914:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4745.5,
+        "y": 50.0,
+        "z": 277.2
+       },
+       "target": "72211:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4353.2,
+        "y": 50.0,
+        "z": 113.8
+       },
+       "target": "18589:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3818.7,
+        "y": 50.0,
+        "z": -575.3
+       },
+       "target": "26272:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3887.8,
+        "y": 50.0,
+        "z": -800.0
+       },
+       "target": "96829:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4460.2,
+        "y": 50.0,
+        "z": -920.1
+       },
+       "target": "25405:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5188.0,
+        "y": 50.0,
+        "z": -789.5
+       },
+       "target": "39669:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4282.1,
+        "y": 50.0,
+        "z": -102.1
+       },
+       "target": "24002:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4211.5,
+        "y": 50.0,
+        "z": -296.0
+       },
+       "target": "54148:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3858.0,
+        "y": 50.0,
+        "z": -498.0
+       },
+       "target": "12368:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4555.2,
+        "y": 50.0,
+        "z": -1184.9
+       },
+       "target": "19430:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4429.9,
+        "y": 50.0,
+        "z": 190.0
+       },
+       "target": "1895:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4784.4,
+        "y": 50.0,
+        "z": -955.7
+       },
+       "target": "99796:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4774.2,
+        "y": 50.0,
+        "z": -801.7
+       },
+       "target": "77344:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4028.4,
+        "y": 50.0,
+        "z": -1322.3
+       },
+       "target": "86679:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4622.8,
+        "y": 50.0,
+        "z": -954.4
+       },
+       "target": "88528:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5017.6,
+        "y": 50.0,
+        "z": -839.1
+       },
+       "target": "54138:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4088.6,
+        "y": 50.0,
+        "z": 169.2
+       },
+       "target": "93216:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3951.5,
+        "y": 50.0,
+        "z": -211.7
+       },
+       "target": "84717:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3712.2,
+        "y": 50.0,
+        "z": -858.3
+       },
+       "target": "81560:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4849.7,
+        "y": 50.0,
+        "z": 225.2
+       },
+       "target": "63676:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4960.4,
+        "y": 50.0,
+        "z": -117.7
+       },
+       "target": "80395:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4599.7,
+        "y": 50.0,
+        "z": -192.6
+       },
+       "target": "62712:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3972.0,
+        "y": 50.0,
+        "z": -28.9
+       },
+       "target": "29627:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3964.6,
+        "y": 50.0,
+        "z": -228.0
+       },
+       "target": "79094:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3782.6,
+        "y": 50.0,
+        "z": -1207.1
+       },
+       "target": "59556:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4346.9,
+        "y": 50.0,
+        "z": -749.1
+       },
+       "target": "74946:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5027.4,
+        "y": 50.0,
+        "z": 14.9
+       },
+       "target": "67255:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4880.3,
+        "y": 50.0,
+        "z": -463.0
+       },
+       "target": "22566:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4674.2,
+        "y": 50.0,
+        "z": -489.7
+       },
+       "target": "16235:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4098.0,
+        "y": 50.0,
+        "z": -168.1
+       },
+       "target": "65071:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5062.2,
+        "y": 50.0,
+        "z": -506.0
+       },
+       "target": "8292:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4469.2,
+        "y": 50.0,
+        "z": -501.3
+       },
+       "target": "60873:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4288.4,
+        "y": 50.0,
+        "z": -426.8
+       },
+       "target": "89181:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3890.9,
+        "y": 50.0,
+        "z": -157.7
+       },
+       "target": "52897:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4794.7,
+        "y": 50.0,
+        "z": -1336.1
+       },
+       "target": "29560:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4264.9,
+        "y": 50.0,
+        "z": -1266.9
+       },
+       "target": "46158:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4065.2,
+        "y": 50.0,
+        "z": -455.7
+       },
+       "target": "8897:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3682.0,
+        "y": 50.0,
+        "z": -1228.1
+       },
+       "target": "62875:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5159.1,
+        "y": 50.0,
+        "z": -672.1
+       },
+       "target": "18750:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3958.1,
+        "y": 50.0,
+        "z": 259.6
+       },
+       "target": "85656:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3634.3,
+        "y": 50.0,
+        "z": -728.4
+       },
+       "target": "51132:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4477.2,
+        "y": 50.0,
+        "z": 159.4
+       },
+       "target": "50479:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4596.4,
+        "y": 50.0,
+        "z": -224.1
+       },
+       "target": "87742:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3780.2,
+        "y": 50.0,
+        "z": -1123.4
+       },
+       "target": "46582:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5016.9,
+        "y": 50.0,
+        "z": 283.3
+       },
+       "target": "52518:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4345.8,
+        "y": 50.0,
+        "z": -150.2
+       },
+       "target": "30188:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3845.2,
+        "y": 50.0,
+        "z": -103.9
+       },
+       "target": "40107:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4453.5,
+        "y": 50.0,
+        "z": -164.6
+       },
+       "target": "56591:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4340.8,
+        "y": 50.0,
+        "z": 6.0
+       },
+       "target": "33441:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4457.4,
+        "y": 50.0,
+        "z": -1087.2
+       },
+       "target": "25704:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3677.4,
+        "y": 50.0,
+        "z": -154.9
+       },
+       "target": "15790:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5158.3,
+        "y": 50.0,
+        "z": -260.9
+       },
+       "target": "81599:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3957.7,
+        "y": 50.0,
+        "z": 104.8
+       },
+       "target": "3050:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4817.3,
+        "y": 50.0,
+        "z": -1230.9
+       },
+       "target": "78849:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5156.1,
+        "y": 50.0,
+        "z": -363.0
+       },
+       "target": "93181:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3784.1,
+        "y": 50.0,
+        "z": -940.6
+       },
+       "target": "6798:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4552.9,
+        "y": 50.0,
+        "z": -957.6
+       },
+       "target": "29477:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3976.8,
+        "y": 50.0,
+        "z": -71.4
+       },
+       "target": "19367:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4386.6,
+        "y": 50.0,
+        "z": -867.8
+       },
+       "target": "96881:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4268.5,
+        "y": 50.0,
+        "z": -396.3
+       },
+       "target": "89150:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3872.1,
+        "y": 50.0,
+        "z": -953.4
+       },
+       "target": "19777:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3598.4,
+        "y": 50.0,
+        "z": -488.2
+       },
+       "target": "55206:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4719.4,
+        "y": 50.0,
+        "z": -1241.3
+       },
+       "target": "78550:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3771.8,
+        "y": 50.0,
+        "z": 150.3
+       },
+       "target": "83050:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4100.6,
+        "y": 50.0,
+        "z": -431.6
+       },
+       "target": "7145:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3620.3,
+        "y": 50.0,
+        "z": 199.4
+       },
+       "target": "88994:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4587.4,
+        "y": 50.0,
+        "z": -483.0
+       },
+       "target": "92266:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4529.9,
+        "y": 50.0,
+        "z": -1096.9
+       },
+       "target": "50343:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4910.2,
+        "y": 50.0,
+        "z": -460.9
+       },
+       "target": "32584:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3821.5,
+        "y": 50.0,
+        "z": -849.0
+       },
+       "target": "93743:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4974.8,
+        "y": 50.0,
+        "z": -583.5
+       },
+       "target": "8552:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4290.9,
+        "y": 50.0,
+        "z": 242.3
+       },
+       "target": "74044:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4343.9,
+        "y": 50.0,
+        "z": -705.5
+       },
+       "target": "34422:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4878.3,
+        "y": 50.0,
+        "z": -283.0
+       },
+       "target": "59954:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3825.1,
+        "y": 50.0,
+        "z": -1189.7
+       },
+       "target": "95972:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3854.1,
+        "y": 50.0,
+        "z": -1256.7
+       },
+       "target": "50436:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4108.9,
+        "y": 50.0,
+        "z": -354.6
+       },
+       "target": "10539:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4903.2,
+        "y": 50.0,
+        "z": -94.9
+       },
+       "target": "95936:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4112.5,
+        "y": 50.0,
+        "z": -986.0
+       },
+       "target": "28379:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3788.5,
+        "y": 50.0,
+        "z": -796.3
+       },
+       "target": "3009:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4864.5,
+        "y": 50.0,
+        "z": -1030.1
+       },
+       "target": "98186:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5019.1,
+        "y": 50.0,
+        "z": 294.3
+       },
+       "target": "63773:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3715.0,
+        "y": 50.0,
+        "z": -203.0
+       },
+       "target": "93244:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4876.4,
+        "y": 50.0,
+        "z": 156.1
+       },
+       "target": "73362:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4684.8,
+        "y": 50.0,
+        "z": -877.9
+       },
+       "target": "62112:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4337.9,
+        "y": 50.0,
+        "z": -753.3
+       },
+       "target": "35283:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4622.6,
+        "y": 50.0,
+        "z": 103.3
+       },
+       "target": "62080:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5049.7,
+        "y": 50.0,
+        "z": 264.4
+       },
+       "target": "62537:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3965.0,
+        "y": 50.0,
+        "z": -817.1
+       },
+       "target": "27624:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4604.5,
+        "y": 50.0,
+        "z": -663.8
+       },
+       "target": "74731:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3797.4,
+        "y": 50.0,
+        "z": -128.3
+       },
+       "target": "3125:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4784.4,
+        "y": 50.0,
+        "z": 188.3
+       },
+       "target": "76909:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4033.1,
+        "y": 50.0,
+        "z": -858.1
+       },
+       "target": "26715:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4671.3,
+        "y": 50.0,
+        "z": -719.6
+       },
+       "target": "33208:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4394.1,
+        "y": 50.0,
+        "z": -270.1
+       },
+       "target": "90764:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4658.7,
+        "y": 50.0,
+        "z": -92.1
+       },
+       "target": "65044:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3629.8,
+        "y": 50.0,
+        "z": -291.2
+       },
+       "target": "65303:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4457.1,
+        "y": 50.0,
+        "z": -142.2
+       },
+       "target": "47160:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4934.1,
+        "y": 50.0,
+        "z": -162.6
+       },
+       "target": "65004:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4909.9,
+        "y": 50.0,
+        "z": 114.0
+       },
+       "target": "85123:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3645.0,
+        "y": 50.0,
+        "z": -483.8
+       },
+       "target": "10742:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3664.7,
+        "y": 50.0,
+        "z": -247.8
+       },
+       "target": "1836:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4536.3,
+        "y": 50.0,
+        "z": 37.4
+       },
+       "target": "31334:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5099.8,
+        "y": 50.0,
+        "z": -1093.9
+       },
+       "target": "29668:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4383.6,
+        "y": 50.0,
+        "z": -730.4
+       },
+       "target": "81980:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4167.7,
+        "y": 50.0,
+        "z": 186.9
+       },
+       "target": "64334:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4132.4,
+        "y": 50.0,
+        "z": -1315.3
+       },
+       "target": "70758:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4308.5,
+        "y": 50.0,
+        "z": -1321.6
+       },
+       "target": "70391:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4029.5,
+        "y": 50.0,
+        "z": -464.5
+       },
+       "target": "38576:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5183.0,
+        "y": 50.0,
+        "z": -10.7
+       },
+       "target": "89346:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4506.6,
+        "y": 50.0,
+        "z": 196.4
+       },
+       "target": "24496:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5035.9,
+        "y": 50.0,
+        "z": -1183.4
+       },
+       "target": "20516:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4816.8,
+        "y": 50.0,
+        "z": -327.0
+       },
+       "target": "34084:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3877.3,
+        "y": 50.0,
+        "z": -903.7
+       },
+       "target": "53022:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5081.7,
+        "y": 50.0,
+        "z": 228.4
+       },
+       "target": "61161:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4286.7,
+        "y": 50.0,
+        "z": 279.0
+       },
+       "target": "30603:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4720.2,
+        "y": 50.0,
+        "z": 13.7
+       },
+       "target": "11566:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4141.5,
+        "y": 50.0,
+        "z": 63.0
+       },
+       "target": "5152:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5058.0,
+        "y": 50.0,
+        "z": -720.5
+       },
+       "target": "73443:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4432.3,
+        "y": 50.0,
+        "z": -299.3
+       },
+       "target": "93123:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4930.6,
+        "y": 50.0,
+        "z": -523.2
+       },
+       "target": "57873:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4155.9,
+        "y": 50.0,
+        "z": -799.0
+       },
+       "target": "13499:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3747.1,
+        "y": 50.0,
+        "z": 162.7
+       },
+       "target": "31115:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4865.1,
+        "y": 50.0,
+        "z": 79.2
+       },
+       "target": "75289:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4433.1,
+        "y": 50.0,
+        "z": -1264.8
+       },
+       "target": "10744:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4091.3,
+        "y": 50.0,
+        "z": -882.3
+       },
+       "target": "72176:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4289.1,
+        "y": 50.0,
+        "z": -1287.2
+       },
+       "target": "42220:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5185.4,
+        "y": 50.0,
+        "z": -1002.1
+       },
+       "target": "19899:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3980.3,
+        "y": 50.0,
+        "z": -175.0
+       },
+       "target": "53205:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3691.4,
+        "y": 50.0,
+        "z": -851.4
+       },
+       "target": "74919:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4817.6,
+        "y": 50.0,
+        "z": 24.5
+       },
+       "target": "52007:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4103.4,
+        "y": 50.0,
+        "z": -456.6
+       },
+       "target": "51311:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3974.8,
+        "y": 50.0,
+        "z": -1112.0
+       },
+       "target": "91349:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4026.3,
+        "y": 50.0,
+        "z": -521.7
+       },
+       "target": "46332:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5123.2,
+        "y": 50.0,
+        "z": -625.9
+       },
+       "target": "10963:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4653.8,
+        "y": 50.0,
+        "z": -82.9
+       },
+       "target": "79067:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4562.0,
+        "y": 50.0,
+        "z": -75.5
+       },
+       "target": "4883:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4173.6,
+        "y": 50.0,
+        "z": -59.1
+       },
+       "target": "60054:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4408.4,
+        "y": 50.0,
+        "z": -758.9
+       },
+       "target": "50207:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4504.5,
+        "y": 50.0,
+        "z": -229.0
+       },
+       "target": "87595:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4589.2,
+        "y": 50.0,
+        "z": -77.7
+       },
+       "target": "39715:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3905.4,
+        "y": 50.0,
+        "z": -174.4
+       },
+       "target": "11752:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4772.6,
+        "y": 50.0,
+        "z": -719.3
+       },
+       "target": "84086:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4958.6,
+        "y": 50.0,
+        "z": -703.6
+       },
+       "target": "48277:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5036.7,
+        "y": 50.0,
+        "z": -1332.5
+       },
+       "target": "41405:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4483.4,
+        "y": 50.0,
+        "z": -95.4
+       },
+       "target": "14399:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4994.2,
+        "y": 50.0,
+        "z": -1034.4
+       },
+       "target": "59830:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4299.8,
+        "y": 50.0,
+        "z": -502.6
+       },
+       "target": "14538:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5168.0,
+        "y": 50.0,
+        "z": -762.0
+       },
+       "target": "13198:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4234.4,
+        "y": 50.0,
+        "z": -57.7
+       },
+       "target": "51493:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5190.8,
+        "y": 50.0,
+        "z": -664.0
+       },
+       "target": "12101:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4025.2,
+        "y": 50.0,
+        "z": -425.6
+       },
+       "target": "32816:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4275.3,
+        "y": 50.0,
+        "z": -1063.6
+       },
+       "target": "50903:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4933.7,
+        "y": 50.0,
+        "z": -901.0
+       },
+       "target": "36180:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4404.2,
+        "y": 50.0,
+        "z": -1237.5
+       },
+       "target": "57973:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4759.5,
+        "y": 50.0,
+        "z": -850.6
+       },
+       "target": "11082:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4620.2,
+        "y": 50.0,
+        "z": 203.7
+       },
+       "target": "95489:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4188.4,
+        "y": 50.0,
+        "z": -369.5
+       },
+       "target": "26630:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4461.9,
+        "y": 50.0,
+        "z": -1119.3
+       },
+       "target": "1887:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3658.7,
+        "y": 50.0,
+        "z": -797.5
+       },
+       "target": "82289:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4589.5,
+        "y": 50.0,
+        "z": 69.6
+       },
+       "target": "58700:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4663.4,
+        "y": 50.0,
+        "z": -6.9
+       },
+       "target": "86332:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3617.2,
+        "y": 50.0,
+        "z": -1118.3
+       },
+       "target": "43030:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4224.1,
+        "y": 50.0,
+        "z": -203.5
+       },
+       "target": "63784:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4697.0,
+        "y": 50.0,
+        "z": 237.0
+       },
+       "target": "42830:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4734.2,
+        "y": 50.0,
+        "z": -204.0
+       },
+       "target": "65357:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3627.7,
+        "y": 50.0,
+        "z": -61.7
+       },
+       "target": "43714:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4595.8,
+        "y": 50.0,
+        "z": -5.2
+       },
+       "target": "52502:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4613.8,
+        "y": 50.0,
+        "z": 183.9
+       },
+       "target": "27188:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4242.1,
+        "y": 50.0,
+        "z": -448.4
+       },
+       "target": "90353:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3955.2,
+        "y": 50.0,
+        "z": -1297.0
+       },
+       "target": "96317:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4455.8,
+        "y": 50.0,
+        "z": -182.1
+       },
+       "target": "58469:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3906.0,
+        "y": 50.0,
+        "z": 19.0
+       },
+       "target": "10064:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3871.2,
+        "y": 50.0,
+        "z": -39.3
+       },
+       "target": "54627:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4110.0,
+        "y": 50.0,
+        "z": -1113.3
+       },
+       "target": "40692:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4815.1,
+        "y": 50.0,
+        "z": -263.4
+       },
+       "target": "94747:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4518.8,
+        "y": 50.0,
+        "z": -724.2
+       },
+       "target": "59860:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3590.2,
+        "y": 50.0,
+        "z": -557.0
+       },
+       "target": "53534:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4336.8,
+        "y": 50.0,
+        "z": 169.8
+       },
+       "target": "91663:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4526.7,
+        "y": 50.0,
+        "z": -1280.9
+       },
+       "target": "48124:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4063.1,
+        "y": 50.0,
+        "z": -12.1
+       },
+       "target": "78833:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4166.9,
+        "y": 50.0,
+        "z": -1202.0
+       },
+       "target": "33536:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4135.2,
+        "y": 50.0,
+        "z": -760.2
+       },
+       "target": "85803:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4208.7,
+        "y": 50.0,
+        "z": -419.6
+       },
+       "target": "85545:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4102.7,
+        "y": 50.0,
+        "z": -687.2
+       },
+       "target": "99655:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4668.5,
+        "y": 50.0,
+        "z": -38.4
+       },
+       "target": "14886:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5193.7,
+        "y": 50.0,
+        "z": -917.7
+       },
+       "target": "67935:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3989.1,
+        "y": 50.0,
+        "z": -428.1
+       },
+       "target": "91133:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4269.9,
+        "y": 50.0,
+        "z": -611.7
+       },
+       "target": "52266:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4453.4,
+        "y": 50.0,
+        "z": -229.2
+       },
+       "target": "91496:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4392.2,
+        "y": 50.0,
+        "z": -776.6
+       },
+       "target": "4219:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4421.2,
+        "y": 50.0,
+        "z": -857.7
+       },
+       "target": "12253:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5021.1,
+        "y": 50.0,
+        "z": 197.9
+       },
+       "target": "19569:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4641.1,
+        "y": 50.0,
+        "z": -779.7
+       },
+       "target": "28114:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4358.5,
+        "y": 50.0,
+        "z": -771.2
+       },
+       "target": "13795:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4494.2,
+        "y": 50.0,
+        "z": -201.1
+       },
+       "target": "42800:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5101.1,
+        "y": 50.0,
+        "z": -1267.9
+       },
+       "target": "94163:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5022.7,
+        "y": 50.0,
+        "z": 48.3
+       },
+       "target": "85930:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5032.1,
+        "y": 50.0,
+        "z": -32.1
+       },
+       "target": "98057:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4812.0,
+        "y": 50.0,
+        "z": -1055.6
+       },
+       "target": "21989:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4669.5,
+        "y": 50.0,
+        "z": -643.5
+       },
+       "target": "61562:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4831.7,
+        "y": 50.0,
+        "z": -678.3
+       },
+       "target": "25176:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4906.1,
+        "y": 50.0,
+        "z": -265.6
+       },
+       "target": "52849:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5163.2,
+        "y": 50.0,
+        "z": -336.3
+       },
+       "target": "26863:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4475.5,
+        "y": 50.0,
+        "z": -638.3
+       },
+       "target": "1583:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4058.1,
+        "y": 50.0,
+        "z": -1004.3
+       },
+       "target": "99608:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4059.6,
+        "y": 50.0,
+        "z": -38.7
+       },
+       "target": "76674:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5044.5,
+        "y": 50.0,
+        "z": 85.6
+       },
+       "target": "25505:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4612.6,
+        "y": 50.0,
+        "z": -1018.6
+       },
+       "target": "15936:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4781.8,
+        "y": 50.0,
+        "z": 70.3
+       },
+       "target": "70168:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3630.8,
+        "y": 50.0,
+        "z": -828.3
+       },
+       "target": "51939:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4210.9,
+        "y": 50.0,
+        "z": -380.7
+       },
+       "target": "46603:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4635.2,
+        "y": 50.0,
+        "z": -591.9
+       },
+       "target": "23613:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3879.7,
+        "y": 50.0,
+        "z": -186.0
+       },
+       "target": "39986:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3708.0,
+        "y": 50.0,
+        "z": -375.5
+       },
+       "target": "89094:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4991.9,
+        "y": 50.0,
+        "z": -1148.2
+       },
+       "target": "41026:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -5019.7,
+        "y": 50.0,
+        "z": -730.3
+       },
+       "target": "19528:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4375.3,
+        "y": 50.0,
+        "z": -656.8
+       },
+       "target": "19070:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4270.6,
+        "y": 50.0,
+        "z": -648.9
+       },
+       "target": "64788:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4171.3,
+        "y": 50.0,
+        "z": -206.5
+       },
+       "target": "85575:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3688.4,
+        "y": 50.0,
+        "z": -1057.6
+       },
+       "target": "22871:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4409.9,
+        "y": 50.0,
+        "z": -1111.5
+       },
+       "target": "42232:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3833.5,
+        "y": 50.0,
+        "z": -327.6
+       },
+       "target": "48059:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3653.8,
+        "y": 50.0,
+        "z": -548.2
+       },
+       "target": "26575:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -3877.3,
+        "y": 50.0,
+        "z": 235.8
+       },
+       "target": "67248:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4142.6,
+        "y": 50.0,
+        "z": -671.7
+       },
+       "target": "65451:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4531.0,
+        "y": 50.0,
+        "z": 33.1
+       },
+       "target": "65054:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Hearse Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4937.4,
+        "y": 50.0,
+        "z": -416.0
+       },
+       "target": "29905:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-748531",
+       "kind": "local",
+       "at": {
+        "x": -101,
+        "z": -5
+       },
+       "radius": 160,
+       "impact": 630,
+       "qualifies": true,
+       "why": [
+        "1500 vehicles/h through it",
+        "600 m queue, 40 cars stopped, speed 30% of the limit"
+       ],
+       "volumePerHour": 1500,
+       "severity": 120,
+       "chirperComplaints": 0,
+       "vehicles": 80,
+       "stopped": 40,
+       "speedRatio": 0.3,
+       "lengthM": 600,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [
+     {
+      "key": "service-outgrown:deathcare:41210:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~30, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 240,
+       "z": -2138
+      },
+      "building": "41210:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 30,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:deathcare:88123:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~22, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 251,
+       "z": -4304
+      },
+      "building": "88123:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 22,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:garbage:30111:2",
+      "text": "Building (garbage) is outgrown: capacity 20, area need ~31, in use 20.",
+      "count": 1,
+      "where": {
+       "x": 80,
+       "z": -1128
+      },
+      "building": "30111:2",
+      "service": "garbage",
+      "verdict": "outgrown",
+      "capacity": 20,
+      "need": 31,
+      "inUse": 20,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:elementary:51000:1",
+      "text": "Building (elementary) is outgrown: capacity 300, area need ~520, in use 300.",
+      "count": 1,
+      "where": {
+       "x": -600,
+       "z": -900
+      },
+      "building": "51000:1",
+      "service": "elementary",
+      "verdict": "outgrown",
+      "capacity": 300,
+      "need": 520,
+      "inUse": 300,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-oversized:police:61000:1",
+      "text": "Building (police) is oversized: capacity 20, area need ~3, in use 2.",
+      "count": 1,
+      "where": {
+       "x": 1800,
+       "z": 1200
+      },
+      "building": "61000:1",
+      "service": "police",
+      "verdict": "oversized",
+      "capacity": 20,
+      "need": 3,
+      "inUse": 2,
+      "proposal": "move it where more people live"
+     }
+    ],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

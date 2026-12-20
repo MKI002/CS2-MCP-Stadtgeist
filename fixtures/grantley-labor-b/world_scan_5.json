@@ -1,0 +1,3599 @@
+{
+ "center": {
+  "x": -4483.0,
+  "z": -1257.0
+ },
+ "radius": 400.0,
+ "buildingCount": 81,
+ "buildings": [
+  {
+   "id": "1242389:3",
+   "prefab": "NA RoadArrow Right45",
+   "kind": "street-object",
+   "position": {
+    "x": -4466.58,
+    "y": 417.75,
+    "z": -1244.5
+   },
+   "facingDeg": -113.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "1242388:3",
+   "prefab": "NA RoadArrow Right45",
+   "kind": "street-object",
+   "position": {
+    "x": -4462.35,
+    "y": 417.9,
+    "z": -1247.06
+   },
+   "facingDeg": -113.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "1240578:3",
+   "prefab": "NA RoadArrow Forward",
+   "kind": "street-object",
+   "position": {
+    "x": -4509.68,
+    "y": 415.44,
+    "z": -1272.41
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "1240588:3",
+   "prefab": "NA RoadArrow Forward",
+   "kind": "street-object",
+   "position": {
+    "x": -4510.23,
+    "y": 415.44,
+    "z": -1276.38
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "1240586:3",
+   "prefab": "NA RoadArrow Forward Right90",
+   "kind": "street-object",
+   "position": {
+    "x": -4510.77,
+    "y": 415.44,
+    "z": -1280.34
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "468828:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4433.38,
+    "y": 416.42,
+    "z": -1260.3
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468829:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4434.47,
+    "y": 416.42,
+    "z": -1268.22
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468743:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4436.44,
+    "y": 416.42,
+    "z": -1282.49
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468716:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4437.53,
+    "y": 416.42,
+    "z": -1290.42
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468739:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4450.67,
+    "y": 414.8,
+    "z": -1311.83
+   },
+   "facingDeg": 128.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468823:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4423.32,
+    "y": 417.11,
+    "z": -1228.74
+   },
+   "facingDeg": -112.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468821:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4376.15,
+    "y": 416.69,
+    "z": -1268.17
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468825:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4377.24,
+    "y": 416.69,
+    "z": -1276.1
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468722:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4379.22,
+    "y": 416.69,
+    "z": -1290.37
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468721:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4380.31,
+    "y": 416.69,
+    "z": -1298.29
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468824:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4358.22,
+    "y": 419.85,
+    "z": -1202.23
+   },
+   "facingDeg": -112.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "1240597:3",
+   "prefab": "NA RoadArrow Right90",
+   "kind": "street-object",
+   "position": {
+    "x": -4620.93,
+    "y": 409.51,
+    "z": -1232.72
+   },
+   "facingDeg": -76.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "1240596:3",
+   "prefab": "NA RoadArrow Left90 Right90",
+   "kind": "street-object",
+   "position": {
+    "x": -4621.59,
+    "y": 409.5,
+    "z": -1236.67
+   },
+   "facingDeg": -76.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "1240594:3",
+   "prefab": "NA RoadArrow Left90",
+   "kind": "street-object",
+   "position": {
+    "x": -4622.26,
+    "y": 409.5,
+    "z": -1240.63
+   },
+   "facingDeg": -76.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "1241375:3",
+   "prefab": "NA RoadArrow Right90",
+   "kind": "street-object",
+   "position": {
+    "x": -4641.85,
+    "y": 409.69,
+    "z": -1287.57
+   },
+   "facingDeg": 8.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "1241374:3",
+   "prefab": "NA RoadArrow Forward Right90",
+   "kind": "street-object",
+   "position": {
+    "x": -4644.82,
+    "y": 409.69,
+    "z": -1287.16
+   },
+   "facingDeg": 8.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "468629:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4318.93,
+    "y": 416.69,
+    "z": -1276.05
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468630:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4320.02,
+    "y": 416.69,
+    "z": -1283.97
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468643:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4321.99,
+    "y": 416.69,
+    "z": -1298.24
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468642:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4323.08,
+    "y": 416.69,
+    "z": -1306.17
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "1241379:3",
+   "prefab": "NA RoadArrow Forward",
+   "kind": "street-object",
+   "position": {
+    "x": -4647.79,
+    "y": 409.69,
+    "z": -1286.75
+   },
+   "facingDeg": 8.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "1241378:3",
+   "prefab": "NA RoadArrow Forward",
+   "kind": "street-object",
+   "position": {
+    "x": -4650.77,
+    "y": 409.69,
+    "z": -1286.34
+   },
+   "facingDeg": 8.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "468862:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4294.23,
+    "y": 425.34,
+    "z": -1332.88
+   },
+   "facingDeg": -167.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468827:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4293.13,
+    "y": 422.52,
+    "z": -1175.71
+   },
+   "facingDeg": -112.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468817:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4269.95,
+    "y": 424.69,
+    "z": -1270.3
+   },
+   "facingDeg": -151.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468622:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4323.67,
+    "y": 414.83,
+    "z": -1411.09
+   },
+   "facingDeg": 128.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468678:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4261.7,
+    "y": 416.69,
+    "z": -1283.92
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468679:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4262.79,
+    "y": 416.69,
+    "z": -1291.85
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468650:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4264.77,
+    "y": 416.7,
+    "z": -1306.12
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468651:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4265.86,
+    "y": 416.7,
+    "z": -1314.04
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468837:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4250.07,
+    "y": 424.17,
+    "z": -1240.32
+   },
+   "facingDeg": -142.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468737:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4299.81,
+    "y": 426.05,
+    "z": -1406.37
+   },
+   "facingDeg": 176.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468818:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4229.65,
+    "y": 421.98,
+    "z": -1214.02
+   },
+   "facingDeg": -142.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468835:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4239.02,
+    "y": 424.73,
+    "z": -1153.67
+   },
+   "facingDeg": -112.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468620:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4281.03,
+    "y": 415.18,
+    "z": -1444.21
+   },
+   "facingDeg": 128.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468676:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4209.02,
+    "y": 416.68,
+    "z": -1291.17
+   },
+   "facingDeg": -89.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468677:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4209.18,
+    "y": 416.68,
+    "z": -1299.17
+   },
+   "facingDeg": -89.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468649:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4213.16,
+    "y": 416.7,
+    "z": -1321.29
+   },
+   "facingDeg": 104.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468648:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4211.16,
+    "y": 416.7,
+    "z": -1313.54
+   },
+   "facingDeg": 104.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468735:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4282.81,
+    "y": 426.71,
+    "z": -1478.09
+   },
+   "facingDeg": 158.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468836:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4183.64,
+    "y": 416.65,
+    "z": -1154.79
+   },
+   "facingDeg": -142.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468834:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4190.85,
+    "y": 426.5,
+    "z": -1134.06
+   },
+   "facingDeg": -112.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468627:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4238.38,
+    "y": 415.53,
+    "z": -1477.34
+   },
+   "facingDeg": 128.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468680:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4147.24,
+    "y": 416.7,
+    "z": -1299.67
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468681:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4148.33,
+    "y": 416.7,
+    "z": -1307.6
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468736:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4263.71,
+    "y": 426.76,
+    "z": -1515.31
+   },
+   "facingDeg": 148.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468646:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4150.32,
+    "y": 416.74,
+    "z": -1321.86
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468647:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4151.41,
+    "y": 416.74,
+    "z": -1329.79
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468682:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4143.0,
+    "y": 416.17,
+    "z": -1287.49
+   },
+   "facingDeg": -96.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468652:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4150.53,
+    "y": 416.2,
+    "z": -1342.49
+   },
+   "facingDeg": 111.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "911522:3",
+   "prefab": "Water Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": -4600.37,
+    "y": 408.29,
+    "z": -925.8
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "906562:3",
+   "prefab": "Sewage Pipe Node 2",
+   "kind": "utility-object",
+   "position": {
+    "x": -4605.95,
+    "y": 407.68,
+    "z": -920.51
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 2.0,
+    "z": 2.0
+   }
+  },
+  {
+   "id": "900090:3",
+   "prefab": "Water Pipe Node 2",
+   "kind": "utility-object",
+   "position": {
+    "x": -4631.33,
+    "y": 408.07,
+    "z": -921.54
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 2.0,
+    "z": 2.0
+   }
+  },
+  {
+   "id": "900086:3",
+   "prefab": "Sewage Pipe Node 3",
+   "kind": "utility-object",
+   "position": {
+    "x": -4630.72,
+    "y": 407.48,
+    "z": -917.08
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468640:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4238.44,
+    "y": 426.76,
+    "z": -1548.66
+   },
+   "facingDeg": 138.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "910953:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": -4662.01,
+    "y": 408.68,
+    "z": -909.75
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "458150:3",
+   "prefab": "WastewaterTreatmentPlant01",
+   "kind": "water",
+   "position": {
+    "x": -4662.01,
+    "y": 409.63,
+    "z": -909.75
+   },
+   "facingDeg": 98.0,
+   "lotCells": {
+    "x": 12,
+    "y": 10
+   },
+   "sizeMeters": {
+    "x": 95.6,
+    "z": 79.6
+   }
+  },
+  {
+   "id": "468832:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4122.32,
+    "y": 426.69,
+    "z": -1106.14
+   },
+   "facingDeg": -112.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468675:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4090.02,
+    "y": 416.7,
+    "z": -1307.54
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468674:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4091.11,
+    "y": 416.7,
+    "z": -1315.47
+   },
+   "facingDeg": -82.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468645:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4093.09,
+    "y": 416.75,
+    "z": -1329.74
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468644:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4094.18,
+    "y": 416.75,
+    "z": -1337.66
+   },
+   "facingDeg": 98.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468633:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4179.94,
+    "y": 416.01,
+    "z": -1522.74
+   },
+   "facingDeg": 128.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468831:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4134.69,
+    "y": 416.45,
+    "z": -1046.39
+   },
+   "facingDeg": -112.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468641:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4207.76,
+    "y": 426.76,
+    "z": -1577.1
+   },
+   "facingDeg": 128.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "899680:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": -4786.22,
+    "y": 407.97,
+    "z": -1577.3
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "899679:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": -4786.38,
+    "y": 408.77,
+    "z": -1578.49
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "335780:5",
+   "prefab": "RecyclingCenter01",
+   "kind": "garbage",
+   "position": {
+    "x": -4786.38,
+    "y": 409.72,
+    "z": -1578.49
+   },
+   "facingDeg": 98.0,
+   "lotCells": {
+    "x": 22,
+    "y": 18
+   },
+   "sizeMeters": {
+    "x": 175.6,
+    "z": 143.6
+   }
+  },
+  {
+   "id": "899681:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": -4786.54,
+    "y": 408.57,
+    "z": -1579.68
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "468833:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4069.06,
+    "y": 426.7,
+    "z": -1084.45
+   },
+   "facingDeg": -112.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468628:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4134.41,
+    "y": 416.38,
+    "z": -1558.1
+   },
+   "facingDeg": 128.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468830:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4067.64,
+    "y": 416.69,
+    "z": -1029.81
+   },
+   "facingDeg": -96.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468637:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4141.42,
+    "y": 426.76,
+    "z": -1613.53
+   },
+   "facingDeg": 110.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468631:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4088.88,
+    "y": 416.73,
+    "z": -1593.47
+   },
+   "facingDeg": 128.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468623:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4071.06,
+    "y": 426.76,
+    "z": -1627.34
+   },
+   "facingDeg": 93.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  },
+  {
+   "id": "468632:3",
+   "prefab": "Vertical Pillar",
+   "kind": "street-object",
+   "position": {
+    "x": -4058.28,
+    "y": 416.76,
+    "z": -1613.69
+   },
+   "facingDeg": 119.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 3.0
+   }
+  }
+ ],
+ "otherObjects": 924,
+ "trees": 5508,
+ "segmentCount": 76,
+ "segmentsByLayer": {
+  "road": 76
+ },
+ "segments": [
+  {
+   "id": "870152:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4433.93,
+    "y": 419.69,
+    "z": -1264.26
+   },
+   "end": {
+    "x": -4489.82,
+    "y": 416.44,
+    "z": -1256.57
+   },
+   "middle": {
+    "x": -4461.87,
+    "y": 418.07,
+    "z": -1260.42
+   },
+   "length": 56.5,
+   "width": 16.0,
+   "elevation": {
+    "x": 8.37,
+    "z": 8.37
+   },
+   "startNode": "1137225:3",
+   "endNode": "1137340:3"
+  },
+  {
+   "id": "870078:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4423.32,
+    "y": 420.19,
+    "z": -1228.74
+   },
+   "end": {
+    "x": -4489.82,
+    "y": 416.44,
+    "z": -1256.57
+   },
+   "middle": {
+    "x": -4456.64,
+    "y": 418.26,
+    "z": -1242.49
+   },
+   "length": 72.2,
+   "width": 12.0,
+   "elevation": {
+    "x": 8.57,
+    "z": 8.57
+   },
+   "startNode": "1137299:3",
+   "endNode": "1137340:3"
+  },
+  {
+   "id": "870153:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4489.82,
+    "y": 416.44,
+    "z": -1256.57
+   },
+   "end": {
+    "x": -4545.7,
+    "y": 413.18,
+    "z": -1248.88
+   },
+   "middle": {
+    "x": -4517.76,
+    "y": 414.81,
+    "z": -1252.73
+   },
+   "length": 56.5,
+   "width": 16.0,
+   "elevation": {
+    "x": 5.12,
+    "z": 5.12
+   },
+   "startNode": "1137340:3",
+   "endNode": "729726:3"
+  },
+  {
+   "id": "870252:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4492.85,
+    "y": 416.44,
+    "z": -1278.77
+   },
+   "end": {
+    "x": -4436.99,
+    "y": 419.69,
+    "z": -1286.45
+   },
+   "middle": {
+    "x": -4464.92,
+    "y": 418.07,
+    "z": -1282.61
+   },
+   "length": 56.5,
+   "width": 16.0,
+   "elevation": {
+    "x": 8.37,
+    "z": 8.37
+   },
+   "startNode": "1137379:5",
+   "endNode": "1137376:5"
+  },
+  {
+   "id": "870076:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4548.71,
+    "y": 413.19,
+    "z": -1271.08
+   },
+   "end": {
+    "x": -4492.85,
+    "y": 416.44,
+    "z": -1278.77
+   },
+   "middle": {
+    "x": -4520.78,
+    "y": 414.81,
+    "z": -1274.92
+   },
+   "length": 56.5,
+   "width": 16.0,
+   "elevation": {
+    "x": 5.12,
+    "z": 5.12
+   },
+   "startNode": "729653:3",
+   "endNode": "1137379:5"
+  },
+  {
+   "id": "870088:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4492.85,
+    "y": 416.44,
+    "z": -1278.77
+   },
+   "end": {
+    "x": -4450.67,
+    "y": 417.74,
+    "z": -1311.83
+   },
+   "middle": {
+    "x": -4471.76,
+    "y": 417.61,
+    "z": -1295.3
+   },
+   "length": 53.6,
+   "width": 12.0,
+   "elevation": {
+    "x": 7.92,
+    "z": 7.92
+   },
+   "startNode": "1137379:5",
+   "endNode": "1137390:5"
+  },
+  {
+   "id": "870240:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4376.7,
+    "y": 419.69,
+    "z": -1272.14
+   },
+   "end": {
+    "x": -4433.93,
+    "y": 419.69,
+    "z": -1264.26
+   },
+   "middle": {
+    "x": -4405.31,
+    "y": 419.69,
+    "z": -1268.2
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 10.0,
+    "z": 10.0
+   },
+   "startNode": "1137224:3",
+   "endNode": "1137225:3"
+  },
+  {
+   "id": "870086:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4436.99,
+    "y": 419.69,
+    "z": -1286.45
+   },
+   "end": {
+    "x": -4379.76,
+    "y": 419.69,
+    "z": -1294.33
+   },
+   "middle": {
+    "x": -4408.37,
+    "y": 419.69,
+    "z": -1290.39
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 10.0,
+    "z": 10.0
+   },
+   "startNode": "1137376:5",
+   "endNode": "1137389:7"
+  },
+  {
+   "id": "1137801:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4545.7,
+    "y": 413.18,
+    "z": -1248.88
+   },
+   "end": {
+    "x": -4605.61,
+    "y": 409.69,
+    "z": -1240.64
+   },
+   "middle": {
+    "x": -4575.66,
+    "y": 411.44,
+    "z": -1244.76
+   },
+   "length": 60.6,
+   "width": 16.0,
+   "startNode": "729726:3",
+   "endNode": "729725:3"
+  },
+  {
+   "id": "870089:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4450.67,
+    "y": 417.74,
+    "z": -1311.83
+   },
+   "end": {
+    "x": -4408.5,
+    "y": 417.61,
+    "z": -1344.9
+   },
+   "middle": {
+    "x": -4429.58,
+    "y": 417.67,
+    "z": -1328.36
+   },
+   "length": 53.6,
+   "width": 12.0,
+   "elevation": {
+    "x": 7.98,
+    "z": 7.98
+   },
+   "startNode": "1137390:5",
+   "endNode": "1137394:5"
+  },
+  {
+   "id": "870181:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4358.22,
+    "y": 422.85,
+    "z": -1202.23
+   },
+   "end": {
+    "x": -4423.32,
+    "y": 420.19,
+    "z": -1228.74
+   },
+   "middle": {
+    "x": -4390.77,
+    "y": 421.52,
+    "z": -1215.48
+   },
+   "length": 70.3,
+   "width": 12.0,
+   "elevation": {
+    "x": 11.83,
+    "z": 11.83
+   },
+   "startNode": "1137285:3",
+   "endNode": "1137299:3"
+  },
+  {
+   "id": "1137794:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4649.28,
+    "y": 409.7,
+    "z": -1257.24
+   },
+   "end": {
+    "x": -4548.71,
+    "y": 413.19,
+    "z": -1271.08
+   },
+   "middle": {
+    "x": -4598.99,
+    "y": 410.32,
+    "z": -1264.16
+   },
+   "length": 101.6,
+   "width": 16.0,
+   "startNode": "1208135:3",
+   "endNode": "729653:3"
+  },
+  {
+   "id": "870242:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4319.47,
+    "y": 419.69,
+    "z": -1280.01
+   },
+   "end": {
+    "x": -4376.7,
+    "y": 419.69,
+    "z": -1272.14
+   },
+   "middle": {
+    "x": -4348.09,
+    "y": 419.69,
+    "z": -1276.07
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 10.0,
+    "z": 10.0
+   },
+   "startNode": "1137227:3",
+   "endNode": "1137224:3"
+  },
+  {
+   "id": "870300:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4379.76,
+    "y": 419.69,
+    "z": -1294.33
+   },
+   "end": {
+    "x": -4322.54,
+    "y": 419.69,
+    "z": -1302.2
+   },
+   "middle": {
+    "x": -4351.15,
+    "y": 419.69,
+    "z": -1298.27
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 10.0,
+    "z": 10.0
+   },
+   "startNode": "1137389:7",
+   "endNode": "1137395:5"
+  },
+  {
+   "id": "870090:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4408.5,
+    "y": 417.61,
+    "z": -1344.9
+   },
+   "end": {
+    "x": -4366.32,
+    "y": 417.48,
+    "z": -1377.96
+   },
+   "middle": {
+    "x": -4387.41,
+    "y": 417.54,
+    "z": -1361.43
+   },
+   "length": 53.6,
+   "width": 12.0,
+   "elevation": {
+    "x": 7.85,
+    "z": 7.85
+   },
+   "startNode": "1137394:5",
+   "endNode": "1137393:5"
+  },
+  {
+   "id": "1137812:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4605.61,
+    "y": 409.69,
+    "z": -1240.64
+   },
+   "end": {
+    "x": -4645.63,
+    "y": 409.69,
+    "z": -1230.71
+   },
+   "middle": {
+    "x": -4625.62,
+    "y": 409.57,
+    "z": -1235.67
+   },
+   "length": 41.2,
+   "width": 16.0,
+   "startNode": "729725:3",
+   "endNode": "1208134:3"
+  },
+  {
+   "id": "870182:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4293.13,
+    "y": 425.52,
+    "z": -1175.71
+   },
+   "end": {
+    "x": -4358.22,
+    "y": 422.85,
+    "z": -1202.23
+   },
+   "middle": {
+    "x": -4325.68,
+    "y": 424.19,
+    "z": -1188.97
+   },
+   "length": 70.3,
+   "width": 12.0,
+   "elevation": {
+    "x": 14.49,
+    "z": 14.49
+   },
+   "startNode": "1137286:3",
+   "endNode": "1137285:3"
+  },
+  {
+   "id": "1211956:3",
+   "type": "segment",
+   "prefab": "XL Road Divided",
+   "layer": "road",
+   "start": {
+    "x": -4649.06,
+    "y": 409.7,
+    "z": -1255.63
+   },
+   "end": {
+    "x": -4645.63,
+    "y": 409.69,
+    "z": -1230.71
+   },
+   "middle": {
+    "x": -4647.35,
+    "y": 409.7,
+    "z": -1243.17
+   },
+   "length": 25.2,
+   "width": 40.0,
+   "startNode": "1208135:3",
+   "endNode": "1208134:3"
+  },
+  {
+   "id": "1212691:3",
+   "type": "segment",
+   "prefab": "XL Road Divided",
+   "layer": "road",
+   "start": {
+    "x": -4645.63,
+    "y": 409.69,
+    "z": -1230.71
+   },
+   "end": {
+    "x": -4618.74,
+    "y": 409.69,
+    "z": -1035.4
+   },
+   "middle": {
+    "x": -4632.18,
+    "y": 409.69,
+    "z": -1133.05
+   },
+   "length": 197.2,
+   "width": 40.0,
+   "startNode": "1208134:3",
+   "endNode": "962332:3"
+  },
+  {
+   "id": "870241:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4262.24,
+    "y": 419.69,
+    "z": -1287.88
+   },
+   "end": {
+    "x": -4319.47,
+    "y": 419.69,
+    "z": -1280.01
+   },
+   "middle": {
+    "x": -4290.86,
+    "y": 419.69,
+    "z": -1283.95
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 10.0,
+    "z": 10.0
+   },
+   "startNode": "1137312:3",
+   "endNode": "1137227:3"
+  },
+  {
+   "id": "1211955:3",
+   "type": "segment",
+   "prefab": "XL Road Divided",
+   "layer": "road",
+   "start": {
+    "x": -4672.52,
+    "y": 409.76,
+    "z": -1426.02
+   },
+   "end": {
+    "x": -4649.06,
+    "y": 409.7,
+    "z": -1255.63
+   },
+   "middle": {
+    "x": -4660.79,
+    "y": 409.69,
+    "z": -1340.82
+   },
+   "length": 172.0,
+   "width": 40.0,
+   "startNode": "962114:3",
+   "endNode": "1208135:3"
+  },
+  {
+   "id": "870296:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4322.54,
+    "y": 419.69,
+    "z": -1302.2
+   },
+   "end": {
+    "x": -4265.31,
+    "y": 419.69,
+    "z": -1310.08
+   },
+   "middle": {
+    "x": -4293.92,
+    "y": 419.69,
+    "z": -1306.14
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 10.0,
+    "z": 10.0
+   },
+   "startNode": "1137395:5",
+   "endNode": "1137396:5"
+  },
+  {
+   "id": "870102:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4366.32,
+    "y": 417.48,
+    "z": -1377.96
+   },
+   "end": {
+    "x": -4323.67,
+    "y": 417.83,
+    "z": -1411.09
+   },
+   "middle": {
+    "x": -4345.0,
+    "y": 417.66,
+    "z": -1394.52
+   },
+   "length": 54.0,
+   "width": 12.0,
+   "elevation": {
+    "x": 7.9,
+    "z": 7.9
+   },
+   "startNode": "1137393:5",
+   "endNode": "1137266:3"
+  },
+  {
+   "id": "1137805:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4283.63,
+    "y": 409.69,
+    "z": -1252.6
+   },
+   "end": {
+    "x": -4266.44,
+    "y": 409.69,
+    "z": -1359.21
+   },
+   "middle": {
+    "x": -4281.17,
+    "y": 409.69,
+    "z": -1306.55
+   },
+   "length": 108.9,
+   "width": 12.0,
+   "startNode": "729680:3",
+   "endNode": "729681:3"
+  },
+  {
+   "id": "870177:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4252.35,
+    "y": 413.51,
+    "z": -1149.25
+   },
+   "end": {
+    "x": -4283.63,
+    "y": 409.69,
+    "z": -1252.6
+   },
+   "middle": {
+    "x": -4273.98,
+    "y": 409.46,
+    "z": -1199.47
+   },
+   "length": 109.2,
+   "width": 12.0,
+   "elevation": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "startNode": "729728:3",
+   "endNode": "729680:3"
+  },
+  {
+   "id": "870205:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4269.95,
+    "y": 427.69,
+    "z": -1270.3
+   },
+   "end": {
+    "x": -4294.23,
+    "y": 428.34,
+    "z": -1332.88
+   },
+   "middle": {
+    "x": -4284.34,
+    "y": 428.01,
+    "z": -1300.86
+   },
+   "length": 67.4,
+   "width": 12.0,
+   "elevation": {
+    "x": 18.57,
+    "z": 18.51
+   },
+   "startNode": "1137239:3",
+   "endNode": "1137253:3"
+  },
+  {
+   "id": "870204:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4294.23,
+    "y": 428.34,
+    "z": -1332.88
+   },
+   "end": {
+    "x": -4299.81,
+    "y": 429.05,
+    "z": -1406.37
+   },
+   "middle": {
+    "x": -4299.85,
+    "y": 428.69,
+    "z": -1369.37
+   },
+   "length": 74.0,
+   "width": 12.0,
+   "elevation": {
+    "x": 18.96,
+    "z": 18.96
+   },
+   "startNode": "1137253:3",
+   "endNode": "1137252:3"
+  },
+  {
+   "id": "870180:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4239.02,
+    "y": 427.73,
+    "z": -1153.67
+   },
+   "end": {
+    "x": -4293.13,
+    "y": 425.52,
+    "z": -1175.71
+   },
+   "middle": {
+    "x": -4266.07,
+    "y": 426.62,
+    "z": -1164.69
+   },
+   "length": 58.5,
+   "width": 12.0,
+   "elevation": {
+    "x": 16.68,
+    "z": 16.58
+   },
+   "startNode": "1137375:5",
+   "endNode": "1137286:3"
+  },
+  {
+   "id": "870056:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4250.07,
+    "y": 427.34,
+    "z": -1240.32
+   },
+   "end": {
+    "x": -4269.95,
+    "y": 427.69,
+    "z": -1270.3
+   },
+   "middle": {
+    "x": -4260.61,
+    "y": 427.52,
+    "z": -1255.0
+   },
+   "length": 36.0,
+   "width": 12.0,
+   "elevation": {
+    "x": 17.82,
+    "z": 17.82
+   },
+   "startNode": "1137245:3",
+   "endNode": "1137239:3"
+  },
+  {
+   "id": "870103:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4323.67,
+    "y": 417.83,
+    "z": -1411.09
+   },
+   "end": {
+    "x": -4281.03,
+    "y": 418.18,
+    "z": -1444.21
+   },
+   "middle": {
+    "x": -4302.35,
+    "y": 418.01,
+    "z": -1427.65
+   },
+   "length": 54.0,
+   "width": 12.0,
+   "elevation": {
+    "x": 8.25,
+    "z": 8.25
+   },
+   "startNode": "1137266:3",
+   "endNode": "1137271:3"
+  },
+  {
+   "id": "870192:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4205.02,
+    "y": 419.69,
+    "z": -1295.76
+   },
+   "end": {
+    "x": -4262.24,
+    "y": 419.69,
+    "z": -1287.88
+   },
+   "middle": {
+    "x": -4233.63,
+    "y": 419.69,
+    "z": -1291.82
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 10.0,
+    "z": 10.0
+   },
+   "startNode": "1137317:3",
+   "endNode": "1137312:3"
+  },
+  {
+   "id": "870080:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4265.31,
+    "y": 419.69,
+    "z": -1310.08
+   },
+   "end": {
+    "x": -4208.09,
+    "y": 419.71,
+    "z": -1317.95
+   },
+   "middle": {
+    "x": -4236.7,
+    "y": 419.7,
+    "z": -1314.02
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 10.01,
+    "z": 9.96
+   },
+   "startNode": "1137396:5",
+   "endNode": "1137302:3"
+  },
+  {
+   "id": "870057:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4229.65,
+    "y": 424.98,
+    "z": -1214.02
+   },
+   "end": {
+    "x": -4250.07,
+    "y": 427.34,
+    "z": -1240.32
+   },
+   "middle": {
+    "x": -4239.86,
+    "y": 426.16,
+    "z": -1227.17
+   },
+   "length": 33.4,
+   "width": 12.0,
+   "elevation": {
+    "x": 16.47,
+    "z": 16.47
+   },
+   "startNode": "1137269:3",
+   "endNode": "1137245:3"
+  },
+  {
+   "id": "870213:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4299.81,
+    "y": 429.05,
+    "z": -1406.37
+   },
+   "end": {
+    "x": -4282.81,
+    "y": 429.76,
+    "z": -1478.09
+   },
+   "middle": {
+    "x": -4294.14,
+    "y": 429.4,
+    "z": -1442.63
+   },
+   "length": 74.0,
+   "width": 12.0,
+   "elevation": {
+    "x": 19.64,
+    "z": 19.64
+   },
+   "startNode": "1137252:3",
+   "endNode": "1137251:3"
+  },
+  {
+   "id": "1137754:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4266.44,
+    "y": 409.69,
+    "z": -1359.21
+   },
+   "end": {
+    "x": -4196.08,
+    "y": 409.76,
+    "z": -1510.2
+   },
+   "middle": {
+    "x": -4231.26,
+    "y": 409.76,
+    "z": -1434.7
+   },
+   "length": 166.6,
+   "width": 12.0,
+   "startNode": "729681:3",
+   "endNode": "729674:3"
+  },
+  {
+   "id": "1212098:3",
+   "type": "segment",
+   "prefab": "XL Road Divided",
+   "layer": "road",
+   "start": {
+    "x": -4699.41,
+    "y": 409.76,
+    "z": -1621.33
+   },
+   "end": {
+    "x": -4672.52,
+    "y": 409.76,
+    "z": -1426.02
+   },
+   "middle": {
+    "x": -4685.96,
+    "y": 409.76,
+    "z": -1523.68
+   },
+   "length": 197.2,
+   "width": 40.0,
+   "startNode": "962485:3",
+   "endNode": "962114:3"
+  },
+  {
+   "id": "870198:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4202.13,
+    "y": 416.6,
+    "z": -1087.98
+   },
+   "end": {
+    "x": -4252.35,
+    "y": 413.51,
+    "z": -1149.25
+   },
+   "middle": {
+    "x": -4229.7,
+    "y": 415.06,
+    "z": -1116.42
+   },
+   "length": 79.6,
+   "width": 12.0,
+   "elevation": {
+    "x": 5.37,
+    "z": 5.37
+   },
+   "startNode": "1137313:3",
+   "endNode": "729728:3"
+  },
+  {
+   "id": "870107:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4183.64,
+    "y": 419.65,
+    "z": -1154.79
+   },
+   "end": {
+    "x": -4229.65,
+    "y": 424.98,
+    "z": -1214.02
+   },
+   "middle": {
+    "x": -4206.64,
+    "y": 422.32,
+    "z": -1184.4
+   },
+   "length": 75.2,
+   "width": 12.0,
+   "elevation": {
+    "x": 12.62,
+    "z": 12.62
+   },
+   "startNode": "1137268:3",
+   "endNode": "1137269:3"
+  },
+  {
+   "id": "1211967:3",
+   "type": "segment",
+   "prefab": "XL Road Divided",
+   "layer": "road",
+   "start": {
+    "x": -4618.74,
+    "y": 409.69,
+    "z": -1035.4
+   },
+   "end": {
+    "x": -4591.85,
+    "y": 409.63,
+    "z": -840.09
+   },
+   "middle": {
+    "x": -4605.29,
+    "y": 409.65,
+    "z": -937.75
+   },
+   "length": 197.2,
+   "width": 40.0,
+   "startNode": "962332:3",
+   "endNode": "962523:3"
+  },
+  {
+   "id": "870075:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4190.85,
+    "y": 429.69,
+    "z": -1134.06
+   },
+   "end": {
+    "x": -4239.02,
+    "y": 427.73,
+    "z": -1153.67
+   },
+   "middle": {
+    "x": -4214.94,
+    "y": 428.71,
+    "z": -1143.86
+   },
+   "length": 52.0,
+   "width": 12.0,
+   "elevation": {
+    "x": 19.02,
+    "z": 19.02
+   },
+   "startNode": "1137358:7",
+   "endNode": "1137375:5"
+  },
+  {
+   "id": "870154:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4143.0,
+    "y": 419.29,
+    "z": -1287.49
+   },
+   "end": {
+    "x": -4214.28,
+    "y": 419.69,
+    "z": -1294.48
+   },
+   "middle": {
+    "x": -4178.64,
+    "y": 419.72,
+    "z": -1290.99
+   },
+   "length": 71.6,
+   "width": 12.0,
+   "elevation": {
+    "x": 9.96,
+    "z": 9.96
+   },
+   "startNode": "1137339:3",
+   "endNode": "1137317:3"
+  },
+  {
+   "id": "870186:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4217.34,
+    "y": 419.71,
+    "z": -1316.68
+   },
+   "end": {
+    "x": -4150.53,
+    "y": 419.32,
+    "z": -1342.49
+   },
+   "middle": {
+    "x": -4183.93,
+    "y": 419.75,
+    "z": -1329.59
+   },
+   "length": 71.6,
+   "width": 12.0,
+   "elevation": {
+    "x": 10.05,
+    "z": 10.06
+   },
+   "startNode": "1137302:3",
+   "endNode": "1137216:3"
+  },
+  {
+   "id": "870101:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4281.03,
+    "y": 418.18,
+    "z": -1444.21
+   },
+   "end": {
+    "x": -4238.38,
+    "y": 418.53,
+    "z": -1477.34
+   },
+   "middle": {
+    "x": -4259.7,
+    "y": 418.36,
+    "z": -1460.78
+   },
+   "length": 54.0,
+   "width": 12.0,
+   "elevation": {
+    "x": 8.6,
+    "z": 8.6
+   },
+   "startNode": "1137271:3",
+   "endNode": "1137270:3"
+  },
+  {
+   "id": "870196:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4147.79,
+    "y": 419.7,
+    "z": -1303.63
+   },
+   "end": {
+    "x": -4205.02,
+    "y": 419.69,
+    "z": -1295.76
+   },
+   "middle": {
+    "x": -4176.4,
+    "y": 419.7,
+    "z": -1299.7
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 9.94,
+    "z": 9.94
+   },
+   "startNode": "1137311:3",
+   "endNode": "1137317:3"
+  },
+  {
+   "id": "870079:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4208.09,
+    "y": 419.71,
+    "z": -1317.95
+   },
+   "end": {
+    "x": -4150.86,
+    "y": 419.74,
+    "z": -1325.83
+   },
+   "middle": {
+    "x": -4179.47,
+    "y": 419.73,
+    "z": -1321.89
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 9.97,
+    "z": 10.03
+   },
+   "startNode": "1137302:3",
+   "endNode": "1137303:3"
+  },
+  {
+   "id": "870290:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4282.81,
+    "y": 429.76,
+    "z": -1478.09
+   },
+   "end": {
+    "x": -4263.71,
+    "y": 429.76,
+    "z": -1515.31
+   },
+   "middle": {
+    "x": -4274.06,
+    "y": 429.76,
+    "z": -1497.14
+   },
+   "length": 41.9,
+   "width": 12.0,
+   "elevation": {
+    "x": 20.0,
+    "z": 20.0
+   },
+   "startNode": "1137251:3",
+   "endNode": "1137316:3"
+  },
+  {
+   "id": "870105:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4137.62,
+    "y": 414.31,
+    "z": -1095.56
+   },
+   "end": {
+    "x": -4183.64,
+    "y": 419.65,
+    "z": -1154.79
+   },
+   "middle": {
+    "x": -4160.63,
+    "y": 416.98,
+    "z": -1125.17
+   },
+   "length": 75.2,
+   "width": 12.0,
+   "elevation": {
+    "x": 7.28,
+    "z": 7.28
+   },
+   "startNode": "1137206:3",
+   "endNode": "1137268:3"
+  },
+  {
+   "id": "870258:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4122.32,
+    "y": 429.69,
+    "z": -1106.14
+   },
+   "end": {
+    "x": -4190.85,
+    "y": 429.69,
+    "z": -1134.06
+   },
+   "middle": {
+    "x": -4156.59,
+    "y": 429.69,
+    "z": -1120.1
+   },
+   "length": 74.0,
+   "width": 12.0,
+   "elevation": {
+    "x": 20.0,
+    "z": 20.0
+   },
+   "startNode": "1137280:3",
+   "endNode": "1137358:7"
+  },
+  {
+   "id": "870197:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4134.69,
+    "y": 419.69,
+    "z": -1046.39
+   },
+   "end": {
+    "x": -4202.13,
+    "y": 416.6,
+    "z": -1087.98
+   },
+   "middle": {
+    "x": -4170.25,
+    "y": 418.14,
+    "z": -1064.45
+   },
+   "length": 79.7,
+   "width": 12.0,
+   "elevation": {
+    "x": 8.45,
+    "z": 8.45
+   },
+   "startNode": "1137314:3",
+   "endNode": "1137313:3"
+  },
+  {
+   "id": "870179:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4238.38,
+    "y": 418.53,
+    "z": -1477.34
+   },
+   "end": {
+    "x": -4179.94,
+    "y": 419.01,
+    "z": -1522.74
+   },
+   "middle": {
+    "x": -4209.16,
+    "y": 418.77,
+    "z": -1500.04
+   },
+   "length": 74.0,
+   "width": 12.0,
+   "elevation": {
+    "x": 9.2,
+    "z": 9.04
+   },
+   "startNode": "1137270:3",
+   "endNode": "1137289:3"
+  },
+  {
+   "id": "870193:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4090.56,
+    "y": 419.7,
+    "z": -1311.51
+   },
+   "end": {
+    "x": -4147.79,
+    "y": 419.7,
+    "z": -1303.63
+   },
+   "middle": {
+    "x": -4119.18,
+    "y": 419.7,
+    "z": -1307.57
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 9.97,
+    "z": 10.0
+   },
+   "startNode": "1137348:7",
+   "endNode": "1137311:3"
+  },
+  {
+   "id": "870289:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4263.71,
+    "y": 429.76,
+    "z": -1515.31
+   },
+   "end": {
+    "x": -4238.44,
+    "y": 429.76,
+    "z": -1548.66
+   },
+   "middle": {
+    "x": -4251.81,
+    "y": 429.76,
+    "z": -1532.52
+   },
+   "length": 41.9,
+   "width": 12.0,
+   "elevation": {
+    "x": 20.0,
+    "z": 20.0
+   },
+   "startNode": "1137316:3",
+   "endNode": "1137315:3"
+  },
+  {
+   "id": "870053:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4150.86,
+    "y": 419.74,
+    "z": -1325.83
+   },
+   "end": {
+    "x": -4093.64,
+    "y": 419.76,
+    "z": -1333.7
+   },
+   "middle": {
+    "x": -4122.25,
+    "y": 419.75,
+    "z": -1329.76
+   },
+   "length": 57.8,
+   "width": 16.0,
+   "elevation": {
+    "x": 9.99,
+    "z": 9.99
+   },
+   "startNode": "1137303:3",
+   "endNode": "1137301:3"
+  },
+  {
+   "id": "870158:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4071.74,
+    "y": 415.6,
+    "z": -1280.49
+   },
+   "end": {
+    "x": -4143.0,
+    "y": 419.29,
+    "z": -1287.49
+   },
+   "middle": {
+    "x": -4107.37,
+    "y": 417.44,
+    "z": -1283.99
+   },
+   "length": 71.7,
+   "width": 12.0,
+   "elevation": {
+    "x": 7.75,
+    "z": 7.7
+   },
+   "startNode": "1137349:7",
+   "endNode": "1137339:3"
+  },
+  {
+   "id": "870187:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4150.53,
+    "y": 419.32,
+    "z": -1342.49
+   },
+   "end": {
+    "x": -4083.72,
+    "y": 415.59,
+    "z": -1368.29
+   },
+   "middle": {
+    "x": -4117.13,
+    "y": 417.45,
+    "z": -1355.39
+   },
+   "length": 71.7,
+   "width": 12.0,
+   "elevation": {
+    "x": 7.7,
+    "z": 7.7
+   },
+   "startNode": "1137216:3",
+   "endNode": "1137217:3"
+  },
+  {
+   "id": "870067:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4238.44,
+    "y": 429.76,
+    "z": -1548.66
+   },
+   "end": {
+    "x": -4207.76,
+    "y": 429.76,
+    "z": -1577.1
+   },
+   "middle": {
+    "x": -4223.72,
+    "y": 429.76,
+    "z": -1563.55
+   },
+   "length": 41.9,
+   "width": 12.0,
+   "elevation": {
+    "x": 20.0,
+    "z": 20.0
+   },
+   "startNode": "1137315:3",
+   "endNode": "1137232:3"
+  },
+  {
+   "id": "870167:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4127.61,
+    "y": 413.15,
+    "z": -1082.66
+   },
+   "end": {
+    "x": -4137.62,
+    "y": 414.31,
+    "z": -1095.56
+   },
+   "middle": {
+    "x": -4132.61,
+    "y": 413.73,
+    "z": -1089.11
+   },
+   "length": 16.4,
+   "width": 12.0,
+   "elevation": {
+    "x": 4.04,
+    "z": 4.04
+   },
+   "startNode": "729646:3",
+   "endNode": "1137206:3"
+  },
+  {
+   "id": "1137757:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4196.08,
+    "y": 409.76,
+    "z": -1510.2
+   },
+   "end": {
+    "x": -4137.35,
+    "y": 410.26,
+    "z": -1676.14
+   },
+   "middle": {
+    "x": -4166.72,
+    "y": 409.72,
+    "z": -1593.17
+   },
+   "length": 176.0,
+   "width": 12.0,
+   "startNode": "729674:3",
+   "endNode": "729645:3"
+  },
+  {
+   "id": "870052:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4069.06,
+    "y": 429.7,
+    "z": -1084.45
+   },
+   "end": {
+    "x": -4122.32,
+    "y": 429.69,
+    "z": -1106.14
+   },
+   "middle": {
+    "x": -4095.69,
+    "y": 429.7,
+    "z": -1095.3
+   },
+   "length": 57.5,
+   "width": 12.0,
+   "elevation": {
+    "x": 20.0,
+    "z": 20.0
+   },
+   "startNode": "1137283:3",
+   "endNode": "1137280:3"
+  },
+  {
+   "id": "1137789:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4045.6,
+    "y": 409.69,
+    "z": -977.09
+   },
+   "end": {
+    "x": -4127.61,
+    "y": 413.15,
+    "z": -1082.66
+   },
+   "middle": {
+    "x": -4086.61,
+    "y": 409.81,
+    "z": -1029.88
+   },
+   "length": 133.8,
+   "width": 12.0,
+   "startNode": "729701:3",
+   "endNode": "729646:3"
+  },
+  {
+   "id": "870257:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4027.44,
+    "y": 419.72,
+    "z": -1320.19
+   },
+   "end": {
+    "x": -4090.56,
+    "y": 419.7,
+    "z": -1311.51
+   },
+   "middle": {
+    "x": -4059.0,
+    "y": 419.71,
+    "z": -1315.85
+   },
+   "length": 63.7,
+   "width": 16.0,
+   "elevation": {
+    "x": 9.95,
+    "z": 9.95
+   },
+   "startNode": "1137346:3",
+   "endNode": "1137348:7"
+  },
+  {
+   "id": "870140:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4093.64,
+    "y": 419.76,
+    "z": -1333.7
+   },
+   "end": {
+    "x": -4030.5,
+    "y": 419.76,
+    "z": -1342.39
+   },
+   "middle": {
+    "x": -4062.07,
+    "y": 419.76,
+    "z": -1338.05
+   },
+   "length": 63.7,
+   "width": 16.0,
+   "elevation": {
+    "x": 10.0,
+    "z": 10.0
+   },
+   "startNode": "1137301:3",
+   "endNode": "1137334:3"
+  },
+  {
+   "id": "870157:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4179.94,
+    "y": 419.01,
+    "z": -1522.74
+   },
+   "end": {
+    "x": -4134.41,
+    "y": 419.38,
+    "z": -1558.1
+   },
+   "middle": {
+    "x": -4157.17,
+    "y": 419.2,
+    "z": -1540.42
+   },
+   "length": 57.7,
+   "width": 12.0,
+   "elevation": {
+    "x": 9.44,
+    "z": 9.44
+   },
+   "startNode": "1137289:3",
+   "endNode": "1137284:3"
+  },
+  {
+   "id": "870144:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4067.64,
+    "y": 419.69,
+    "z": -1029.81
+   },
+   "end": {
+    "x": -4134.69,
+    "y": 419.69,
+    "z": -1046.39
+   },
+   "middle": {
+    "x": -4101.76,
+    "y": 419.69,
+    "z": -1035.69
+   },
+   "length": 69.3,
+   "width": 12.0,
+   "elevation": {
+    "x": 10.0,
+    "z": 10.0
+   },
+   "startNode": "1137287:3",
+   "endNode": "1137314:3"
+  },
+  {
+   "id": "870263:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4024.89,
+    "y": 413.61,
+    "z": -1245.48
+   },
+   "end": {
+    "x": -4071.74,
+    "y": 415.6,
+    "z": -1280.49
+   },
+   "middle": {
+    "x": -4043.27,
+    "y": 414.76,
+    "z": -1269.73
+   },
+   "length": 61.7,
+   "width": 12.0,
+   "elevation": {
+    "x": 5.0,
+    "z": 5.06
+   },
+   "startNode": "729747:3",
+   "endNode": "1137349:7"
+  },
+  {
+   "id": "870108:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4083.72,
+    "y": 415.59,
+    "z": -1368.29
+   },
+   "end": {
+    "x": -4048.71,
+    "y": 413.61,
+    "z": -1415.13
+   },
+   "middle": {
+    "x": -4059.47,
+    "y": 414.6,
+    "z": -1386.67
+   },
+   "length": 61.7,
+   "width": 12.0,
+   "elevation": {
+    "x": 4.84,
+    "z": 4.84
+   },
+   "startNode": "1137217:3",
+   "endNode": "729667:3"
+  },
+  {
+   "id": "870094:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4207.76,
+    "y": 429.76,
+    "z": -1577.1
+   },
+   "end": {
+    "x": -4141.42,
+    "y": 429.76,
+    "z": -1613.53
+   },
+   "middle": {
+    "x": -4175.79,
+    "y": 429.76,
+    "z": -1598.08
+   },
+   "length": 76.0,
+   "width": 12.0,
+   "elevation": {
+    "x": 20.25,
+    "z": 20.0
+   },
+   "startNode": "1137232:3",
+   "endNode": "1137387:7"
+  },
+  {
+   "id": "1212055:3",
+   "type": "segment",
+   "prefab": "XL Road Divided",
+   "layer": "road",
+   "start": {
+    "x": -4726.3,
+    "y": 409.94,
+    "z": -1816.64
+   },
+   "end": {
+    "x": -4699.41,
+    "y": 409.76,
+    "z": -1621.33
+   },
+   "middle": {
+    "x": -4712.85,
+    "y": 409.74,
+    "z": -1718.98
+   },
+   "length": 197.2,
+   "width": 40.0,
+   "startNode": "962276:3",
+   "endNode": "962485:3"
+  },
+  {
+   "id": "1211989:3",
+   "type": "segment",
+   "prefab": "XL Road Divided",
+   "layer": "road",
+   "start": {
+    "x": -4591.85,
+    "y": 409.63,
+    "z": -840.09
+   },
+   "end": {
+    "x": -4564.73,
+    "y": 409.63,
+    "z": -644.79
+   },
+   "middle": {
+    "x": -4578.29,
+    "y": 409.63,
+    "z": -742.44
+   },
+   "length": 197.2,
+   "width": 40.0,
+   "startNode": "962523:3",
+   "endNode": "1207895:3"
+  },
+  {
+   "id": "870114:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4015.81,
+    "y": 429.7,
+    "z": -1062.76
+   },
+   "end": {
+    "x": -4069.06,
+    "y": 429.7,
+    "z": -1084.45
+   },
+   "middle": {
+    "x": -4042.44,
+    "y": 429.7,
+    "z": -1073.61
+   },
+   "length": 57.5,
+   "width": 12.0,
+   "elevation": {
+    "x": 20.01,
+    "z": 20.01
+   },
+   "startNode": "1137356:7",
+   "endNode": "1137283:3"
+  },
+  {
+   "id": "870178:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4134.41,
+    "y": 419.38,
+    "z": -1558.1
+   },
+   "end": {
+    "x": -4088.88,
+    "y": 419.76,
+    "z": -1593.47
+   },
+   "middle": {
+    "x": -4111.65,
+    "y": 419.57,
+    "z": -1575.79
+   },
+   "length": 57.7,
+   "width": 12.0,
+   "elevation": {
+    "x": 9.81,
+    "z": 9.81
+   },
+   "startNode": "1137284:3",
+   "endNode": "1137347:7"
+  },
+  {
+   "id": "870176:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -3998.64,
+    "y": 419.69,
+    "z": -1033.02
+   },
+   "end": {
+    "x": -4067.64,
+    "y": 419.69,
+    "z": -1029.81
+   },
+   "middle": {
+    "x": -4032.97,
+    "y": 419.69,
+    "z": -1028.92
+   },
+   "length": 69.3,
+   "width": 12.0,
+   "elevation": {
+    "x": 10.0,
+    "z": 10.0
+   },
+   "startNode": "1137288:3",
+   "endNode": "1137287:3"
+  },
+  {
+   "id": "870087:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4141.42,
+    "y": 429.76,
+    "z": -1613.53
+   },
+   "end": {
+    "x": -4071.06,
+    "y": 429.76,
+    "z": -1627.34
+   },
+   "middle": {
+    "x": -4106.72,
+    "y": 429.76,
+    "z": -1623.08
+   },
+   "length": 72.0,
+   "width": 12.0,
+   "elevation": {
+    "x": 20.0,
+    "z": 20.0
+   },
+   "startNode": "1137387:7",
+   "endNode": "1137388:7"
+  },
+  {
+   "id": "870270:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4088.88,
+    "y": 419.76,
+    "z": -1593.47
+   },
+   "end": {
+    "x": -4058.28,
+    "y": 419.76,
+    "z": -1613.69
+   },
+   "middle": {
+    "x": -4073.9,
+    "y": 419.76,
+    "z": -1604.21
+   },
+   "length": 36.7,
+   "width": 12.0,
+   "elevation": {
+    "x": 10.0,
+    "z": 10.0
+   },
+   "startNode": "1137347:7",
+   "endNode": "1137354:7"
+  },
+  {
+   "id": "870097:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 3 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4137.35,
+    "y": 410.26,
+    "z": -1676.14
+   },
+   "end": {
+    "x": -4072.81,
+    "y": 410.89,
+    "z": -1834.6
+   },
+   "middle": {
+    "x": -4105.08,
+    "y": 410.39,
+    "z": -1755.37
+   },
+   "length": 171.1,
+   "width": 16.0,
+   "elevation": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "startNode": "729645:3",
+   "endNode": "729757:3"
+  },
+  {
+   "id": "870093:3",
+   "type": "segment",
+   "prefab": "Highway Oneway - 2 lanes",
+   "layer": "road",
+   "start": {
+    "x": -4071.06,
+    "y": 429.76,
+    "z": -1627.34
+   },
+   "end": {
+    "x": -4003.2,
+    "y": 429.76,
+    "z": -1620.63
+   },
+   "middle": {
+    "x": -4037.02,
+    "y": 429.76,
+    "z": -1626.42
+   },
+   "length": 68.4,
+   "width": 12.0,
+   "elevation": {
+    "x": 20.19,
+    "z": 20.22
+   },
+   "startNode": "1137388:7",
+   "endNode": "1137391:5"
+  }
+ ],
+ "zoneBlocks": 32,
+ "zoning": {
+  "Unzoned": {
+   "cells": 1119,
+   "occupied": 155,
+   "free": 964
+  }
+ },
+ "unzonedCells": 1119,
+ "areas": [
+  {
+   "id": "71205:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "335780:5"
+  },
+  {
+   "id": "71342:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "458150:3"
+  },
+  {
+   "id": "71338:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "458150:3"
+  },
+  {
+   "id": "71341:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "458150:3"
+  },
+  {
+   "id": "71345:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "458150:3"
+  },
+  {
+   "id": "71358:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "458150:3"
+  },
+  {
+   "id": "71361:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "458150:3"
+  },
+  {
+   "id": "71377:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "458150:3"
+  },
+  {
+   "id": "71381:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "458150:3"
+  },
+  {
+   "id": "71382:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "458150:3"
+  },
+  {
+   "id": "71383:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "458150:3"
+  },
+  {
+   "id": "73676:5",
+   "prefab": "Landfill Surface 01",
+   "type": "surface",
+   "owner": "335780:5"
+  },
+  {
+   "id": "73789:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "458150:3"
+  },
+  {
+   "id": "74132:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "335780:5"
+  },
+  {
+   "id": "76219:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "335780:5"
+  },
+  {
+   "id": "76797:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "335780:5"
+  },
+  {
+   "id": "77841:5",
+   "prefab": "Sand Surface 02",
+   "type": "surface",
+   "owner": "335780:5"
+  },
+  {
+   "id": "83487:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "335780:5"
+  },
+  {
+   "id": "483421:3",
+   "prefab": "Walking Area",
+   "type": "space",
+   "owner": "458150:3"
+  },
+  {
+   "id": "483422:3",
+   "prefab": "Walking Area",
+   "type": "space",
+   "owner": "458150:3"
+  },
+  {
+   "id": "483423:3",
+   "prefab": "Walking Area",
+   "type": "space",
+   "owner": "458150:3"
+  },
+  {
+   "id": "483811:3",
+   "prefab": "Walking Area",
+   "type": "space",
+   "owner": "335780:5"
+  },
+  {
+   "id": "483812:3",
+   "prefab": "Walking Area",
+   "type": "space",
+   "owner": "335780:5"
+  },
+  {
+   "id": "483813:3",
+   "prefab": "Walking Area",
+   "type": "space",
+   "owner": "335780:5"
+  },
+  {
+   "id": "1177431:3",
+   "prefab": "Hangaround Area",
+   "type": "space",
+   "owner": "458150:3"
+  },
+  {
+   "id": "1180919:3",
+   "prefab": "Hangaround Area",
+   "type": "space",
+   "owner": "335780:5"
+  },
+  {
+   "id": "1180920:3",
+   "prefab": "Hangaround Area",
+   "type": "space",
+   "owner": "335780:5"
+  },
+  {
+   "id": "1180921:3",
+   "prefab": "Hangaround Area",
+   "type": "space",
+   "owner": "335780:5"
+  }
+ ],
+ "mapTiles": [
+  {
+   "id": "261136:5",
+   "owned": true
+  },
+  {
+   "id": "261137:5",
+   "owned": true
+  },
+  {
+   "id": "261138:5",
+   "owned": true
+  },
+  {
+   "id": "261148:5",
+   "owned": true
+  },
+  {
+   "id": "261177:5",
+   "owned": true
+  },
+  {
+   "id": "261180:5",
+   "owned": true
+  }
+ ],
+ "terrain": {
+  "minHeight": 409.3,
+  "maxHeight": 409.8,
+  "maxSlopePercent": 0.4
+ }
+}

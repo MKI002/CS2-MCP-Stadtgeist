@@ -1,0 +1,80 @@
+{
+ "Name": "failure-cases F12: eight stops without a line; lines failed because the route tool can't reach stops in order",
+ "Snapshot": {
+  "Problem": {
+   "Id": "transit:stops-unused:200,100",
+   "Kind": "transit",
+   "X": 200,
+   "Z": 100,
+   "Radius": 800,
+   "Severity": 30
+  },
+  "Stops": [
+   {
+    "Id": "st0",
+    "X": 0,
+    "Z": 0
+   },
+   {
+    "Id": "st1",
+    "X": 150,
+    "Z": 0
+   },
+   {
+    "Id": "st2",
+    "X": 300,
+    "Z": 0
+   },
+   {
+    "Id": "st3",
+    "X": 450,
+    "Z": 0
+   },
+   {
+    "Id": "st4",
+    "X": 600,
+    "Z": 10
+   },
+   {
+    "Id": "st5",
+    "X": 750,
+    "Z": 0
+   },
+   {
+    "Id": "st6",
+    "X": 900,
+    "Z": 0
+   },
+   {
+    "Id": "st7",
+    "X": 420,
+    "Z": 650
+   }
+  ],
+  "Services": [
+   {
+    "Id": "dep",
+    "Kind": "bus depot",
+    "X": 0,
+    "Z": -200
+   }
+  ],
+  "Money": 113000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 2,
+    "TitleContains": "bus line",
+    "Viable": true
+   },
+   {
+    "Rung": 4
+   },
+   {
+    "Rung": 5
+   }
+  ],
+  "Current": 2
+ }
+}

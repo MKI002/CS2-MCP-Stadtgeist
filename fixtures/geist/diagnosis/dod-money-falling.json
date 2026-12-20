@@ -1,0 +1,551 @@
+{
+ "description": "Fresh 10 000 goal city losing 60 000 per day with 180 000 left: the money bound breaks and leads the board.",
+ "goal": {
+  "text": "bau eine Stadt mit 10 000 Einwohnern",
+  "population": 10000,
+  "bounds": {
+   "minHappiness": 4,
+   "moneyStable": true,
+   "minMoney": 0
+  }
+ },
+ "frames": [
+  {
+   "hour": 10,
+   "gameTime": "2028-01-10 10:00",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 3200,
+     "movingIn": 1000,
+     "happiness": 62,
+     "money": 180000,
+     "balancePerMonth": -45000,
+     "unemploymentPercent": 0,
+     "date": "2026-03-01 10:00"
+    },
+    "/city/budget": {
+     "money": 180000,
+     "totalIncome": 30000,
+     "totalExpenses": 75000,
+     "balance": -45000,
+     "income": {
+      "Residential taxes": 30000
+     },
+     "expenses": {
+      "Service upkeep": 52000,
+      "Loan": 15000,
+      "Import": 8000
+     },
+     "loan": {
+      "amount": 500000,
+      "dailyPayment": 15000,
+      "creditworthiness": 600000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 300000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 292500
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 285000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 277500
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 270000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 262500
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 255000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 247500
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 240000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 232500
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 225000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 217500
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 210000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 202500
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 195000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 187500
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 180000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 62,
+     "factors": {
+      "Tax": -2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 60,
+      "medium": 30,
+      "high": 0,
+      "lowFactors": {},
+      "mediumFactors": {},
+      "highFactors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 3,
+     "workers": 1500,
+     "workable": 1550,
+     "homeless": 0,
+     "jobs": {
+      "total": 1700
+     },
+     "freeJobs": {
+      "total": 200
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 8000,
+      "consumption": 9500,
+      "imported": 1500
+     },
+     "water": {
+      "capacity": 20000,
+      "consumption": 9000
+     },
+     "sewage": {
+      "capacity": 20000,
+      "consumption": 8000
+     }
+    },
+    "/city/notifications": {
+     "total": 0,
+     "counts": {},
+     "items": []
+    },
+    "/traffic/hotspots": {
+     "hotspots": []
+    },
+    "/plan/service/review": [
+     {
+      "key": "service-oversized:police:100:1",
+      "text": "Building (police) is oversized: capacity 20, area need ~2, in use 1.",
+      "count": 1,
+      "where": {
+       "x": 0,
+       "z": 0
+      },
+      "building": "100:1",
+      "service": "police",
+      "verdict": "oversized",
+      "capacity": 20,
+      "need": 2,
+      "inUse": 1,
+      "proposal": "move it where more people live"
+     }
+    ],
+    "/audit": []
+   }
+  },
+  {
+   "hour": 10.5,
+   "gameTime": "2028-01-10 10:30",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 3200,
+     "movingIn": 1000,
+     "happiness": 62,
+     "money": 120000,
+     "balancePerMonth": -45000,
+     "unemploymentPercent": 0,
+     "date": "2026-03-01 10:00"
+    },
+    "/city/budget": {
+     "money": 120000,
+     "totalIncome": 30000,
+     "totalExpenses": 75000,
+     "balance": -45000,
+     "income": {
+      "Residential taxes": 30000
+     },
+     "expenses": {
+      "Service upkeep": 52000,
+      "Loan": 15000,
+      "Import": 8000
+     },
+     "loan": {
+      "amount": 500000,
+      "dailyPayment": 15000,
+      "creditworthiness": 600000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 240000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 232500
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 225000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 217500
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 210000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 202500
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 195000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 187500
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 180000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 172500
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 165000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 157500
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 150000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 142500
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 135000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 127500
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 120000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 62,
+     "factors": {
+      "Tax": -2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 60,
+      "medium": 30,
+      "high": 0,
+      "lowFactors": {},
+      "mediumFactors": {},
+      "highFactors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 3,
+     "workers": 1500,
+     "workable": 1550,
+     "homeless": 0,
+     "jobs": {
+      "total": 1700
+     },
+     "freeJobs": {
+      "total": 200
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 8000,
+      "consumption": 9500,
+      "imported": 1500
+     },
+     "water": {
+      "capacity": 20000,
+      "consumption": 9000
+     },
+     "sewage": {
+      "capacity": 20000,
+      "consumption": 8000
+     }
+    },
+    "/city/notifications": {
+     "total": 0,
+     "counts": {},
+     "items": []
+    },
+    "/traffic/hotspots": {
+     "hotspots": []
+    },
+    "/plan/service/review": [
+     {
+      "key": "service-oversized:police:100:1",
+      "text": "Building (police) is oversized: capacity 20, area need ~2, in use 1.",
+      "count": 1,
+      "where": {
+       "x": 0,
+       "z": 0
+      },
+      "building": "100:1",
+      "service": "police",
+      "verdict": "oversized",
+      "capacity": 20,
+      "need": 2,
+      "inUse": 1,
+      "proposal": "move it where more people live"
+     }
+    ],
+    "/audit": []
+   }
+  },
+  {
+   "hour": 11,
+   "gameTime": "2028-01-10 11:00",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 3200,
+     "movingIn": 1000,
+     "happiness": 62,
+     "money": 60000,
+     "balancePerMonth": -45000,
+     "unemploymentPercent": 0,
+     "date": "2026-03-01 10:00"
+    },
+    "/city/budget": {
+     "money": 60000,
+     "totalIncome": 30000,
+     "totalExpenses": 75000,
+     "balance": -45000,
+     "income": {
+      "Residential taxes": 30000
+     },
+     "expenses": {
+      "Service upkeep": 52000,
+      "Loan": 15000,
+      "Import": 8000
+     },
+     "loan": {
+      "amount": 500000,
+      "dailyPayment": 15000,
+      "creditworthiness": 600000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 180000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 172500
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 165000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 157500
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 150000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 142500
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 135000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 127500
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 120000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 112500
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 105000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 97500
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 90000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 82500
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 75000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 67500
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 60000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 62,
+     "factors": {
+      "Tax": -2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 60,
+      "medium": 30,
+      "high": 0,
+      "lowFactors": {},
+      "mediumFactors": {},
+      "highFactors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 3,
+     "workers": 1500,
+     "workable": 1550,
+     "homeless": 0,
+     "jobs": {
+      "total": 1700
+     },
+     "freeJobs": {
+      "total": 200
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 8000,
+      "consumption": 9500,
+      "imported": 1500
+     },
+     "water": {
+      "capacity": 20000,
+      "consumption": 9000
+     },
+     "sewage": {
+      "capacity": 20000,
+      "consumption": 8000
+     }
+    },
+    "/city/notifications": {
+     "total": 0,
+     "counts": {},
+     "items": []
+    },
+    "/traffic/hotspots": {
+     "hotspots": []
+    },
+    "/plan/service/review": [
+     {
+      "key": "service-oversized:police:100:1",
+      "text": "Building (police) is oversized: capacity 20, area need ~2, in use 1.",
+      "count": 1,
+      "where": {
+       "x": 0,
+       "z": 0
+      },
+      "building": "100:1",
+      "service": "police",
+      "verdict": "oversized",
+      "capacity": 20,
+      "need": 2,
+      "inUse": 1,
+      "proposal": "move it where more people live"
+     }
+    ],
+    "/audit": []
+   }
+  }
+ ]
+}

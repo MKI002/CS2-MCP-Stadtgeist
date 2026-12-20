@@ -1,0 +1,19 @@
+{
+ "name": "Grantley Labor",
+ "signaturesToPlace": [],
+ "population": 199798,
+ "movingIn": 1005,
+ "happiness": 70,
+ "health": 61,
+ "money": 117889887,
+ "incomePerMonth": 28364202,
+ "expensesPerMonth": 15072362,
+ "balancePerMonth": 13291840,
+ "unemploymentPercent": 26.9,
+ "xp": 443026,
+ "milestone": "Milestone 17 (#17)",
+ "nextMilestoneXP": 514700,
+ "date": "2028-01-11 04:16",
+ "simulationSpeed": 8.0,
+ "paused": false
+}

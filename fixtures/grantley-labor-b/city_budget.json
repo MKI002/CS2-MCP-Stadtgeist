@@ -1,0 +1,28 @@
+{
+ "money": 120143663,
+ "totalIncome": 28422382,
+ "totalExpenses": 15124653,
+ "balance": 13297729,
+ "income": {
+  "TaxResidential": 6944539,
+  "TaxCommercial": 2397016,
+  "TaxIndustrial": 8023054,
+  "FeeHealthcare": 14800,
+  "FeeElectricity": 298616,
+  "FeeEducation": 3334350,
+  "FeeParking": 6016,
+  "FeePublicTransport": 79872,
+  "TaxOffice": 7191327,
+  "FeeWater": 132792
+ },
+ "expenses": {
+  "ImportElectricity": -433594,
+  "ServiceUpkeep": -13004784,
+  "MapTileUpkeep": -1686275
+ },
+ "loan": {
+  "amount": 0,
+  "dailyPayment": 0,
+  "creditworthiness": 16500000
+ }
+}

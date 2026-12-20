@@ -1,0 +1,74 @@
+{
+ "Name": "failure-cases F2: garbage piles up in the new south quarters; the only facility is 2-3 km north",
+ "Snapshot": {
+  "Problem": {
+   "Id": "services:garbage-backlog:south",
+   "Kind": "service",
+   "ServiceKind": "garbage",
+   "ServiceId": "gb1",
+   "X": 300,
+   "Z": -3400,
+   "Radius": 900,
+   "Severity": 70
+  },
+  "Services": [
+   {
+    "Id": "gb1",
+    "Kind": "garbage",
+    "Prefab": "Landfill",
+    "X": 80,
+    "Z": -1128,
+    "Capacity": 20,
+    "Usage": 20,
+    "Backlog": 18,
+    "Cost": 120000,
+    "Budget": 100,
+    "Upgrades": [
+     {
+      "Prefab": "Landfill Garage",
+      "Adds": 6,
+      "Cost": 40000,
+      "NeedsLand": true
+     }
+    ]
+   }
+  ],
+  "Demand": [
+   {
+    "Kind": "garbage",
+    "X": 0,
+    "Z": -1200,
+    "Amount": 14
+   },
+   {
+    "Kind": "garbage",
+    "X": 200,
+    "Z": -2900,
+    "Amount": 12
+   },
+   {
+    "Kind": "garbage",
+    "X": 500,
+    "Z": -3800,
+    "Amount": 14
+   }
+  ],
+  "Money": 113000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 2,
+    "Generator": "service-second",
+    "TitleContains": "-3"
+   },
+   {
+    "Rung": 4
+   },
+   {
+    "Rung": 5
+   }
+  ],
+  "Current": 2
+ }
+}

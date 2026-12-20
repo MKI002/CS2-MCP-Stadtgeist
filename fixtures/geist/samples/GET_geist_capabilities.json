@@ -1,0 +1,21 @@
+{
+  "gameVersion": "1.x (stub)",
+  "modVersion": "stub",
+  "logicVersion": "stub",
+  "logicCopiesLoaded": 0,
+  "mods": [
+    {
+      "id": "ClaudeCity",
+      "name": "ClaudeCity",
+      "version": "1.1.0",
+      "enabled": true
+    }
+  ],
+  "dlc": [],
+  "features": {
+    "traffic.laneConnections": false,
+    "traffic.priorities": false,
+    "vanilla.roundabout": true
+  },
+  "stub": true
+}

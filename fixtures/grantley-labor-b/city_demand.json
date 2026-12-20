@@ -1,0 +1,51 @@
+{
+ "residential": {
+  "low": 100,
+  "medium": 100,
+  "high": 100,
+  "householdDemand": 33,
+  "lowFactors": {
+   "EmptyBuildings": 100,
+   "Happiness": 38,
+   "Unemployment": -14
+  },
+  "mediumFactors": {
+   "EmptyBuildings": 100,
+   "Happiness": 38,
+   "Unemployment": -14,
+   "Students": 10
+  },
+  "highFactors": {
+   "EmptyBuildings": 100,
+   "Happiness": 38,
+   "Homelessness": 15,
+   "Unemployment": -14,
+   "Students": 10
+  }
+ },
+ "commercial": {
+  "demand": 26,
+  "factors": {
+   "LocalDemand": 104
+  }
+ },
+ "industrial": {
+  "demand": 65,
+  "factors": {
+   "EmptyBuildings": 900,
+   "UneducatedWorkforce": 270,
+   "EducatedWorkforce": 180,
+   "LocalDemand": 138,
+   "Warehouses": 1
+  }
+ },
+ "office": {
+  "demand": 97,
+  "factors": {
+   "EmptyBuildings": 200,
+   "LocalDemand": 56,
+   "EducatedWorkforce": 40
+  }
+ },
+ "note": "values like the game's demand bars; factors use the game's internal scale"
+}

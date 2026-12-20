@@ -1,0 +1,83 @@
+{
+ "Name": "failure-cases F3: 57 buildings in the west quarter without water, sewage and power",
+ "Snapshot": {
+  "Problem": {
+   "Id": "utilities:unserved:west",
+   "Kind": "utilities",
+   "X": -4350,
+   "Z": -600,
+   "Radius": 500,
+   "Severity": 75
+  },
+  "Utilities": [
+   {
+    "Kind": "water",
+    "Buildings": 57,
+    "X": -4350,
+    "Z": -600,
+    "NetX": -3100,
+    "NetZ": -500,
+    "Surplus": 4000
+   },
+   {
+    "Kind": "sewage",
+    "Buildings": 57,
+    "X": -4350,
+    "Z": -600,
+    "NetX": -3100,
+    "NetZ": -520,
+    "Surplus": 3000
+   },
+   {
+    "Kind": "power",
+    "Buildings": 57,
+    "X": -4350,
+    "Z": -600,
+    "NetX": -2900,
+    "NetZ": -300,
+    "Surplus": 0
+   }
+  ],
+  "Zones": [
+   {
+    "Id": "zw1",
+    "Type": "residential",
+    "X": -4300,
+    "Z": -650,
+    "Cells": 120,
+    "Empty": 60,
+    "Homes": 90
+   },
+   {
+    "Id": "zw2",
+    "Type": "commercial",
+    "X": -4420,
+    "Z": -540,
+    "Cells": 40,
+    "Empty": 30,
+    "Jobs": 20
+   }
+  ],
+  "Money": 113000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 2,
+    "Generator": "utility",
+    "TitleContains": "Water Pipe"
+   },
+   {
+    "Rung": 1,
+    "Generator": "utility"
+   },
+   {
+    "Rung": 4
+   },
+   {
+    "Rung": 5
+   }
+  ],
+  "Current": 2
+ }
+}

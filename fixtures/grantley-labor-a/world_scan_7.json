@@ -1,0 +1,4805 @@
+{
+ "center": {
+  "x": 1486.0,
+  "z": -2132.0
+ },
+ "radius": 400.0,
+ "buildingCount": 1022,
+ "buildings": [
+  {
+   "id": "403862:5",
+   "prefab": "NA_ResidentialMedium01_L5_5x6",
+   "kind": "residential",
+   "position": {
+    "x": 1486.0,
+    "y": 415.9,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "lotCells": {
+    "x": 5,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 39.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "906176:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1486.0,
+    "y": 414.95,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "903650:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1487.2,
+    "y": 414.75,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "908949:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1484.8,
+    "y": 414.15,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "902854:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1520.8,
+    "y": 411.84,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "403852:5",
+   "prefab": "NA_ResidentialMedium01_L5_4x6",
+   "kind": "residential",
+   "position": {
+    "x": 1522.0,
+    "y": 413.59,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "lotCells": {
+    "x": 4,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 31.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "906620:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1522.0,
+    "y": 412.64,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "902839:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1523.2,
+    "y": 412.44,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "907517:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 418.91,
+    "z": -2169.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "1240591:3",
+   "prefab": "NA RoadArrow Left90 Right90",
+   "kind": "street-object",
+   "position": {
+    "x": 1447.5,
+    "y": 418.24,
+    "z": -2128.22
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "1242913:3",
+   "prefab": "NA RoadArrow Forward Left90",
+   "kind": "street-object",
+   "position": {
+    "x": 1466.2,
+    "y": 417.52,
+    "z": -2098.5
+   },
+   "facingDeg": -90.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "647688:3",
+   "prefab": "OfficeHigh01_L4_3x6",
+   "kind": "office",
+   "position": {
+    "x": 1478.0,
+    "y": 420.06,
+    "z": -2171.0
+   },
+   "facingDeg": -90.0,
+   "lotCells": {
+    "x": 3,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 23.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "908125:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 419.11,
+    "z": -2171.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "900138:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 418.31,
+    "z": -2172.2
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "905758:3",
+   "prefab": "Sewage Pipe Node 2",
+   "kind": "utility-object",
+   "position": {
+    "x": 1446.97,
+    "y": 416.82,
+    "z": -2099.0
+   },
+   "facingDeg": -90.0,
+   "sizeMeters": {
+    "x": 2.0,
+    "z": 2.0
+   }
+  },
+  {
+   "id": "908397:3",
+   "prefab": "Ground Cable Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1445.75,
+    "y": 417.73,
+    "z": -2100.25
+   },
+   "facingDeg": -90.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "909002:3",
+   "prefab": "Water Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1444.76,
+    "y": 417.43,
+    "z": -2101.25
+   },
+   "facingDeg": -90.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "1242632:3",
+   "prefab": "NA RoadArrow Left180",
+   "kind": "street-object",
+   "position": {
+    "x": 1528.52,
+    "y": 413.2,
+    "z": -2101.5
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "909308:3",
+   "prefab": "Water Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1540.0,
+    "y": 411.33,
+    "z": -2101.25
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "903758:3",
+   "prefab": "Ground Cable Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1540.0,
+    "y": 411.63,
+    "z": -2100.25
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "909556:3",
+   "prefab": "Sewage Pipe Node 2",
+   "kind": "utility-object",
+   "position": {
+    "x": 1540.0,
+    "y": 410.72,
+    "z": -2099.0
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 2.0,
+    "z": 2.0
+   }
+  },
+  {
+   "id": "403858:5",
+   "prefab": "NA_ResidentialMedium01_L5_5x6",
+   "kind": "residential",
+   "position": {
+    "x": 1486.0,
+    "y": 416.0,
+    "z": -2068.0
+   },
+   "facingDeg": 180.0,
+   "lotCells": {
+    "x": 5,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 39.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "901925:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1486.0,
+    "y": 415.05,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "901693:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1487.2,
+    "y": 414.25,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "901698:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1484.8,
+    "y": 414.85,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "911999:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 421.21,
+    "z": -2197.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "1243471:3",
+   "prefab": "NA RoadArrow Forward Right90",
+   "kind": "street-object",
+   "position": {
+    "x": 1426.5,
+    "y": 419.97,
+    "z": -2101.5
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "853661:3",
+   "prefab": "OfficeHigh01_L4_4x6",
+   "kind": "office",
+   "position": {
+    "x": 1478.0,
+    "y": 422.36,
+    "z": -2199.0
+   },
+   "facingDeg": -90.0,
+   "lotCells": {
+    "x": 4,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 31.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "903036:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 421.41,
+    "z": -2199.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "911982:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 420.61,
+    "z": -2200.2
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "910620:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1520.8,
+    "y": 412.49,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "403846:5",
+   "prefab": "NA_ResidentialMedium01_L5_4x6",
+   "kind": "residential",
+   "position": {
+    "x": 1522.0,
+    "y": 413.64,
+    "z": -2068.0
+   },
+   "facingDeg": 180.0,
+   "lotCells": {
+    "x": 4,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 31.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "910630:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1522.0,
+    "y": 412.69,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "908050:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1523.2,
+    "y": 411.89,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "903462:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1447.2,
+    "y": 416.96,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "403834:5",
+   "prefab": "NA_ResidentialMedium01_L5_5x6",
+   "kind": "residential",
+   "position": {
+    "x": 1446.0,
+    "y": 418.71,
+    "z": -2068.0
+   },
+   "facingDeg": 180.0,
+   "lotCells": {
+    "x": 5,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 39.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "903512:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1446.0,
+    "y": 417.76,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "912233:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1444.8,
+    "y": 417.56,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "910558:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 418.67,
+    "z": -2173.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "853617:3",
+   "prefab": "OfficeHigh01_L4_4x4",
+   "kind": "office",
+   "position": {
+    "x": 1422.0,
+    "y": 420.42,
+    "z": -2175.0
+   },
+   "facingDeg": 90.0,
+   "lotCells": {
+    "x": 4,
+    "y": 4
+   },
+   "sizeMeters": {
+    "x": 31.6,
+    "z": 31.6
+   }
+  },
+  {
+   "id": "909777:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 419.47,
+    "z": -2175.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "911659:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 419.27,
+    "z": -2176.2
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "905122:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1407.2,
+    "y": 419.6,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "647230:3",
+   "prefab": "NA_ResidentialMedium01_L5_3x6",
+   "kind": "residential",
+   "position": {
+    "x": 1406.0,
+    "y": 420.75,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "lotCells": {
+    "x": 3,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 23.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "905120:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1406.0,
+    "y": 419.8,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "905121:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1404.8,
+    "y": 419.0,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "906996:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1470.0,
+    "y": 423.09,
+    "z": -2221.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "647599:3",
+   "prefab": "OfficeHigh01_L4_2x4",
+   "kind": "office",
+   "position": {
+    "x": 1470.0,
+    "y": 424.24,
+    "z": -2223.0
+   },
+   "facingDeg": -90.0,
+   "lotCells": {
+    "x": 2,
+    "y": 4
+   },
+   "sizeMeters": {
+    "x": 15.6,
+    "z": 31.6
+   }
+  },
+  {
+   "id": "907375:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1470.0,
+    "y": 423.29,
+    "z": -2223.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "912694:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1470.0,
+    "y": 422.49,
+    "z": -2224.2
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "900267:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 421.41,
+    "z": -2205.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "912152:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1411.2,
+    "y": 418.91,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "853585:3",
+   "prefab": "OfficeHigh01_L4_4x4",
+   "kind": "office",
+   "position": {
+    "x": 1422.0,
+    "y": 423.16,
+    "z": -2207.0
+   },
+   "facingDeg": 90.0,
+   "lotCells": {
+    "x": 4,
+    "y": 4
+   },
+   "sizeMeters": {
+    "x": 31.6,
+    "z": 31.6
+   }
+  },
+  {
+   "id": "900279:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 422.21,
+    "z": -2207.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "646831:3",
+   "prefab": "NA_ResidentialMedium01_L5_4x6",
+   "kind": "residential",
+   "position": {
+    "x": 1410.0,
+    "y": 420.66,
+    "z": -2068.0
+   },
+   "facingDeg": 180.0,
+   "lotCells": {
+    "x": 4,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 31.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "912172:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1410.0,
+    "y": 419.71,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "900266:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 422.01,
+    "z": -2208.2
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "910625:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1408.8,
+    "y": 419.51,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "900960:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1379.2,
+    "y": 419.75,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "645587:3",
+   "prefab": "NA_ResidentialMedium01_L5_4x6",
+   "kind": "residential",
+   "position": {
+    "x": 1378.0,
+    "y": 420.9,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "lotCells": {
+    "x": 4,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 31.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "907486:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1378.0,
+    "y": 419.95,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "902121:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1376.8,
+    "y": 419.15,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "905661:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 424.05,
+    "z": -2241.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "647742:3",
+   "prefab": "OfficeHigh01_L4_3x6",
+   "kind": "office",
+   "position": {
+    "x": 1478.0,
+    "y": 425.2,
+    "z": -2243.0
+   },
+   "facingDeg": -90.0,
+   "lotCells": {
+    "x": 3,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 23.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "905008:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 424.25,
+    "z": -2243.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "905749:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 423.45,
+    "z": -2244.2
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "1243507:3",
+   "prefab": "NA RoadArrow Forward Left90",
+   "kind": "street-object",
+   "position": {
+    "x": 1371.43,
+    "y": 420.88,
+    "z": -2098.5
+   },
+   "facingDeg": -90.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "907470:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1381.2,
+    "y": 419.39,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "645724:3",
+   "prefab": "NA_ResidentialMedium01_L5_3x6",
+   "kind": "residential",
+   "position": {
+    "x": 1380.0,
+    "y": 421.14,
+    "z": -2068.0
+   },
+   "facingDeg": 180.0,
+   "lotCells": {
+    "x": 3,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 23.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "907484:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1380.0,
+    "y": 420.19,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "901467:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1378.8,
+    "y": 419.99,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "1240592:3",
+   "prefab": "NA RoadArrow Forward Left90 Right90",
+   "kind": "street-object",
+   "position": {
+    "x": 1444.5,
+    "y": 425.39,
+    "z": -2254.0
+   },
+   "facingDeg": -180.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "912126:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 423.82,
+    "z": -2245.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "647673:3",
+   "prefab": "OfficeHigh01_L4_6x4",
+   "kind": "office",
+   "position": {
+    "x": 1422.0,
+    "y": 425.57,
+    "z": -2247.0
+   },
+   "facingDeg": 90.0,
+   "lotCells": {
+    "x": 6,
+    "y": 4
+   },
+   "sizeMeters": {
+    "x": 47.6,
+    "z": 31.6
+   }
+  },
+  {
+   "id": "904934:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 424.62,
+    "z": -2247.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "905261:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1462.0,
+    "y": 423.96,
+    "z": -2261.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "1242393:3",
+   "prefab": "NA RoadArrow Left90 Right90",
+   "kind": "street-object",
+   "position": {
+    "x": 1353.5,
+    "y": 420.03,
+    "z": -2128.17
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "912103:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 424.42,
+    "z": -2248.2
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "647648:3",
+   "prefab": "OfficeHigh01_L4_2x2",
+   "kind": "office",
+   "position": {
+    "x": 1462.0,
+    "y": 425.11,
+    "z": -2263.0
+   },
+   "facingDeg": -90.0,
+   "lotCells": {
+    "x": 2,
+    "y": 2
+   },
+   "sizeMeters": {
+    "x": 15.6,
+    "z": 15.6
+   }
+  },
+  {
+   "id": "908673:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1462.0,
+    "y": 424.16,
+    "z": -2263.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "912130:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1485.8,
+    "y": 417.96,
+    "z": -2266.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "426162:3",
+   "prefab": "EU_MixedOldTown01_L1_2x2",
+   "kind": "residential",
+   "position": {
+    "x": 1487.0,
+    "y": 419.11,
+    "z": -2266.0
+   },
+   "facingDeg": 180.0,
+   "lotCells": {
+    "x": 2,
+    "y": 2
+   },
+   "sizeMeters": {
+    "x": 15.6,
+    "z": 15.6
+   }
+  },
+  {
+   "id": "912317:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1487.0,
+    "y": 418.16,
+    "z": -2266.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "912141:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1488.2,
+    "y": 417.36,
+    "z": -2266.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "904868:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1462.0,
+    "y": 423.36,
+    "z": -2264.2
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "906749:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1501.8,
+    "y": 415.09,
+    "z": -2266.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "426163:3",
+   "prefab": "EU_MixedOldTown02_L1_2x2",
+   "kind": "residential",
+   "position": {
+    "x": 1503.0,
+    "y": 416.24,
+    "z": -2266.0
+   },
+   "facingDeg": 180.0,
+   "lotCells": {
+    "x": 2,
+    "y": 2
+   },
+   "sizeMeters": {
+    "x": 15.6,
+    "z": 15.6
+   }
+  },
+  {
+   "id": "907653:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1503.0,
+    "y": 415.29,
+    "z": -2266.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "907009:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1504.2,
+    "y": 414.49,
+    "z": -2266.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "906637:3",
+   "prefab": "Sewage Pipe Node 2",
+   "kind": "utility-object",
+   "position": {
+    "x": 1353.0,
+    "y": 418.29,
+    "z": -2099.0
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 2.0,
+    "z": 2.0
+   }
+  },
+  {
+   "id": "905123:3",
+   "prefab": "Ground Cable Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1351.75,
+    "y": 419.2,
+    "z": -2100.25
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "912937:3",
+   "prefab": "Water Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1350.76,
+    "y": 418.9,
+    "z": -2101.25
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "1242992:3",
+   "prefab": "NA RoadArrow Forward Left90 Right90",
+   "kind": "street-object",
+   "position": {
+    "x": 1464.25,
+    "y": 422.93,
+    "z": -2280.5
+   },
+   "facingDeg": -90.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "910992:3",
+   "prefab": "Sewage Pipe Node 2",
+   "kind": "utility-object",
+   "position": {
+    "x": 1520.0,
+    "y": 411.72,
+    "z": -2281.0
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 2.0,
+    "z": 2.0
+   }
+  },
+  {
+   "id": "1242846:3",
+   "prefab": "NA RoadArrow Left180",
+   "kind": "street-object",
+   "position": {
+    "x": 1510.93,
+    "y": 415.1,
+    "z": -2283.5
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "912491:3",
+   "prefab": "Sewage Pipe Node 2",
+   "kind": "utility-object",
+   "position": {
+    "x": 1446.99,
+    "y": 422.07,
+    "z": -2281.0
+   },
+   "facingDeg": -90.0,
+   "sizeMeters": {
+    "x": 2.0,
+    "z": 2.0
+   }
+  },
+  {
+   "id": "910802:3",
+   "prefab": "Ground Cable Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1520.0,
+    "y": 412.63,
+    "z": -2282.25
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "909409:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1345.2,
+    "y": 418.06,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "910894:3",
+   "prefab": "Water Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1520.0,
+    "y": 412.33,
+    "z": -2283.25
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "907877:3",
+   "prefab": "Ground Cable Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1445.75,
+    "y": 422.98,
+    "z": -2282.26
+   },
+   "facingDeg": -90.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "645628:3",
+   "prefab": "NA_ResidentialMedium01_L5_6x6",
+   "kind": "residential",
+   "position": {
+    "x": 1344.0,
+    "y": 419.81,
+    "z": -2068.0
+   },
+   "facingDeg": 180.0,
+   "lotCells": {
+    "x": 6,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 47.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "903490:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1344.0,
+    "y": 418.86,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "907905:3",
+   "prefab": "Water Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1444.75,
+    "y": 422.68,
+    "z": -2283.26
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "899635:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1329.2,
+    "y": 417.73,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "909310:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1342.8,
+    "y": 418.66,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "1241709:3",
+   "prefab": "NA RoadArrow Forward Right90",
+   "kind": "street-object",
+   "position": {
+    "x": 1331.8,
+    "y": 419.28,
+    "z": -2101.5
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "646932:3",
+   "prefab": "NA_ResidentialMedium01_L5_4x6",
+   "kind": "residential",
+   "position": {
+    "x": 1328.0,
+    "y": 418.88,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "lotCells": {
+    "x": 4,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 31.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "899634:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1328.0,
+    "y": 417.93,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "899636:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1326.8,
+    "y": 417.13,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "1243345:3",
+   "prefab": "NA RoadArrow Forward Left90 Right90",
+   "kind": "street-object",
+   "position": {
+    "x": 1430.05,
+    "y": 425.36,
+    "z": -2283.5
+   },
+   "facingDeg": 90.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "911905:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 420.23,
+    "z": -2300.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "647618:3",
+   "prefab": "OfficeHigh01_L3_3x6",
+   "kind": "office",
+   "position": {
+    "x": 1478.0,
+    "y": 421.38,
+    "z": -2302.0
+   },
+   "facingDeg": -90.0,
+   "lotCells": {
+    "x": 3,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 23.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "901178:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 420.43,
+    "z": -2302.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "912150:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 419.62,
+    "z": -2303.2
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "907648:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1509.8,
+    "y": 413.18,
+    "z": -2306.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "1242901:3",
+   "prefab": "NA RoadArrow Forward Left90 Right90",
+   "kind": "street-object",
+   "position": {
+    "x": 1447.5,
+    "y": 421.22,
+    "z": -2303.4
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "647724:3",
+   "prefab": "OfficeHigh01_L3_2x4",
+   "kind": "office",
+   "position": {
+    "x": 1511.0,
+    "y": 414.93,
+    "z": -2306.0
+   },
+   "facingDeg": 0.0,
+   "lotCells": {
+    "x": 2,
+    "y": 4
+   },
+   "sizeMeters": {
+    "x": 15.6,
+    "z": 31.6
+   }
+  },
+  {
+   "id": "911762:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1511.0,
+    "y": 413.98,
+    "z": -2306.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "907453:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1512.2,
+    "y": 413.78,
+    "z": -2306.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "1242140:3",
+   "prefab": "NA RoadArrow Forward Left90 Right90",
+   "kind": "street-object",
+   "position": {
+    "x": 1350.5,
+    "y": 428.04,
+    "z": -2254.08
+   },
+   "facingDeg": 180.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "901041:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 419.26,
+    "z": -2304.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "853566:3",
+   "prefab": "OfficeHigh01_L3_4x4",
+   "kind": "office",
+   "position": {
+    "x": 1422.0,
+    "y": 421.02,
+    "z": -2306.0
+   },
+   "facingDeg": 90.0,
+   "lotCells": {
+    "x": 4,
+    "y": 4
+   },
+   "sizeMeters": {
+    "x": 31.6,
+    "z": 31.6
+   }
+  },
+  {
+   "id": "911487:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 420.07,
+    "z": -2306.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "902375:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 419.87,
+    "z": -2307.2
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "1242166:3",
+   "prefab": "NA RoadArrow Forward Left90 Right90",
+   "kind": "street-object",
+   "position": {
+    "x": 1368.56,
+    "y": 429.57,
+    "z": -2280.5
+   },
+   "facingDeg": -90.0,
+   "sizeMeters": {
+    "x": 3.0,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "912105:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1470.0,
+    "y": 416.83,
+    "z": -2320.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "647689:3",
+   "prefab": "OfficeHigh01_L3_2x4",
+   "kind": "office",
+   "position": {
+    "x": 1470.0,
+    "y": 417.97,
+    "z": -2322.0
+   },
+   "facingDeg": -90.0,
+   "lotCells": {
+    "x": 2,
+    "y": 4
+   },
+   "sizeMeters": {
+    "x": 15.6,
+    "z": 31.6
+   }
+  },
+  {
+   "id": "909942:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1470.0,
+    "y": 417.02,
+    "z": -2322.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "903455:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1470.0,
+    "y": 416.22,
+    "z": -2323.2
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "910624:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1293.2,
+    "y": 415.23,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "646832:3",
+   "prefab": "NA_ResidentialMedium01_L5_5x6",
+   "kind": "residential",
+   "position": {
+    "x": 1292.0,
+    "y": 416.38,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "lotCells": {
+    "x": 5,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 39.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "904693:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1292.0,
+    "y": 415.43,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "907770:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1290.8,
+    "y": 414.63,
+    "z": -2132.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "903466:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1301.2,
+    "y": 415.24,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "646178:3",
+   "prefab": "NA_ResidentialMedium01_L5_5x6",
+   "kind": "residential",
+   "position": {
+    "x": 1300.0,
+    "y": 416.99,
+    "z": -2068.0
+   },
+   "facingDeg": 180.0,
+   "lotCells": {
+    "x": 5,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 39.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "903506:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1300.0,
+    "y": 416.04,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "908653:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1393.2,
+    "y": 430.69,
+    "z": -2306.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "647703:3",
+   "prefab": "OfficeHigh01_L4_2x4",
+   "kind": "office",
+   "position": {
+    "x": 1392.0,
+    "y": 431.84,
+    "z": -2306.0
+   },
+   "facingDeg": 0.0,
+   "lotCells": {
+    "x": 2,
+    "y": 4
+   },
+   "sizeMeters": {
+    "x": 15.6,
+    "z": 31.6
+   }
+  },
+  {
+   "id": "908652:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1392.0,
+    "y": 430.89,
+    "z": -2306.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "905515:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1298.8,
+    "y": 415.84,
+    "z": -2068.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "908531:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1390.8,
+    "y": 430.09,
+    "z": -2306.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "908466:3",
+   "prefab": "Sewage Pipe Node 2",
+   "kind": "utility-object",
+   "position": {
+    "x": 1353.0,
+    "y": 426.27,
+    "z": -2281.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 2.0,
+    "z": 2.0
+   }
+  },
+  {
+   "id": "905365:3",
+   "prefab": "Ground Cable Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1351.74,
+    "y": 427.18,
+    "z": -2282.25
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "912162:3",
+   "prefab": "Water Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1350.74,
+    "y": 426.88,
+    "z": -2283.25
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "911494:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 413.67,
+    "z": -2344.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "900298:3",
+   "prefab": "Water Pipe Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1373.2,
+    "y": 428.79,
+    "z": -2314.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "911478:3",
+   "prefab": "Ground Cable Node 1",
+   "kind": "utility-object",
+   "position": {
+    "x": 1478.0,
+    "y": 413.87,
+    "z": -2346.0
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "1196955:3",
+   "prefab": "OfficeHigh02_L3_4x6",
+   "kind": "office",
+   "position": {
+    "x": 1478.0,
+    "y": 414.82,
+    "z": -2346.0
+   },
+   "facingDeg": -90.0,
+   "lotCells": {
+    "x": 4,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 31.6,
+    "z": 47.6
+   }
+  },
+  {
+   "id": "912356:3",
+   "prefab": "Sewage Pipe Node 1.5",
+   "kind": "utility-object",
+   "position": {
+    "x": 1422.0,
+    "y": 414.14,
+    "z": -2336.8
+   },
+   "facingDeg": 0.0,
+   "sizeMeters": {
+    "x": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "id": "647697:3",
+   "prefab": "OfficeHigh01_L4_3x6",
+   "kind": "office",
+   "position": {
+    "x": 1372.0,
+    "y": 429.94,
+    "z": -2314.0
+   },
+   "facingDeg": 0.0,
+   "lotCells": {
+    "x": 3,
+    "y": 6
+   },
+   "sizeMeters": {
+    "x": 23.6,
+    "z": 47.6
+   }
+  }
+ ],
+ "otherObjects": 18361,
+ "trees": 420,
+ "segmentCount": 58,
+ "segmentsByLayer": {
+  "road": 58
+ },
+ "segments": [
+  {
+   "id": "1212898:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1448.0,
+    "y": 418.67,
+    "z": -2100.0
+   },
+   "end": {
+    "x": 1540.0,
+    "y": 412.68,
+    "z": -2100.0
+   },
+   "middle": {
+    "x": 1494.0,
+    "y": 415.32,
+    "z": -2100.0
+   },
+   "length": 92.2,
+   "width": 16.0,
+   "startNode": "962089:3",
+   "endNode": "962396:3"
+  },
+  {
+   "id": "1212089:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1446.0,
+    "y": 418.67,
+    "z": -2100.0
+   },
+   "end": {
+    "x": 1446.0,
+    "y": 423.81,
+    "z": -2282.0
+   },
+   "middle": {
+    "x": 1446.0,
+    "y": 421.83,
+    "z": -2191.0
+   },
+   "length": 182.3,
+   "width": 16.0,
+   "startNode": "962089:3",
+   "endNode": "961633:3"
+  },
+  {
+   "id": "1213027:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 420.29,
+    "z": -2100.0
+   },
+   "end": {
+    "x": 1448.0,
+    "y": 418.67,
+    "z": -2100.0
+   },
+   "middle": {
+    "x": 1400.0,
+    "y": 420.86,
+    "z": -2100.0
+   },
+   "length": 96.1,
+   "width": 16.0,
+   "startNode": "962407:3",
+   "endNode": "962089:3"
+  },
+  {
+   "id": "1211991:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 420.29,
+    "z": -2100.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 428.3,
+    "z": -2282.0
+   },
+   "middle": {
+    "x": 1352.0,
+    "y": 423.46,
+    "z": -2191.0
+   },
+   "length": 182.3,
+   "width": 16.0,
+   "startNode": "962407:3",
+   "endNode": "962091:3"
+  },
+  {
+   "id": "1212250:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 413.56,
+    "z": -2100.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 420.29,
+    "z": -2100.0
+   },
+   "middle": {
+    "x": 1296.0,
+    "y": 416.73,
+    "z": -2100.0
+   },
+   "length": 112.2,
+   "width": 16.0,
+   "startNode": "1207911:3",
+   "endNode": "962407:3"
+  },
+  {
+   "id": "1212976:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1446.0,
+    "y": 423.81,
+    "z": -2282.0
+   },
+   "end": {
+    "x": 1520.0,
+    "y": 413.68,
+    "z": -2282.0
+   },
+   "middle": {
+    "x": 1483.0,
+    "y": 420.13,
+    "z": -2282.0
+   },
+   "length": 74.8,
+   "width": 16.0,
+   "startNode": "961633:3",
+   "endNode": "962182:3"
+  },
+  {
+   "id": "729584:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1412.0,
+    "y": 429.01,
+    "z": -2282.0
+   },
+   "end": {
+    "x": 1446.0,
+    "y": 423.81,
+    "z": -2282.0
+   },
+   "middle": {
+    "x": 1429.0,
+    "y": 425.53,
+    "z": -2282.0
+   },
+   "length": 34.5,
+   "width": 16.0,
+   "elevation": {
+    "x": -4.45,
+    "z": -4.36
+   },
+   "startNode": "962347:3",
+   "endNode": "961633:3"
+  },
+  {
+   "id": "1212212:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1446.0,
+    "y": 423.81,
+    "z": -2282.0
+   },
+   "end": {
+    "x": 1446.0,
+    "y": 411.36,
+    "z": -2394.0
+   },
+   "middle": {
+    "x": 1446.0,
+    "y": 415.79,
+    "z": -2338.0
+   },
+   "length": 112.8,
+   "width": 16.0,
+   "startNode": "961633:3",
+   "endNode": "962210:3"
+  },
+  {
+   "id": "1212838:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 428.3,
+    "z": -2282.0
+   },
+   "end": {
+    "x": 1412.0,
+    "y": 429.01,
+    "z": -2282.0
+   },
+   "middle": {
+    "x": 1382.0,
+    "y": 431.48,
+    "z": -2282.0
+   },
+   "length": 60.5,
+   "width": 16.0,
+   "startNode": "962091:3",
+   "endNode": "962347:3"
+  },
+  {
+   "id": "1212170:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 418.87,
+    "z": -2282.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 428.3,
+    "z": -2282.0
+   },
+   "middle": {
+    "x": 1296.0,
+    "y": 423.1,
+    "z": -2282.0
+   },
+   "length": 112.4,
+   "width": 16.0,
+   "startNode": "1208126:3",
+   "endNode": "962091:3"
+  },
+  {
+   "id": "1212949:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 428.3,
+    "z": -2282.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 425.68,
+    "z": -2394.0
+   },
+   "middle": {
+    "x": 1352.0,
+    "y": 426.54,
+    "z": -2338.0
+   },
+   "length": 112.1,
+   "width": 16.0,
+   "startNode": "962091:3",
+   "endNode": "962269:3"
+  },
+  {
+   "id": "1212043:3",
+   "type": "segment",
+   "prefab": "Large Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 413.56,
+    "z": -2100.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 418.87,
+    "z": -2282.0
+   },
+   "middle": {
+    "x": 1240.0,
+    "y": 414.61,
+    "z": -2191.0
+   },
+   "length": 182.2,
+   "width": 32.0,
+   "startNode": "1207911:3",
+   "endNode": "1208126:3"
+  },
+  {
+   "id": "1211936:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 412.86,
+    "z": -2100.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 413.56,
+    "z": -2100.0
+   },
+   "middle": {
+    "x": 1184.0,
+    "y": 413.22,
+    "z": -2100.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "962592:3",
+   "endNode": "1207911:3"
+  },
+  {
+   "id": "1212406:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1446.0,
+    "y": 439.72,
+    "z": -1874.0
+   },
+   "end": {
+    "x": 1540.0,
+    "y": 436.69,
+    "z": -1874.0
+   },
+   "middle": {
+    "x": 1493.0,
+    "y": 441.11,
+    "z": -1874.0
+   },
+   "length": 94.3,
+   "width": 16.0,
+   "startNode": "962565:3",
+   "endNode": "962371:3"
+  },
+  {
+   "id": "1212253:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 429.09,
+    "z": -1874.0
+   },
+   "end": {
+    "x": 1446.0,
+    "y": 439.72,
+    "z": -1874.0
+   },
+   "middle": {
+    "x": 1399.0,
+    "y": 434.91,
+    "z": -1874.0
+   },
+   "length": 94.6,
+   "width": 16.0,
+   "startNode": "962574:3",
+   "endNode": "962565:3"
+  },
+  {
+   "id": "1212844:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1446.0,
+    "y": 435.77,
+    "z": -1762.0
+   },
+   "end": {
+    "x": 1446.0,
+    "y": 439.72,
+    "z": -1874.0
+   },
+   "middle": {
+    "x": 1446.0,
+    "y": 436.95,
+    "z": -1818.0
+   },
+   "length": 112.1,
+   "width": 16.0,
+   "startNode": "962331:3",
+   "endNode": "962565:3"
+  },
+  {
+   "id": "1212425:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1446.0,
+    "y": 411.36,
+    "z": -2394.0
+   },
+   "end": {
+    "x": 1520.0,
+    "y": 407.26,
+    "z": -2394.0
+   },
+   "middle": {
+    "x": 1483.0,
+    "y": 409.36,
+    "z": -2394.0
+   },
+   "length": 74.1,
+   "width": 16.0,
+   "startNode": "962210:3",
+   "endNode": "962153:3"
+  },
+  {
+   "id": "1212811:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1540.0,
+    "y": 436.73,
+    "z": -1762.0
+   },
+   "end": {
+    "x": 1540.0,
+    "y": 436.69,
+    "z": -1874.0
+   },
+   "middle": {
+    "x": 1540.0,
+    "y": 435.8,
+    "z": -1818.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "962490:3",
+   "endNode": "962371:3"
+  },
+  {
+   "id": "1212626:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1446.0,
+    "y": 411.36,
+    "z": -2394.0
+   },
+   "end": {
+    "x": 1446.0,
+    "y": 409.69,
+    "z": -2506.0
+   },
+   "middle": {
+    "x": 1446.0,
+    "y": 410.26,
+    "z": -2450.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "962210:3",
+   "endNode": "1207954:3"
+  },
+  {
+   "id": "1213105:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 425.68,
+    "z": -2394.0
+   },
+   "end": {
+    "x": 1446.0,
+    "y": 411.36,
+    "z": -2394.0
+   },
+   "middle": {
+    "x": 1399.0,
+    "y": 419.11,
+    "z": -2394.0
+   },
+   "length": 95.2,
+   "width": 16.0,
+   "startNode": "962269:3",
+   "endNode": "962210:3"
+  },
+  {
+   "id": "1212617:3",
+   "type": "segment",
+   "prefab": "Large Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 418.87,
+    "z": -2282.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 419.24,
+    "z": -2394.0
+   },
+   "middle": {
+    "x": 1240.0,
+    "y": 419.57,
+    "z": -2338.0
+   },
+   "length": 112.0,
+   "width": 32.0,
+   "startNode": "1208126:3",
+   "endNode": "1208062:3"
+  },
+  {
+   "id": "1213003:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 413.11,
+    "z": -2282.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 418.87,
+    "z": -2282.0
+   },
+   "middle": {
+    "x": 1184.0,
+    "y": 415.52,
+    "z": -2282.0
+   },
+   "length": 112.2,
+   "width": 16.0,
+   "startNode": "962446:3",
+   "endNode": "1208126:3"
+  },
+  {
+   "id": "1212783:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 422.68,
+    "z": -1874.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 429.09,
+    "z": -1874.0
+   },
+   "middle": {
+    "x": 1296.0,
+    "y": 423.6,
+    "z": -1874.0
+   },
+   "length": 112.3,
+   "width": 16.0,
+   "startNode": "1208110:3",
+   "endNode": "962574:3"
+  },
+  {
+   "id": "1213000:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 424.97,
+    "z": -1762.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 429.09,
+    "z": -1874.0
+   },
+   "middle": {
+    "x": 1352.0,
+    "y": 426.0,
+    "z": -1818.0
+   },
+   "length": 112.1,
+   "width": 16.0,
+   "startNode": "962083:3",
+   "endNode": "962574:3"
+  },
+  {
+   "id": "1212865:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 419.24,
+    "z": -2394.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 425.68,
+    "z": -2394.0
+   },
+   "middle": {
+    "x": 1296.0,
+    "y": 423.64,
+    "z": -2394.0
+   },
+   "length": 112.2,
+   "width": 16.0,
+   "startNode": "1208062:3",
+   "endNode": "962269:3"
+  },
+  {
+   "id": "1212875:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 425.68,
+    "z": -2394.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 425.37,
+    "z": -2506.0
+   },
+   "middle": {
+    "x": 1352.0,
+    "y": 428.13,
+    "z": -2450.0
+   },
+   "length": 112.2,
+   "width": 16.0,
+   "startNode": "962269:3",
+   "endNode": "1207948:3"
+  },
+  {
+   "id": "1212230:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 421.02,
+    "z": -1874.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 422.68,
+    "z": -1874.0
+   },
+   "middle": {
+    "x": 1184.0,
+    "y": 422.21,
+    "z": -1874.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "962431:3",
+   "endNode": "1208110:3"
+  },
+  {
+   "id": "1212499:3",
+   "type": "segment",
+   "prefab": "Medium Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 415.62,
+    "z": -1762.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 422.68,
+    "z": -1874.0
+   },
+   "middle": {
+    "x": 1240.0,
+    "y": 418.32,
+    "z": -1818.0
+   },
+   "length": 112.3,
+   "width": 24.0,
+   "startNode": "1207993:3",
+   "endNode": "1208110:3"
+  },
+  {
+   "id": "1212756:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 412.86,
+    "z": -2100.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 413.11,
+    "z": -2282.0
+   },
+   "middle": {
+    "x": 1128.0,
+    "y": 411.4,
+    "z": -2191.0
+   },
+   "length": 182.0,
+   "width": 16.0,
+   "startNode": "962592:3",
+   "endNode": "962446:3"
+  },
+  {
+   "id": "1212099:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 414.44,
+    "z": -2394.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 419.24,
+    "z": -2394.0
+   },
+   "middle": {
+    "x": 1184.0,
+    "y": 416.06,
+    "z": -2394.0
+   },
+   "length": 112.1,
+   "width": 16.0,
+   "startNode": "962591:3",
+   "endNode": "1208062:3"
+  },
+  {
+   "id": "1212186:3",
+   "type": "segment",
+   "prefab": "Large Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 419.24,
+    "z": -2394.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 418.18,
+    "z": -2506.0
+   },
+   "middle": {
+    "x": 1240.0,
+    "y": 418.99,
+    "z": -2450.0
+   },
+   "length": 112.0,
+   "width": 32.0,
+   "startNode": "1208062:3",
+   "endNode": "1207934:3"
+  },
+  {
+   "id": "1212200:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1016.0,
+    "y": 413.77,
+    "z": -2100.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 412.86,
+    "z": -2100.0
+   },
+   "middle": {
+    "x": 1072.0,
+    "y": 413.06,
+    "z": -2100.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "1207909:3",
+   "endNode": "962592:3"
+  },
+  {
+   "id": "1212111:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1446.0,
+    "y": 435.77,
+    "z": -1762.0
+   },
+   "end": {
+    "x": 1540.0,
+    "y": 436.73,
+    "z": -1762.0
+   },
+   "middle": {
+    "x": 1493.0,
+    "y": 438.11,
+    "z": -1762.0
+   },
+   "length": 94.1,
+   "width": 16.0,
+   "startNode": "962331:3",
+   "endNode": "962490:3"
+  },
+  {
+   "id": "1212328:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1446.0,
+    "y": 436.35,
+    "z": -1650.0
+   },
+   "end": {
+    "x": 1446.0,
+    "y": 435.77,
+    "z": -1762.0
+   },
+   "middle": {
+    "x": 1446.0,
+    "y": 436.37,
+    "z": -1706.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "962414:3",
+   "endNode": "962331:3"
+  },
+  {
+   "id": "1212970:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 424.97,
+    "z": -1762.0
+   },
+   "end": {
+    "x": 1446.0,
+    "y": 435.77,
+    "z": -1762.0
+   },
+   "middle": {
+    "x": 1399.0,
+    "y": 430.99,
+    "z": -1762.0
+   },
+   "length": 94.6,
+   "width": 16.0,
+   "startNode": "962083:3",
+   "endNode": "962331:3"
+  },
+  {
+   "id": "1212725:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1540.0,
+    "y": 439.66,
+    "z": -1650.0
+   },
+   "end": {
+    "x": 1540.0,
+    "y": 436.73,
+    "z": -1762.0
+   },
+   "middle": {
+    "x": 1540.0,
+    "y": 438.72,
+    "z": -1706.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "962397:3",
+   "endNode": "962490:3"
+  },
+  {
+   "id": "1212481:3",
+   "type": "segment",
+   "prefab": "Medium Road",
+   "layer": "road",
+   "start": {
+    "x": 1446.0,
+    "y": 409.69,
+    "z": -2506.0
+   },
+   "end": {
+    "x": 1520.0,
+    "y": 406.44,
+    "z": -2506.0
+   },
+   "middle": {
+    "x": 1483.0,
+    "y": 407.25,
+    "z": -2506.0
+   },
+   "length": 74.1,
+   "width": 24.0,
+   "startNode": "1207954:3",
+   "endNode": "962127:3"
+  },
+  {
+   "id": "729524:3",
+   "type": "segment",
+   "prefab": "Medium Road",
+   "layer": "road",
+   "start": {
+    "x": 1380.0,
+    "y": 422.88,
+    "z": -2506.0
+   },
+   "end": {
+    "x": 1446.0,
+    "y": 409.69,
+    "z": -2506.0
+   },
+   "middle": {
+    "x": 1413.0,
+    "y": 416.28,
+    "z": -2506.0
+   },
+   "length": 67.3,
+   "width": 24.0,
+   "elevation": {
+    "x": 0.0,
+    "z": 4.43
+   },
+   "startNode": "962147:3",
+   "endNode": "1207954:3"
+  },
+  {
+   "id": "1213078:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1446.0,
+    "y": 409.69,
+    "z": -2506.0
+   },
+   "end": {
+    "x": 1446.0,
+    "y": 409.26,
+    "z": -2618.0
+   },
+   "middle": {
+    "x": 1446.0,
+    "y": 408.83,
+    "z": -2562.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "1207954:3",
+   "endNode": "962578:3"
+  },
+  {
+   "id": "1212409:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 413.11,
+    "z": -2282.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 414.44,
+    "z": -2394.0
+   },
+   "middle": {
+    "x": 1128.0,
+    "y": 414.2,
+    "z": -2338.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "962446:3",
+   "endNode": "962591:3"
+  },
+  {
+   "id": "1212827:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1016.0,
+    "y": 413.69,
+    "z": -2282.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 413.11,
+    "z": -2282.0
+   },
+   "middle": {
+    "x": 1072.0,
+    "y": 413.07,
+    "z": -2282.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "1208116:3",
+   "endNode": "962446:3"
+  },
+  {
+   "id": "1212589:3",
+   "type": "segment",
+   "prefab": "Medium Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 425.37,
+    "z": -2506.0
+   },
+   "end": {
+    "x": 1380.0,
+    "y": 422.88,
+    "z": -2506.0
+   },
+   "middle": {
+    "x": 1366.0,
+    "y": 424.57,
+    "z": -2506.0
+   },
+   "length": 28.1,
+   "width": 24.0,
+   "startNode": "1207948:3",
+   "endNode": "962147:3"
+  },
+  {
+   "id": "1212182:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 427.56,
+    "z": -1650.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 424.97,
+    "z": -1762.0
+   },
+   "middle": {
+    "x": 1352.0,
+    "y": 427.38,
+    "z": -1706.0
+   },
+   "length": 112.1,
+   "width": 16.0,
+   "startNode": "962326:3",
+   "endNode": "962083:3"
+  },
+  {
+   "id": "1212715:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 415.62,
+    "z": -1762.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 424.97,
+    "z": -1762.0
+   },
+   "middle": {
+    "x": 1296.0,
+    "y": 418.65,
+    "z": -1762.0
+   },
+   "length": 112.5,
+   "width": 16.0,
+   "startNode": "1207993:3",
+   "endNode": "962083:3"
+  },
+  {
+   "id": "1212872:3",
+   "type": "segment",
+   "prefab": "Medium Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 418.18,
+    "z": -2506.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 425.37,
+    "z": -2506.0
+   },
+   "middle": {
+    "x": 1296.0,
+    "y": 422.73,
+    "z": -2506.0
+   },
+   "length": 112.3,
+   "width": 24.0,
+   "startNode": "1207934:3",
+   "endNode": "1207948:3"
+  },
+  {
+   "id": "1212529:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1352.0,
+    "y": 425.37,
+    "z": -2506.0
+   },
+   "end": {
+    "x": 1352.0,
+    "y": 415.51,
+    "z": -2618.0
+   },
+   "middle": {
+    "x": 1352.0,
+    "y": 420.08,
+    "z": -2562.0
+   },
+   "length": 112.4,
+   "width": 16.0,
+   "startNode": "1207948:3",
+   "endNode": "962097:3"
+  },
+  {
+   "id": "1212571:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 421.76,
+    "z": -1762.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 421.02,
+    "z": -1874.0
+   },
+   "middle": {
+    "x": 1128.0,
+    "y": 422.73,
+    "z": -1818.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "962099:3",
+   "endNode": "962431:3"
+  },
+  {
+   "id": "1213008:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1016.0,
+    "y": 423.87,
+    "z": -1874.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 421.02,
+    "z": -1874.0
+   },
+   "middle": {
+    "x": 1072.0,
+    "y": 423.0,
+    "z": -1874.0
+   },
+   "length": 112.1,
+   "width": 16.0,
+   "startNode": "962249:3",
+   "endNode": "962431:3"
+  },
+  {
+   "id": "1213106:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1016.0,
+    "y": 412.2,
+    "z": -2394.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 414.44,
+    "z": -2394.0
+   },
+   "middle": {
+    "x": 1072.0,
+    "y": 413.45,
+    "z": -2394.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "1100366:3",
+   "endNode": "962591:3"
+  },
+  {
+   "id": "1212398:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 414.44,
+    "z": -2394.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 412.79,
+    "z": -2506.0
+   },
+   "middle": {
+    "x": 1128.0,
+    "y": 413.96,
+    "z": -2450.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "962591:3",
+   "endNode": "1208070:3"
+  },
+  {
+   "id": "1212188:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 421.76,
+    "z": -1762.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 415.62,
+    "z": -1762.0
+   },
+   "middle": {
+    "x": 1184.0,
+    "y": 417.64,
+    "z": -1762.0
+   },
+   "length": 112.2,
+   "width": 16.0,
+   "startNode": "962099:3",
+   "endNode": "1207993:3"
+  },
+  {
+   "id": "1212490:3",
+   "type": "segment",
+   "prefab": "Medium Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 421.26,
+    "z": -1650.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 415.62,
+    "z": -1762.0
+   },
+   "middle": {
+    "x": 1240.0,
+    "y": 418.26,
+    "z": -1706.0
+   },
+   "length": 112.2,
+   "width": 24.0,
+   "startNode": "1207922:3",
+   "endNode": "1207993:3"
+  },
+  {
+   "id": "1212124:3",
+   "type": "segment",
+   "prefab": "Large Road",
+   "layer": "road",
+   "start": {
+    "x": 1240.0,
+    "y": 418.18,
+    "z": -2506.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 414.06,
+    "z": -2618.0
+   },
+   "middle": {
+    "x": 1240.0,
+    "y": 417.0,
+    "z": -2562.0
+   },
+   "length": 112.1,
+   "width": 32.0,
+   "startNode": "1207934:3",
+   "endNode": "1207906:3"
+  },
+  {
+   "id": "1212817:3",
+   "type": "segment",
+   "prefab": "Medium Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 412.79,
+    "z": -2506.0
+   },
+   "end": {
+    "x": 1240.0,
+    "y": 418.18,
+    "z": -2506.0
+   },
+   "middle": {
+    "x": 1184.0,
+    "y": 415.29,
+    "z": -2506.0
+   },
+   "length": 112.1,
+   "width": 24.0,
+   "startNode": "1208070:3",
+   "endNode": "1207934:3"
+  },
+  {
+   "id": "1212531:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1016.0,
+    "y": 426.16,
+    "z": -1762.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 421.76,
+    "z": -1762.0
+   },
+   "middle": {
+    "x": 1072.0,
+    "y": 424.34,
+    "z": -1762.0
+   },
+   "length": 112.1,
+   "width": 16.0,
+   "startNode": "718530:3",
+   "endNode": "962099:3"
+  },
+  {
+   "id": "1212524:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 422.28,
+    "z": -1650.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 421.76,
+    "z": -1762.0
+   },
+   "middle": {
+    "x": 1128.0,
+    "y": 422.48,
+    "z": -1706.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "962472:3",
+   "endNode": "962099:3"
+  },
+  {
+   "id": "1212351:3",
+   "type": "segment",
+   "prefab": "Medium Road",
+   "layer": "road",
+   "start": {
+    "x": 1016.0,
+    "y": 409.78,
+    "z": -2506.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 412.79,
+    "z": -2506.0
+   },
+   "middle": {
+    "x": 1072.0,
+    "y": 410.47,
+    "z": -2506.0
+   },
+   "length": 112.1,
+   "width": 24.0,
+   "startNode": "1207969:3",
+   "endNode": "1208070:3"
+  },
+  {
+   "id": "1212676:3",
+   "type": "segment",
+   "prefab": "Small Road",
+   "layer": "road",
+   "start": {
+    "x": 1128.0,
+    "y": 412.79,
+    "z": -2506.0
+   },
+   "end": {
+    "x": 1128.0,
+    "y": 409.69,
+    "z": -2618.0
+   },
+   "middle": {
+    "x": 1128.0,
+    "y": 410.94,
+    "z": -2562.0
+   },
+   "length": 112.0,
+   "width": 16.0,
+   "startNode": "1208070:3",
+   "endNode": "962374:3"
+  }
+ ],
+ "zoneBlocks": 255,
+ "zoning": {
+  "Office High": {
+   "cells": 1021,
+   "occupied": 1021,
+   "free": 0
+  },
+  "NA Residential Low": {
+   "cells": 1277,
+   "occupied": 1277,
+   "free": 0
+  },
+  "Unzoned": {
+   "cells": 764,
+   "occupied": 292,
+   "free": 472
+  },
+  "NA Commercial High": {
+   "cells": 948,
+   "occupied": 948,
+   "free": 0
+  },
+  "NA Residential Medium": {
+   "cells": 680,
+   "occupied": 680,
+   "free": 0
+  },
+  "EU Residential Mixed Old Town": {
+   "cells": 8,
+   "occupied": 8,
+   "free": 0
+  }
+ },
+ "unzonedCells": 764,
+ "areas": [
+  {
+   "id": "71196:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "646332:3"
+  },
+  {
+   "id": "71231:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "853576:3"
+  },
+  {
+   "id": "71279:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "647704:3"
+  },
+  {
+   "id": "71287:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "647633:3"
+  },
+  {
+   "id": "71291:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "647681:3"
+  },
+  {
+   "id": "71292:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "647681:3"
+  },
+  {
+   "id": "71293:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647688:3"
+  },
+  {
+   "id": "71295:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "853633:3"
+  },
+  {
+   "id": "71297:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "853633:3"
+  },
+  {
+   "id": "71322:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647703:3"
+  },
+  {
+   "id": "71347:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647632:3"
+  },
+  {
+   "id": "71376:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647615:3"
+  },
+  {
+   "id": "71378:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "647632:3"
+  },
+  {
+   "id": "71395:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "647597:3"
+  },
+  {
+   "id": "71409:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "853631:3"
+  },
+  {
+   "id": "71410:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "853631:3"
+  },
+  {
+   "id": "71411:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "853631:3"
+  },
+  {
+   "id": "71412:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "853631:3"
+  },
+  {
+   "id": "71413:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "853631:3"
+  },
+  {
+   "id": "71414:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "853631:3"
+  },
+  {
+   "id": "71415:5",
+   "prefab": "Tiles Surface 02",
+   "type": "surface",
+   "owner": "853631:3"
+  },
+  {
+   "id": "71416:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "647697:3"
+  },
+  {
+   "id": "71417:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647697:3"
+  },
+  {
+   "id": "71418:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647697:3"
+  },
+  {
+   "id": "71419:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647697:3"
+  },
+  {
+   "id": "71420:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647697:3"
+  },
+  {
+   "id": "71435:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "853630:3"
+  },
+  {
+   "id": "71492:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "788306:3"
+  },
+  {
+   "id": "71496:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "788306:3"
+  },
+  {
+   "id": "71497:5",
+   "prefab": "Tiles Surface 02",
+   "type": "surface",
+   "owner": "788306:3"
+  },
+  {
+   "id": "71541:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "646280:3"
+  },
+  {
+   "id": "71566:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "788361:3"
+  },
+  {
+   "id": "71568:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "788326:3"
+  },
+  {
+   "id": "789936:27",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "788324:3"
+  },
+  {
+   "id": "71575:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "676908:3"
+  },
+  {
+   "id": "71578:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "788307:3"
+  },
+  {
+   "id": "71580:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "676908:3"
+  },
+  {
+   "id": "71595:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "647603:3"
+  },
+  {
+   "id": "71608:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "647603:3"
+  },
+  {
+   "id": "71642:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "647742:3"
+  },
+  {
+   "id": "71775:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647092:3"
+  },
+  {
+   "id": "71787:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "646280:3"
+  },
+  {
+   "id": "71815:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "1207442:3"
+  },
+  {
+   "id": "71834:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "788357:3"
+  },
+  {
+   "id": "71854:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "788363:3"
+  },
+  {
+   "id": "71911:5",
+   "prefab": "Tiles Surface 02",
+   "type": "surface",
+   "owner": "676971:3"
+  },
+  {
+   "id": "71936:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "646312:3"
+  },
+  {
+   "id": "71941:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "646483:3"
+  },
+  {
+   "id": "71952:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "788262:3"
+  },
+  {
+   "id": "71969:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "880134:3"
+  },
+  {
+   "id": "71973:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "646332:3"
+  },
+  {
+   "id": "71983:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "646087:3"
+  },
+  {
+   "id": "71985:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "788363:3"
+  },
+  {
+   "id": "71988:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "647193:3"
+  },
+  {
+   "id": "71990:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647475:3"
+  },
+  {
+   "id": "71991:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "676935:3"
+  },
+  {
+   "id": "72010:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "880134:3"
+  },
+  {
+   "id": "72012:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "788315:3"
+  },
+  {
+   "id": "72014:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "646861:3"
+  },
+  {
+   "id": "72063:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "788336:3"
+  },
+  {
+   "id": "72064:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "647289:3"
+  },
+  {
+   "id": "72065:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "645724:3"
+  },
+  {
+   "id": "72067:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "925399:3"
+  },
+  {
+   "id": "72082:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "646995:3"
+  },
+  {
+   "id": "72089:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "1196974:3"
+  },
+  {
+   "id": "72094:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "645744:3"
+  },
+  {
+   "id": "72096:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "1196974:3"
+  },
+  {
+   "id": "72116:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "1196982:3"
+  },
+  {
+   "id": "72147:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "853587:3"
+  },
+  {
+   "id": "72190:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "646933:3"
+  },
+  {
+   "id": "72207:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647682:3"
+  },
+  {
+   "id": "72255:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "403858:5"
+  },
+  {
+   "id": "72257:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647699:3"
+  },
+  {
+   "id": "72289:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "853661:3"
+  },
+  {
+   "id": "72306:5",
+   "prefab": "Sand Surface 01",
+   "type": "surface",
+   "owner": "646686:3"
+  },
+  {
+   "id": "72312:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "853622:3"
+  },
+  {
+   "id": "72327:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "645744:3"
+  },
+  {
+   "id": "72341:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "645744:3"
+  },
+  {
+   "id": "72365:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "646703:3"
+  },
+  {
+   "id": "72375:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "646585:3"
+  },
+  {
+   "id": "72376:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "645749:3"
+  },
+  {
+   "id": "72385:5",
+   "prefab": "Tiles Surface 02",
+   "type": "surface",
+   "owner": "645794:3"
+  },
+  {
+   "id": "72442:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647528:3"
+  },
+  {
+   "id": "72454:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "646831:3"
+  },
+  {
+   "id": "72458:5",
+   "prefab": "Tiles Surface 02",
+   "type": "surface",
+   "owner": "676935:3"
+  },
+  {
+   "id": "72475:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "426162:3"
+  },
+  {
+   "id": "72496:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "646441:3"
+  },
+  {
+   "id": "72499:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "646138:3"
+  },
+  {
+   "id": "72560:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "647615:3"
+  },
+  {
+   "id": "72618:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "647310:3"
+  },
+  {
+   "id": "72630:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "646733:3"
+  },
+  {
+   "id": "72635:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "646090:3"
+  },
+  {
+   "id": "72640:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647153:3"
+  },
+  {
+   "id": "72667:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "853630:3"
+  },
+  {
+   "id": "72681:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "1196955:3"
+  },
+  {
+   "id": "72689:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "460197:3"
+  },
+  {
+   "id": "72733:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "788322:3"
+  },
+  {
+   "id": "72735:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "645956:3"
+  },
+  {
+   "id": "72754:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "646212:3"
+  },
+  {
+   "id": "72763:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "646212:3"
+  },
+  {
+   "id": "72775:5",
+   "prefab": "Sand Surface 02",
+   "type": "surface",
+   "owner": "645770:3"
+  },
+  {
+   "id": "72786:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "718460:5"
+  },
+  {
+   "id": "72795:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "647679:3"
+  },
+  {
+   "id": "72805:5",
+   "prefab": "Sand Surface 02",
+   "type": "surface",
+   "owner": "645896:3"
+  },
+  {
+   "id": "72843:5",
+   "prefab": "Sand Surface 02",
+   "type": "surface",
+   "owner": "646066:3"
+  },
+  {
+   "id": "72851:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "646636:3"
+  },
+  {
+   "id": "72885:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "647618:3"
+  },
+  {
+   "id": "72897:5",
+   "prefab": "Sand Surface 02",
+   "type": "surface",
+   "owner": "646138:3"
+  },
+  {
+   "id": "72923:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "646138:3"
+  },
+  {
+   "id": "72929:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "788262:3"
+  },
+  {
+   "id": "72939:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "646971:3"
+  },
+  {
+   "id": "72948:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "645724:3"
+  },
+  {
+   "id": "72970:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "646542:3"
+  },
+  {
+   "id": "72974:5",
+   "prefab": "Sand Surface 01",
+   "type": "surface",
+   "owner": "646887:3"
+  },
+  {
+   "id": "73040:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "853661:3"
+  },
+  {
+   "id": "73050:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "645744:3"
+  },
+  {
+   "id": "73106:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "646723:3"
+  },
+  {
+   "id": "73112:5",
+   "prefab": "Sand Surface 01",
+   "type": "surface",
+   "owner": "645913:3"
+  },
+  {
+   "id": "73142:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "676944:3"
+  },
+  {
+   "id": "73148:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "645913:3"
+  },
+  {
+   "id": "73149:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "645913:3"
+  },
+  {
+   "id": "73150:5",
+   "prefab": "Sand Surface 01",
+   "type": "surface",
+   "owner": "645913:3"
+  },
+  {
+   "id": "73151:5",
+   "prefab": "Sand Surface 01",
+   "type": "surface",
+   "owner": "645913:3"
+  },
+  {
+   "id": "73154:5",
+   "prefab": "Sand Surface 01",
+   "type": "surface",
+   "owner": "647343:3"
+  },
+  {
+   "id": "73169:5",
+   "prefab": "Tiles Surface 02",
+   "type": "surface",
+   "owner": "647343:3"
+  },
+  {
+   "id": "73204:5",
+   "prefab": "Sand Surface 02",
+   "type": "surface",
+   "owner": "646812:3"
+  },
+  {
+   "id": "73222:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "403862:5"
+  },
+  {
+   "id": "73234:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "647289:3"
+  },
+  {
+   "id": "73254:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "646483:3"
+  },
+  {
+   "id": "73259:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "646585:3"
+  },
+  {
+   "id": "73285:5",
+   "prefab": "Tiles Surface 03",
+   "type": "surface",
+   "owner": "788363:3"
+  },
+  {
+   "id": "73293:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "1196982:3"
+  },
+  {
+   "id": "73302:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "645749:3"
+  },
+  {
+   "id": "73314:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "646903:3"
+  },
+  {
+   "id": "73325:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "853633:3"
+  },
+  {
+   "id": "73387:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "853617:3"
+  },
+  {
+   "id": "73439:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "1150169:3"
+  },
+  {
+   "id": "73443:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "853661:3"
+  },
+  {
+   "id": "73455:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "647619:3"
+  },
+  {
+   "id": "73461:5",
+   "prefab": "Sand Surface 02",
+   "type": "surface",
+   "owner": "403852:5"
+  },
+  {
+   "id": "73526:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "646832:3"
+  },
+  {
+   "id": "73532:5",
+   "prefab": "Tiles Surface 01",
+   "type": "surface",
+   "owner": "788357:3"
+  },
+  {
+   "id": "73573:5",
+   "prefab": "Tiles Surface 02",
+   "type": "surface",
+   "owner": "647043:3"
+  },
+  {
+   "id": "73597:5",
+   "prefab": "Tiles Surface 02",
+   "type": "surface",
+   "owner": "647727:3"
+  },
+  {
+   "id": "73632:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "647360:3"
+  },
+  {
+   "id": "73679:5",
+   "prefab": "Pavement Surface 02",
+   "type": "surface",
+   "owner": "647719:3"
+  },
+  {
+   "id": "73717:5",
+   "prefab": "Pavement Surface 01",
+   "type": "surface",
+   "owner": "788326:3"
+  },
+  {
+   "id": "73732:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "647475:3"
+  },
+  {
+   "id": "73745:5",
+   "prefab": "Grass Surface 01",
+   "type": "surface",
+   "owner": "645628:3"
+  },
+  {
+   "id": "73758:5",
+   "prefab": "Grass Surface 02",
+   "type": "surface",
+   "owner": "646832:3"
+  }
+ ],
+ "mapTiles": [
+  {
+   "id": "261085:5",
+   "owned": true
+  },
+  {
+   "id": "261093:7",
+   "owned": true
+  },
+  {
+   "id": "632486:3",
+   "owned": false
+  },
+  {
+   "id": "632567:3",
+   "owned": false
+  }
+ ],
+ "terrain": {
+  "minHeight": 362.7,
+  "maxHeight": 441.0,
+  "maxSlopePercent": 19.6
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "Name": "failure-cases F4: 27 % unemployment, thousands of empty housing cells, 52k jobs for 72k workers",
+ "Snapshot": {
+  "Problem": {
+   "Id": "economy:unemployment:city",
+   "Kind": "jobs",
+   "X": 0,
+   "Z": 0,
+   "Radius": 5000,
+   "Severity": 80
+  },
+  "Nodes": [
+   {
+    "Id": "a",
+    "X": 2000,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "b",
+    "X": 2400,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "c",
+    "X": 2800,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "d",
+    "X": -1500,
+    "Z": 500,
+    "Control": "none"
+   },
+   {
+    "Id": "e",
+    "X": -1100,
+    "Z": 500,
+    "Control": "none"
+   }
+  ],
+  "Segs": [
+   {
+    "Id": "ab",
+    "A": "a",
+    "B": "b",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 400,
+    "Flow": 50,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "bc",
+    "A": "b",
+    "B": "c",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 400,
+    "Flow": 50,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "de",
+    "A": "d",
+    "B": "e",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 400,
+    "Flow": 30,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0
+   }
+  ],
+  "Labor": {
+   "Workers": 72036,
+   "Jobs": 52354,
+   "FreeJobs": 12,
+   "Unemployment": 0.273
+  },
+  "Zones": [
+   {
+    "Id": "r1",
+    "Type": "residential",
+    "X": 0,
+    "Z": 300,
+    "Cells": 400,
+    "Empty": 180,
+    "Homes": 900
+   },
+   {
+    "Id": "r2",
+    "Type": "residential",
+    "X": -400,
+    "Z": 200,
+    "Cells": 300,
+    "Empty": 120,
+    "Homes": 600
+   },
+   {
+    "Id": "i1",
+    "Type": "industry",
+    "X": 1500,
+    "Z": -300,
+    "Cells": 300,
+    "Empty": 0,
+    "Jobs": 2000
+   }
+  ],
+  "Taxes": {
+   "Industrial": 12,
+   "Office": 11,
+   "Residential": 10
+  },
+  "WindX": 1,
+  "WindZ": 0,
+  "Money": 113000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 2,
+    "TitleContains": "zone industry"
+   },
+   {
+    "Rung": 1
+   },
+   {
+    "Rung": 4
+   },
+   {
+    "Rung": 5
+   }
+  ],
+  "Never": "Residential"
+ }
+}

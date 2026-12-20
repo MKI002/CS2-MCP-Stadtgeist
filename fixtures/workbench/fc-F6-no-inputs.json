@@ -1,0 +1,64 @@
+{
+ "Name": "failure-cases F6: 40 factories with No Inputs around (1600,-400); imports only by truck",
+ "Snapshot": {
+  "Problem": {
+   "Id": "economy:no-inputs:1600,-400",
+   "Kind": "inputs",
+   "X": 1600,
+   "Z": -400,
+   "Radius": 600,
+   "Severity": 65
+  },
+  "Shortages": [
+   {
+    "Resource": "Oil",
+    "Extractor": "Oil Extractor",
+    "Buildings": 40,
+    "LocalProducers": 0,
+    "X": 1600,
+    "Z": -400,
+    "SiteX": 2600,
+    "SiteZ": -900,
+    "CargoTerminal": false,
+    "OutsideRail": true
+   }
+  ],
+  "Zones": [
+   {
+    "Id": "i1",
+    "Type": "industry",
+    "X": 1500,
+    "Z": -300,
+    "Cells": 200,
+    "Jobs": 900
+   },
+   {
+    "Id": "i2",
+    "Type": "industry",
+    "X": 1800,
+    "Z": -600,
+    "Cells": 160,
+    "Jobs": 700
+   }
+  ],
+  "Money": 113000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 2,
+    "Generator": "extractor"
+   },
+   {
+    "Rung": 3,
+    "Generator": "cargo"
+   },
+   {
+    "Rung": 4
+   },
+   {
+    "Rung": 5
+   }
+  ]
+ }
+}

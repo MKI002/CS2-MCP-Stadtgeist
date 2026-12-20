@@ -1,0 +1,165 @@
+{
+  "issueId": "traffic:congestion:corridor-18233",
+  "rungNow": 3,
+  "rungReason": "rung 1 tried here before (journal j-000012: traffic lights, no effect); 58% through-traffic points at a missing link at the source",
+  "candidates": [
+    {
+      "id": "traffic:congestion:corridor-18233/source-link/1",
+      "issueId": "traffic:congestion:corridor-18233",
+      "generator": "source-link",
+      "rung": 3,
+      "title": "Link the north-east suburbs straight to the highway",
+      "rationale": "58% of the corridor's trips come from the north-east suburbs and only cross it to reach the highway; a 600 m collector gives them a direct way",
+      "cost": {
+        "money": 42000,
+        "upkeepPerMonth": 380,
+        "demolishedBuildings": 0,
+        "gameMinutes": 120.0
+      },
+      "expected": [
+        {
+          "metric": "traffic.stuckShare",
+          "change": -0.4,
+          "reason": "through-traffic leaves the corridor"
+        }
+      ],
+      "affected": {
+        "buildings": 3,
+        "zonedCells": 24,
+        "households": 0,
+        "protectedBuildings": []
+      },
+      "reversible": "action",
+      "steps": [
+        {
+          "method": "POST",
+          "path": "/build/net",
+          "args": {
+            "prefab": "Medium Road",
+            "points": [
+              {
+                "x": -150,
+                "z": 620
+              },
+              {
+                "x": 420,
+                "z": 640
+              }
+            ]
+          },
+          "note": "collector from the suburbs to the interchange"
+        }
+      ],
+      "undo": [
+        {
+          "method": "POST",
+          "path": "/build/bulldoze",
+          "args": {
+            "kind": "net",
+            "x": 135,
+            "z": 630,
+            "radius": 290
+          },
+          "note": "remove the new collector"
+        }
+      ],
+      "prerequisites": [
+        {
+          "kind": "money",
+          "what": "42000",
+          "met": true
+        }
+      ],
+      "planConflicts": [],
+      "triedBefore": [],
+      "measureArea": {
+        "center": {
+          "x": -420.0,
+          "z": 310.0
+        },
+        "radius": 180.0,
+        "district": "Harbor Flats",
+        "entities": [
+          "18233:1",
+          "18240:1"
+        ]
+      },
+      "metrics": [
+        "traffic.stuckShare",
+        "traffic.avgSpeed"
+      ],
+      "confidence": 0.0,
+      "feasible": true,
+      "blocked": false
+    },
+    {
+      "id": "traffic:congestion:corridor-18233/removal/1",
+      "issueId": "traffic:congestion:corridor-18233",
+      "generator": "removal",
+      "rung": 5,
+      "title": "Cut the residential shortcut through Elm Street (Braess)",
+      "rationale": "drivers leave the corridor through Elm Street and merge back at the worst junction; without the shortcut the junction keeps a free right turn",
+      "cost": {
+        "money": 0,
+        "upkeepPerMonth": -60,
+        "demolishedBuildings": 0,
+        "gameMinutes": 90.0
+      },
+      "expected": [
+        {
+          "metric": "traffic.junctionWait",
+          "change": -0.3,
+          "reason": "merge conflict removed"
+        }
+      ],
+      "affected": {
+        "buildings": 0,
+        "zonedCells": 0,
+        "households": 0,
+        "protectedBuildings": []
+      },
+      "reversible": "load",
+      "steps": [
+        {
+          "method": "POST",
+          "path": "/build/bulldoze",
+          "args": {
+            "kind": "net",
+            "segment": "18301:1"
+          },
+          "note": "remove the Elm Street link segment"
+        }
+      ],
+      "prerequisites": [],
+      "planConflicts": [
+        {
+          "rule": "hierarchy",
+          "severity": "warn",
+          "reason": "Elm Street feeds collector C2 in plan revision 1",
+          "planRef": "C2"
+        }
+      ],
+      "triedBefore": [],
+      "measureArea": {
+        "center": {
+          "x": -420.0,
+          "z": 310.0
+        },
+        "radius": 180.0,
+        "district": "Harbor Flats",
+        "entities": [
+          "18233:1",
+          "18240:1"
+        ]
+      },
+      "metrics": [
+        "traffic.junctionWait",
+        "traffic.stuckShare"
+      ],
+      "confidence": 0.0,
+      "feasible": true,
+      "blocked": false
+    }
+  ],
+  "stub": true
+}

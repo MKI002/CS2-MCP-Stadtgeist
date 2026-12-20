@@ -1,0 +1,254 @@
+{
+ "Name": "Two medium avenues cross with balanced flows and long red phases",
+ "Snapshot": {
+  "Problem": {
+   "Id": "traffic:junction:f3",
+   "Kind": "junction",
+   "X": 0,
+   "Z": 0,
+   "Radius": 150,
+   "Severity": 45,
+   "Nodes": [
+    "c"
+   ],
+   "Segs": [
+    "cn",
+    "cs",
+    "ce",
+    "cw"
+   ]
+  },
+  "Nodes": [
+   {
+    "Id": "c",
+    "X": 0,
+    "Z": 0,
+    "Control": "Traffic Lights"
+   },
+   {
+    "Id": "n",
+    "X": 0,
+    "Z": 300,
+    "Control": "none"
+   },
+   {
+    "Id": "s",
+    "X": 0,
+    "Z": -300,
+    "Control": "none"
+   },
+   {
+    "Id": "e",
+    "X": 300,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "w",
+    "X": -300,
+    "Z": 0,
+    "Control": "none"
+   }
+  ],
+  "Segs": [
+   {
+    "Id": "cn",
+    "A": "c",
+    "B": "n",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 300,
+    "Flow": 1500,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.33
+   },
+   {
+    "Id": "cs",
+    "A": "c",
+    "B": "s",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 300,
+    "Flow": 1500,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.33
+   },
+   {
+    "Id": "ce",
+    "A": "c",
+    "B": "e",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 300,
+    "Flow": 1500,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.33
+   },
+   {
+    "Id": "cw",
+    "A": "c",
+    "B": "w",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 300,
+    "Flow": 1500,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.33
+   },
+   {
+    "Id": "ne",
+    "A": "n",
+    "B": "e",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 424,
+    "Flow": 150,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "es",
+    "A": "e",
+    "B": "s",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 424,
+    "Flow": 150,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "sw",
+    "A": "s",
+    "B": "w",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 424,
+    "Flow": 150,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "wn",
+    "A": "w",
+    "B": "n",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 424,
+    "Flow": 150,
+    "Capacity": 500.0,
+    "SpeedRatio": 1.0
+   }
+  ],
+  "Movements": [
+   {
+    "Node": "c",
+    "From": "cn",
+    "To": "cs",
+    "Turn": "S",
+    "Vph": 180
+   },
+   {
+    "Node": "c",
+    "From": "cn",
+    "To": "ce",
+    "Turn": "L",
+    "Vph": 110
+   },
+   {
+    "Node": "c",
+    "From": "cn",
+    "To": "cw",
+    "Turn": "R",
+    "Vph": 110
+   },
+   {
+    "Node": "c",
+    "From": "cs",
+    "To": "cn",
+    "Turn": "S",
+    "Vph": 180
+   },
+   {
+    "Node": "c",
+    "From": "cs",
+    "To": "ce",
+    "Turn": "L",
+    "Vph": 110
+   },
+   {
+    "Node": "c",
+    "From": "cs",
+    "To": "cw",
+    "Turn": "R",
+    "Vph": 110
+   },
+   {
+    "Node": "c",
+    "From": "ce",
+    "To": "cn",
+    "Turn": "S",
+    "Vph": 180
+   },
+   {
+    "Node": "c",
+    "From": "ce",
+    "To": "cs",
+    "Turn": "L",
+    "Vph": 110
+   },
+   {
+    "Node": "c",
+    "From": "ce",
+    "To": "cw",
+    "Turn": "R",
+    "Vph": 110
+   },
+   {
+    "Node": "c",
+    "From": "cw",
+    "To": "cn",
+    "Turn": "S",
+    "Vph": 180
+   },
+   {
+    "Node": "c",
+    "From": "cw",
+    "To": "cs",
+    "Turn": "L",
+    "Vph": 110
+   },
+   {
+    "Node": "c",
+    "From": "cw",
+    "To": "ce",
+    "Turn": "R",
+    "Vph": 110
+   }
+  ],
+  "Money": 500000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 2,
+    "TitleContains": "roundabout"
+   },
+   {
+    "Rung": 4
+   },
+   {
+    "Rung": 5
+   }
+  ],
+  "Current": 2
+ }
+}

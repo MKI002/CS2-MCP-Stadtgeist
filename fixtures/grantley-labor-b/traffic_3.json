@@ -1,0 +1,129 @@
+{
+ "vehicles": 356,
+ "delayIndex": 0.758,
+ "stoppedShare": 0.289,
+ "vehiclesWaitingAtJunctions": 4,
+ "queuedBehind": {
+  "Continuing": 194,
+  "Crossing": 11,
+  "Temporary": 10,
+  "Signal": 2
+ },
+ "bottlenecks": 0,
+ "accidents": 1,
+ "flowIndex": 0.366,
+ "worstSegments": [
+  {
+   "id": "729540:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": 1016.0,
+    "z": -2191.0
+   },
+   "flowIndex": 0.12,
+   "vehicles": 4,
+   "stopped": 0,
+   "lanes": 40,
+   "speedRatio": 0.39,
+   "vehiclesPerLaneKm": 0.5
+  },
+  {
+   "id": "1212536:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 960.0,
+    "z": -2100.0
+   },
+   "flowIndex": 0.14,
+   "vehicles": 15,
+   "stopped": 4,
+   "lanes": 10,
+   "speedRatio": 0.11,
+   "vehiclesPerLaneKm": 13.4
+  },
+  {
+   "id": "729570:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": 904.0,
+    "z": -2034.0
+   },
+   "flowIndex": 0.16,
+   "vehicles": 23,
+   "stopped": 6,
+   "lanes": 16,
+   "speedRatio": 0.15,
+   "vehiclesPerLaneKm": 12.8
+  },
+  {
+   "id": "729610:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": 904.0,
+    "z": -1922.0
+   },
+   "flowIndex": 0.16,
+   "vehicles": 32,
+   "stopped": 5,
+   "lanes": 36,
+   "speedRatio": 0.23,
+   "vehiclesPerLaneKm": 7.9
+  },
+  {
+   "id": "1212810:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 922.0,
+    "z": -1756.0
+   },
+   "flowIndex": 0.17,
+   "vehicles": 0,
+   "stopped": 0,
+   "lanes": 2,
+   "speedRatio": 1.0,
+   "vehiclesPerLaneKm": 0.0
+  },
+  {
+   "id": "729565:3",
+   "prefab": "Medium Road",
+   "at": {
+    "x": 904.0,
+    "z": -2130.0
+   },
+   "flowIndex": 0.17,
+   "vehicles": 16,
+   "stopped": 15,
+   "lanes": 16,
+   "speedRatio": 0.01,
+   "vehiclesPerLaneKm": 12.5
+  },
+  {
+   "id": "1212724:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 922.0,
+    "z": -1644.0
+   },
+   "flowIndex": 0.2,
+   "vehicles": 1,
+   "stopped": 1,
+   "lanes": 4,
+   "speedRatio": 0.0,
+   "vehiclesPerLaneKm": 6.8
+  },
+  {
+   "id": "1212835:3",
+   "prefab": "Small Road",
+   "at": {
+    "x": 922.0,
+    "z": -1872.0
+   },
+   "flowIndex": 0.21,
+   "vehicles": 5,
+   "stopped": 5,
+   "lanes": 2,
+   "speedRatio": 0.0,
+   "vehiclesPerLaneKm": 65.9
+  }
+ ]
+}

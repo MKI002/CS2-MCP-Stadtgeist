@@ -1,0 +1,28 @@
+{
+  "seq": 2,
+  "events": [
+    {
+      "seq": 1,
+      "time": "2026-11-08T10:00:00",
+      "gameTime": "2027-03-14 08:30",
+      "type": "issue.top",
+      "text": "Top problem now: Harbor Road corridor jammed",
+      "issueId": "traffic:congestion:corridor-18233",
+      "value": 88.0
+    },
+    {
+      "seq": 2,
+      "time": "2026-11-08T10:00:00",
+      "gameTime": "2027-03-14 08:30",
+      "type": "bound.violated",
+      "text": "Happiness in Harbor Flats below 4/5",
+      "issueId": "happiness:low:harbor-flats",
+      "value": 3.4,
+      "data": {
+        "bound": "minHappiness",
+        "limit": 4
+      }
+    }
+  ],
+  "stub": true
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#131c33"/></linearGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f0b35a"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="18" fill="url(#bg)"/>
+  <text x="40" y="52" fill="#f8fafc" font-size="24" font-weight="700">Stadtgeist: think like a city planner</text>
+  <text x="40" y="80" fill="#94a3b8" font-size="15">No fixed timer loop. Find the biggest problem, follow it to its cause, try the cheapest fix that works, measure, keep or roll back, remember.</text>
+
+  <g font-size="14">
+    <rect x="40" y="130" width="250" height="150" rx="14" fill="#1e293b" stroke="#334155"/>
+    <text x="60" y="162" fill="#f0b35a" font-size="12" font-weight="700" letter-spacing="1.5">1 · SENSES</text>
+    <text x="60" y="190" fill="#f8fafc" font-size="17" font-weight="600">What is going on?</text>
+    <text x="60" y="216" fill="#cbd5e1">origin–destination flows,</text>
+    <text x="60" y="236" fill="#cbd5e1">failed paths, service backlog,</text>
+    <text x="60" y="256" fill="#cbd5e1">land value, noise, pollution</text>
+
+    <rect x="330" y="130" width="250" height="150" rx="14" fill="#1e293b" stroke="#334155"/>
+    <text x="350" y="162" fill="#f0b35a" font-size="12" font-weight="700" letter-spacing="1.5">2 · PROBLEM BOARD</text>
+    <text x="350" y="190" fill="#f8fafc" font-size="17" font-weight="600">What matters most?</text>
+    <text x="350" y="216" fill="#cbd5e1">city-wide list: severity, reach,</text>
+    <text x="350" y="236" fill="#cbd5e1">trend, confidence, and the</text>
+    <text x="350" y="256" fill="#cbd5e1">cause behind each symptom</text>
+
+    <rect x="620" y="130" width="250" height="150" rx="14" fill="#1e293b" stroke="#334155"/>
+    <text x="640" y="162" fill="#f0b35a" font-size="12" font-weight="700" letter-spacing="1.5">3 · WORKBENCH</text>
+    <text x="640" y="190" fill="#f8fafc" font-size="17" font-weight="600">What could fix it?</text>
+    <text x="640" y="216" fill="#cbd5e1">candidates with cost, effect,</text>
+    <text x="640" y="236" fill="#cbd5e1">reversibility and conflicts</text>
+    <text x="640" y="256" fill="#cbd5e1">with the master plan</text>
+
+    <rect x="910" y="130" width="250" height="150" rx="14" fill="#1e293b" stroke="#334155"/>
+    <text x="930" y="162" fill="#f0b35a" font-size="12" font-weight="700" letter-spacing="1.5">4 · LAB</text>
+    <text x="930" y="190" fill="#f8fafc" font-size="17" font-weight="600">Did it work?</text>
+    <text x="930" y="216" fill="#cbd5e1">baseline, safety save, apply,</text>
+    <text x="930" y="236" fill="#cbd5e1">settle, measure with noise in</text>
+    <text x="930" y="256" fill="#cbd5e1">mind, keep or roll back</text>
+  </g>
+  <line x1="292" y1="205" x2="326" y2="205" stroke="#f0b35a" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="582" y1="205" x2="616" y2="205" stroke="#f0b35a" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="872" y1="205" x2="906" y2="205" stroke="#f0b35a" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <rect x="330" y="350" width="540" height="130" rx="14" fill="#172554" stroke="#3b5bdb" stroke-opacity=".6"/>
+  <text x="350" y="382" fill="#93c5fd" font-size="12" font-weight="700" letter-spacing="1.5">5 · JOURNAL, LESSONS AND MASTER PLAN</text>
+  <text x="350" y="410" fill="#f8fafc" font-size="17" font-weight="600">Remember, so nothing is tried twice</text>
+  <text x="350" y="436" fill="#cbd5e1" font-size="14">every decision with its reason and the measured number · lessons that survive new maps</text>
+  <text x="350" y="458" fill="#cbd5e1" font-size="14">road hierarchy, corridors, districts with roles, industry downwind</text>
+  <path d="M1035,284 C1035,420 900,415 874,415" fill="none" stroke="#f0b35a" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M326,415 C275,415 262,400 262,286" fill="none" stroke="#f0b35a" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <g font-size="13">
+    <text x="40" y="330" fill="#94a3b8">Escalation ladder, cheapest first:</text>
+    <text x="40" y="352" fill="#cbd5e1">1 settings</text><text x="40" y="372" fill="#cbd5e1">2 small builds</text><text x="40" y="392" fill="#cbd5e1">3 extend the network</text><text x="40" y="412" fill="#cbd5e1">4 rebuild</text><text x="40" y="432" fill="#cbd5e1">5 remove (Braess)</text>
+  </g>
+</svg>

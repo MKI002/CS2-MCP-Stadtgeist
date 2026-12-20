@@ -1,0 +1,7956 @@
+{
+ "description": "F3: three supply icons on the same 57 buildings, the city itself produces enough: one unconnected area, not three problems.",
+ "goal": {
+  "text": "250k residents as fast as possible, stable income, happiness at least 4/5",
+  "population": 250000,
+  "speed": "asap",
+  "bounds": {
+   "minHappiness": 4,
+   "moneyStable": true,
+   "minMoney": 0
+  }
+ },
+ "frames": [
+  {
+   "hour": 20,
+   "gameTime": "2028-01-10 20:00",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 199,
+     "counts": {
+      "Water Notification": 57,
+      "Electricity Notification": 57,
+      "Sewage Notification": 57,
+      "Ambulance Notification": 28
+     },
+     "items": [
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4379.7,
+        "y": 50.0,
+        "z": -818.3
+       },
+       "target": "86848:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4442.9,
+        "y": 50.0,
+        "z": -497.7
+       },
+       "target": "89857:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4337.6,
+        "y": 50.0,
+        "z": -478.2
+       },
+       "target": "95866:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4317.5,
+        "y": 50.0,
+        "z": -361.1
+       },
+       "target": "88797:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4163.4,
+        "y": 50.0,
+        "z": -590.5
+       },
+       "target": "91209:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4249.7,
+        "y": 50.0,
+        "z": -802.4
+       },
+       "target": "87732:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4236.7,
+        "y": 50.0,
+        "z": -609.0
+       },
+       "target": "87993:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4261.9,
+        "y": 50.0,
+        "z": -657.6
+       },
+       "target": "74183:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4154.0,
+        "y": 50.0,
+        "z": -543.5
+       },
+       "target": "2526:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4278.3,
+        "y": 50.0,
+        "z": -771.5
+       },
+       "target": "62510:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4174.1,
+        "y": 50.0,
+        "z": -415.3
+       },
+       "target": "10812:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4224.3,
+        "y": 50.0,
+        "z": -689.7
+       },
+       "target": "44371:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4114.9,
+        "y": 50.0,
+        "z": -824.8
+       },
+       "target": "30190:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4324.8,
+        "y": 50.0,
+        "z": -660.7
+       },
+       "target": "31801:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4560.6,
+        "y": 50.0,
+        "z": -627.9
+       },
+       "target": "76108:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4376.0,
+        "y": 50.0,
+        "z": -421.7
+       },
+       "target": "59598:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4442.0,
+        "y": 50.0,
+        "z": -359.7
+       },
+       "target": "98679:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4273.3,
+        "y": 50.0,
+        "z": -798.7
+       },
+       "target": "55046:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4582.1,
+        "y": 50.0,
+        "z": -575.5
+       },
+       "target": "12913:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4204.1,
+        "y": 50.0,
+        "z": -368.4
+       },
+       "target": "84563:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4447.7,
+        "y": 50.0,
+        "z": -595.8
+       },
+       "target": "28112:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4272.7,
+        "y": 50.0,
+        "z": -621.9
+       },
+       "target": "45676:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4418.3,
+        "y": 50.0,
+        "z": -822.9
+       },
+       "target": "30218:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4177.8,
+        "y": 50.0,
+        "z": -684.0
+       },
+       "target": "82232:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4300.0,
+        "y": 50.0,
+        "z": -491.7
+       },
+       "target": "48617:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4242.0,
+        "y": 50.0,
+        "z": -793.0
+       },
+       "target": "87364:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4489.1,
+        "y": 50.0,
+        "z": -679.3
+       },
+       "target": "84055:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4117.8,
+        "y": 50.0,
+        "z": -704.0
+       },
+       "target": "69417:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4413.1,
+        "y": 50.0,
+        "z": -796.8
+       },
+       "target": "22516:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4353.8,
+        "y": 50.0,
+        "z": -439.1
+       },
+       "target": "98322:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4239.2,
+        "y": 50.0,
+        "z": -796.5
+       },
+       "target": "81065:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4502.0,
+        "y": 50.0,
+        "z": -789.6
+       },
+       "target": "52497:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4492.2,
+        "y": 50.0,
+        "z": -437.7
+       },
+       "target": "25979:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4241.6,
+        "y": 50.0,
+        "z": -796.1
+       },
+       "target": "55325:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4576.7,
+        "y": 50.0,
+        "z": -533.4
+       },
+       "target": "89098:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4305.6,
+        "y": 50.0,
+        "z": -463.9
+       },
+       "target": "60048:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4371.3,
+        "y": 50.0,
+        "z": -555.3
+       },
+       "target": "67086:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4532.7,
+        "y": 50.0,
+        "z": -600.6
+       },
+       "target": "70515:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4231.9,
+        "y": 50.0,
+        "z": -573.4
+       },
+       "target": "57729:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4180.6,
+        "y": 50.0,
+        "z": -608.5
+       },
+       "target": "67628:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4209.5,
+        "y": 50.0,
+        "z": -394.9
+       },
+       "target": "91677:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4310.7,
+        "y": 50.0,
+        "z": -484.8
+       },
+       "target": "17827:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4548.2,
+        "y": 50.0,
+        "z": -521.2
+       },
+       "target": "80450:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4158.7,
+        "y": 50.0,
+        "z": -597.9
+       },
+       "target": "51418:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4390.7,
+        "y": 50.0,
+        "z": -545.5
+       },
+       "target": "91769:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4218.8,
+        "y": 50.0,
+        "z": -713.2
+       },
+       "target": "45939:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4114.8,
+        "y": 50.0,
+        "z": -623.6
+       },
+       "target": "18481:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4530.9,
+        "y": 50.0,
+        "z": -548.7
+       },
+       "target": "99097:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4343.9,
+        "y": 50.0,
+        "z": -428.5
+       },
+       "target": "72802:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4169.6,
+        "y": 50.0,
+        "z": -494.1
+       },
+       "target": "73559:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4283.7,
+        "y": 50.0,
+        "z": -749.6
+       },
+       "target": "82810:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4242.8,
+        "y": 50.0,
+        "z": -506.7
+       },
+       "target": "89129:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4533.7,
+        "y": 50.0,
+        "z": -494.8
+       },
+       "target": "24306:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4348.1,
+        "y": 50.0,
+        "z": -502.8
+       },
+       "target": "43255:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4244.8,
+        "y": 50.0,
+        "z": -469.6
+       },
+       "target": "74699:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4359.8,
+        "y": 50.0,
+        "z": -564.7
+       },
+       "target": "88445:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4244.9,
+        "y": 50.0,
+        "z": -512.9
+       },
+       "target": "70979:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4457.0,
+        "y": 50.0,
+        "z": -426.3
+       },
+       "target": "2673:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4338.6,
+        "y": 50.0,
+        "z": -837.4
+       },
+       "target": "20048:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4573.5,
+        "y": 50.0,
+        "z": -821.7
+       },
+       "target": "35993:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4224.9,
+        "y": 50.0,
+        "z": -769.5
+       },
+       "target": "38567:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4258.3,
+        "y": 50.0,
+        "z": -776.8
+       },
+       "target": "9130:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4254.7,
+        "y": 50.0,
+        "z": -702.4
+       },
+       "target": "99775:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4329.4,
+        "y": 50.0,
+        "z": -670.7
+       },
+       "target": "60322:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4548.8,
+        "y": 50.0,
+        "z": -416.0
+       },
+       "target": "97926:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4319.1,
+        "y": 50.0,
+        "z": -737.8
+       },
+       "target": "85819:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4319.4,
+        "y": 50.0,
+        "z": -731.2
+       },
+       "target": "92242:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4456.2,
+        "y": 50.0,
+        "z": -517.8
+       },
+       "target": "51014:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4406.2,
+        "y": 50.0,
+        "z": -371.6
+       },
+       "target": "90803:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4443.7,
+        "y": 50.0,
+        "z": -573.9
+       },
+       "target": "2699:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4228.2,
+        "y": 50.0,
+        "z": -748.5
+       },
+       "target": "59073:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4185.0,
+        "y": 50.0,
+        "z": -394.3
+       },
+       "target": "93357:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4245.2,
+        "y": 50.0,
+        "z": -666.1
+       },
+       "target": "78120:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4326.7,
+        "y": 50.0,
+        "z": -548.3
+       },
+       "target": "96015:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4117.9,
+        "y": 50.0,
+        "z": -702.9
+       },
+       "target": "24255:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4108.3,
+        "y": 50.0,
+        "z": -812.8
+       },
+       "target": "23779:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4232.5,
+        "y": 50.0,
+        "z": -790.3
+       },
+       "target": "6326:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4385.7,
+        "y": 50.0,
+        "z": -571.7
+       },
+       "target": "18048:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4519.5,
+        "y": 50.0,
+        "z": -427.0
+       },
+       "target": "1739:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4434.7,
+        "y": 50.0,
+        "z": -495.2
+       },
+       "target": "21290:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4580.0,
+        "y": 50.0,
+        "z": -385.7
+       },
+       "target": "79234:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4574.6,
+        "y": 50.0,
+        "z": -383.8
+       },
+       "target": "81689:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4178.4,
+        "y": 50.0,
+        "z": -699.4
+       },
+       "target": "76061:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4324.9,
+        "y": 50.0,
+        "z": -813.6
+       },
+       "target": "93757:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4441.1,
+        "y": 50.0,
+        "z": -740.0
+       },
+       "target": "25100:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4339.7,
+        "y": 50.0,
+        "z": -456.9
+       },
+       "target": "21889:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4392.0,
+        "y": 50.0,
+        "z": -581.5
+       },
+       "target": "13051:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4425.3,
+        "y": 50.0,
+        "z": -408.3
+       },
+       "target": "87944:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4434.1,
+        "y": 50.0,
+        "z": -669.6
+       },
+       "target": "29632:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4124.8,
+        "y": 50.0,
+        "z": -540.9
+       },
+       "target": "63240:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4101.7,
+        "y": 50.0,
+        "z": -438.2
+       },
+       "target": "86105:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4595.6,
+        "y": 50.0,
+        "z": -515.5
+       },
+       "target": "59414:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4479.8,
+        "y": 50.0,
+        "z": -528.9
+       },
+       "target": "82412:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4478.1,
+        "y": 50.0,
+        "z": -830.1
+       },
+       "target": "43065:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4409.3,
+        "y": 50.0,
+        "z": -451.9
+       },
+       "target": "15860:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4407.1,
+        "y": 50.0,
+        "z": -579.9
+       },
+       "target": "38070:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4587.6,
+        "y": 50.0,
+        "z": -591.6
+       },
+       "target": "50146:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4342.8,
+        "y": 50.0,
+        "z": -595.6
+       },
+       "target": "64806:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4578.1,
+        "y": 50.0,
+        "z": -400.9
+       },
+       "target": "26232:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4439.8,
+        "y": 50.0,
+        "z": -808.8
+       },
+       "target": "13577:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4516.3,
+        "y": 50.0,
+        "z": -371.9
+       },
+       "target": "71513:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4333.4,
+        "y": 50.0,
+        "z": -536.5
+       },
+       "target": "28627:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4264.8,
+        "y": 50.0,
+        "z": -463.2
+       },
+       "target": "90837:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4387.9,
+        "y": 50.0,
+        "z": -798.0
+       },
+       "target": "71484:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4185.6,
+        "y": 50.0,
+        "z": -410.7
+       },
+       "target": "98173:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4212.4,
+        "y": 50.0,
+        "z": -526.7
+       },
+       "target": "10452:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4226.6,
+        "y": 50.0,
+        "z": -773.1
+       },
+       "target": "61191:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4241.6,
+        "y": 50.0,
+        "z": -831.1
+       },
+       "target": "10600:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4572.9,
+        "y": 50.0,
+        "z": -452.9
+       },
+       "target": "74149:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4564.8,
+        "y": 50.0,
+        "z": -439.2
+       },
+       "target": "34901:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4396.2,
+        "y": 50.0,
+        "z": -624.4
+       },
+       "target": "54011:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4383.5,
+        "y": 50.0,
+        "z": -841.6
+       },
+       "target": "89250:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4540.8,
+        "y": 50.0,
+        "z": -847.1
+       },
+       "target": "95409:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4290.8,
+        "y": 50.0,
+        "z": -472.0
+       },
+       "target": "77756:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4577.2,
+        "y": 50.0,
+        "z": -425.9
+       },
+       "target": "47884:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4136.0,
+        "y": 50.0,
+        "z": -796.9
+       },
+       "target": "90899:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4449.3,
+        "y": 50.0,
+        "z": -806.7
+       },
+       "target": "58367:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4409.3,
+        "y": 50.0,
+        "z": -438.9
+       },
+       "target": "5039:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4363.0,
+        "y": 50.0,
+        "z": -583.3
+       },
+       "target": "18875:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4226.6,
+        "y": 50.0,
+        "z": -451.6
+       },
+       "target": "72529:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4452.5,
+        "y": 50.0,
+        "z": -533.0
+       },
+       "target": "40066:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4261.4,
+        "y": 50.0,
+        "z": -392.9
+       },
+       "target": "96594:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4276.0,
+        "y": 50.0,
+        "z": -371.3
+       },
+       "target": "2461:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4323.2,
+        "y": 50.0,
+        "z": -572.5
+       },
+       "target": "17152:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4579.1,
+        "y": 50.0,
+        "z": -563.6
+       },
+       "target": "52653:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4331.4,
+        "y": 50.0,
+        "z": -376.5
+       },
+       "target": "40936:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4495.0,
+        "y": 50.0,
+        "z": -479.3
+       },
+       "target": "96150:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4428.1,
+        "y": 50.0,
+        "z": -643.7
+       },
+       "target": "85663:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4174.3,
+        "y": 50.0,
+        "z": -778.8
+       },
+       "target": "25116:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4489.6,
+        "y": 50.0,
+        "z": -432.6
+       },
+       "target": "26470:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4542.7,
+        "y": 50.0,
+        "z": -514.5
+       },
+       "target": "75356:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4173.9,
+        "y": 50.0,
+        "z": -424.3
+       },
+       "target": "72939:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4369.4,
+        "y": 50.0,
+        "z": -575.2
+       },
+       "target": "39096:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4264.2,
+        "y": 50.0,
+        "z": -724.7
+       },
+       "target": "26875:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4237.2,
+        "y": 50.0,
+        "z": -606.4
+       },
+       "target": "44365:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4421.4,
+        "y": 50.0,
+        "z": -514.4
+       },
+       "target": "31740:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4550.0,
+        "y": 50.0,
+        "z": -540.2
+       },
+       "target": "26362:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4441.1,
+        "y": 50.0,
+        "z": -624.7
+       },
+       "target": "81785:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4270.3,
+        "y": 50.0,
+        "z": -503.3
+       },
+       "target": "20974:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4317.2,
+        "y": 50.0,
+        "z": -667.8
+       },
+       "target": "42462:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4120.7,
+        "y": 50.0,
+        "z": -765.7
+       },
+       "target": "42053:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4476.9,
+        "y": 50.0,
+        "z": -739.2
+       },
+       "target": "97969:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4279.6,
+        "y": 50.0,
+        "z": -711.7
+       },
+       "target": "48118:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4532.8,
+        "y": 50.0,
+        "z": -483.5
+       },
+       "target": "63908:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4368.6,
+        "y": 50.0,
+        "z": -670.6
+       },
+       "target": "41038:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4356.5,
+        "y": 50.0,
+        "z": -795.6
+       },
+       "target": "85613:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4296.7,
+        "y": 50.0,
+        "z": -429.1
+       },
+       "target": "19350:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4154.4,
+        "y": 50.0,
+        "z": -751.8
+       },
+       "target": "97147:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4156.8,
+        "y": 50.0,
+        "z": -811.8
+       },
+       "target": "10882:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4153.9,
+        "y": 50.0,
+        "z": -425.2
+       },
+       "target": "83788:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4584.4,
+        "y": 50.0,
+        "z": -559.1
+       },
+       "target": "54101:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4215.4,
+        "y": 50.0,
+        "z": -743.6
+       },
+       "target": "5804:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4324.2,
+        "y": 50.0,
+        "z": -578.3
+       },
+       "target": "71736:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4363.9,
+        "y": 50.0,
+        "z": -462.4
+       },
+       "target": "48948:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4403.8,
+        "y": 50.0,
+        "z": -404.3
+       },
+       "target": "78280:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4233.4,
+        "y": 50.0,
+        "z": -704.5
+       },
+       "target": "61909:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4349.4,
+        "y": 50.0,
+        "z": -804.7
+       },
+       "target": "48692:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4348.9,
+        "y": 50.0,
+        "z": -518.7
+       },
+       "target": "81482:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4257.9,
+        "y": 50.0,
+        "z": -471.4
+       },
+       "target": "19398:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4376.9,
+        "y": 50.0,
+        "z": -760.4
+       },
+       "target": "75162:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4270.3,
+        "y": 50.0,
+        "z": -366.1
+       },
+       "target": "97458:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4234.0,
+        "y": 50.0,
+        "z": -380.4
+       },
+       "target": "6297:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4490.6,
+        "y": 50.0,
+        "z": -606.2
+       },
+       "target": "9239:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4467.8,
+        "y": 50.0,
+        "z": -733.0
+       },
+       "target": "88632:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4496.6,
+        "y": 50.0,
+        "z": -396.1
+       },
+       "target": "48349:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4406.0,
+        "y": 50.0,
+        "z": -391.0
+       },
+       "target": "7086:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4580.0,
+        "y": 50.0,
+        "z": -525.7
+       },
+       "target": "14529:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4248.1,
+        "y": 50.0,
+        "z": -589.3
+       },
+       "target": "36847:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4182.6,
+        "y": 50.0,
+        "z": -718.3
+       },
+       "target": "72349:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4314.9,
+        "y": 50.0,
+        "z": -661.7
+       },
+       "target": "50613:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4417.4,
+        "y": 50.0,
+        "z": -523.3
+       },
+       "target": "11202:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4341.7,
+        "y": 50.0,
+        "z": -661.8
+       },
+       "target": "30215:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4341.8,
+        "y": 50.0,
+        "z": -673.6
+       },
+       "target": "46224:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4356.6,
+        "y": 50.0,
+        "z": -608.9
+       },
+       "target": "80195:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4596.7,
+        "y": 50.0,
+        "z": -409.0
+       },
+       "target": "58658:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4517.2,
+        "y": 50.0,
+        "z": -811.5
+       },
+       "target": "85341:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4459.6,
+        "y": 50.0,
+        "z": -774.9
+       },
+       "target": "21625:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4418.9,
+        "y": 50.0,
+        "z": -491.3
+       },
+       "target": "16509:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4269.4,
+        "y": 50.0,
+        "z": -642.7
+       },
+       "target": "44283:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4239.9,
+        "y": 50.0,
+        "z": -609.2
+       },
+       "target": "63759:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4360.5,
+        "y": 50.0,
+        "z": -554.6
+       },
+       "target": "85837:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4183.3,
+        "y": 50.0,
+        "z": -838.8
+       },
+       "target": "6655:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4536.1,
+        "y": 50.0,
+        "z": -553.8
+       },
+       "target": "18658:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4285.2,
+        "y": 50.0,
+        "z": -830.4
+       },
+       "target": "76008:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4526.6,
+        "y": 50.0,
+        "z": -766.8
+       },
+       "target": "24597:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4341.7,
+        "y": 50.0,
+        "z": -647.3
+       },
+       "target": "74872:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4281.2,
+        "y": 50.0,
+        "z": -410.7
+       },
+       "target": "96417:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4269.1,
+        "y": 50.0,
+        "z": -708.3
+       },
+       "target": "12239:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4491.7,
+        "y": 50.0,
+        "z": -546.7
+       },
+       "target": "62789:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4166.3,
+        "y": 50.0,
+        "z": -764.7
+       },
+       "target": "54840:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4299.6,
+        "y": 50.0,
+        "z": -452.7
+       },
+       "target": "24839:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4288.4,
+        "y": 50.0,
+        "z": -594.6
+       },
+       "target": "22983:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4237.9,
+        "y": 50.0,
+        "z": -678.7
+       },
+       "target": "60437:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4301.7,
+        "y": 50.0,
+        "z": -815.6
+       },
+       "target": "50572:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4407.3,
+        "y": 50.0,
+        "z": -795.7
+       },
+       "target": "27522:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4338.6,
+        "y": 50.0,
+        "z": -395.3
+       },
+       "target": "90701:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4390.1,
+        "y": 50.0,
+        "z": -775.2
+       },
+       "target": "13622:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4511.3,
+        "y": 50.0,
+        "z": -399.2
+       },
+       "target": "79618:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4580.5,
+        "y": 50.0,
+        "z": -458.1
+       },
+       "target": "66972:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-607416",
+       "kind": "local",
+       "at": {
+        "x": -835,
+        "z": 24
+       },
+       "radius": 160,
+       "impact": 2957,
+       "qualifies": true,
+       "why": [
+        "2400 vehicles/h through it",
+        "1400 m queue, 90 cars stopped, speed 12% of the limit"
+       ],
+       "volumePerHour": 2400,
+       "severity": 421.5,
+       "chirperComplaints": 0,
+       "vehicles": 180,
+       "stopped": 90,
+       "speedRatio": 0.12,
+       "lengthM": 1400,
+       "suggestedRemedy": "every applicable step was tried here recently; bypass: OverlapExisting",
+       "alreadyTried": [
+        "entry-capacity",
+        "entry-lights"
+       ]
+      },
+      {
+       "id": "hs-748531",
+       "kind": "local",
+       "at": {
+        "x": -101,
+        "z": -5
+       },
+       "radius": 160,
+       "impact": 1402,
+       "qualifies": true,
+       "why": [
+        "1900 vehicles/h through it",
+        "900 m queue, 70 cars stopped, speed 18% of the limit"
+       ],
+       "volumePerHour": 1900,
+       "severity": 308.5,
+       "chirperComplaints": 0,
+       "vehicles": 140,
+       "stopped": 70,
+       "speedRatio": 0.18,
+       "lengthM": 900,
+       "suggestedRemedy": "every applicable step was tried here recently; consider a structural change by hand",
+       "alreadyTried": [
+        "controls",
+        "trial",
+        "upgrade"
+       ]
+      },
+      {
+       "id": "hs-2839",
+       "kind": "highway-approach",
+       "at": {
+        "x": -2839,
+        "z": -167
+       },
+       "radius": 160,
+       "impact": 2285,
+       "qualifies": true,
+       "why": [
+        "1600 vehicles/h through it",
+        "1785 m queue, 60 cars stopped, speed 20% of the limit"
+       ],
+       "volumePerHour": 1600,
+       "severity": 160,
+       "chirperComplaints": 0,
+       "vehicles": 120,
+       "stopped": 60,
+       "speedRatio": 0.2,
+       "lengthM": 1785,
+       "suggestedRemedy": "lanes at the entry, lights behind the exit",
+       "alreadyTried": []
+      },
+      {
+       "id": "hs-748561",
+       "kind": "local",
+       "at": {
+        "x": 904,
+        "z": -1922
+       },
+       "radius": 160,
+       "impact": 323,
+       "qualifies": true,
+       "why": [
+        "1100 vehicles/h through it",
+        "420 m queue, 30 cars stopped, speed 30% of the limit"
+       ],
+       "volumePerHour": 1100,
+       "severity": 95,
+       "chirperComplaints": 0,
+       "vehicles": 60,
+       "stopped": 30,
+       "speedRatio": 0.3,
+       "lengthM": 420,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      },
+      {
+       "id": "hs-574118",
+       "kind": "local",
+       "at": {
+        "x": 1019,
+        "z": -2077
+       },
+       "radius": 160,
+       "impact": 247,
+       "qualifies": true,
+       "why": [
+        "1000 vehicles/h through it",
+        "380 m queue, 25 cars stopped, speed 35% of the limit"
+       ],
+       "volumePerHour": 1000,
+       "severity": 80,
+       "chirperComplaints": 0,
+       "vehicles": 50,
+       "stopped": 25,
+       "speedRatio": 0.35,
+       "lengthM": 380,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [
+     {
+      "key": "service-outgrown:deathcare:41210:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~30, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 240,
+       "z": -2138
+      },
+      "building": "41210:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 30,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:deathcare:88123:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~22, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 251,
+       "z": -4304
+      },
+      "building": "88123:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 22,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:garbage:30111:2",
+      "text": "Building (garbage) is outgrown: capacity 20, area need ~31, in use 20.",
+      "count": 1,
+      "where": {
+       "x": 80,
+       "z": -1128
+      },
+      "building": "30111:2",
+      "service": "garbage",
+      "verdict": "outgrown",
+      "capacity": 20,
+      "need": 31,
+      "inUse": 20,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:elementary:51000:1",
+      "text": "Building (elementary) is outgrown: capacity 300, area need ~520, in use 300.",
+      "count": 1,
+      "where": {
+       "x": -600,
+       "z": -900
+      },
+      "building": "51000:1",
+      "service": "elementary",
+      "verdict": "outgrown",
+      "capacity": 300,
+      "need": 520,
+      "inUse": 300,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-oversized:police:61000:1",
+      "text": "Building (police) is oversized: capacity 20, area need ~3, in use 2.",
+      "count": 1,
+      "where": {
+       "x": 1800,
+       "z": 1200
+      },
+      "building": "61000:1",
+      "service": "police",
+      "verdict": "oversized",
+      "capacity": 20,
+      "need": 3,
+      "inUse": 2,
+      "proposal": "move it where more people live"
+     }
+    ],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  },
+  {
+   "hour": 20.5,
+   "gameTime": "2028-01-10 20:30",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 199,
+     "counts": {
+      "Water Notification": 57,
+      "Electricity Notification": 57,
+      "Sewage Notification": 57,
+      "Ambulance Notification": 28
+     },
+     "items": [
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4223.8,
+        "y": 50.0,
+        "z": -803.4
+       },
+       "target": "87427:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4534.8,
+        "y": 50.0,
+        "z": -548.3
+       },
+       "target": "1157:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4151.5,
+        "y": 50.0,
+        "z": -462.6
+       },
+       "target": "86096:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4384.3,
+        "y": 50.0,
+        "z": -639.7
+       },
+       "target": "6693:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4251.2,
+        "y": 50.0,
+        "z": -635.5
+       },
+       "target": "64192:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4205.2,
+        "y": 50.0,
+        "z": -659.4
+       },
+       "target": "78207:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4197.7,
+        "y": 50.0,
+        "z": -396.1
+       },
+       "target": "92318:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4311.9,
+        "y": 50.0,
+        "z": -637.3
+       },
+       "target": "34360:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4361.4,
+        "y": 50.0,
+        "z": -733.7
+       },
+       "target": "11986:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4458.4,
+        "y": 50.0,
+        "z": -411.6
+       },
+       "target": "54562:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4471.1,
+        "y": 50.0,
+        "z": -847.3
+       },
+       "target": "98471:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4205.3,
+        "y": 50.0,
+        "z": -561.0
+       },
+       "target": "16444:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4340.1,
+        "y": 50.0,
+        "z": -662.5
+       },
+       "target": "27924:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4256.1,
+        "y": 50.0,
+        "z": -692.0
+       },
+       "target": "48483:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4546.7,
+        "y": 50.0,
+        "z": -637.0
+       },
+       "target": "77725:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4473.2,
+        "y": 50.0,
+        "z": -422.5
+       },
+       "target": "56517:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4317.7,
+        "y": 50.0,
+        "z": -544.1
+       },
+       "target": "90208:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4401.3,
+        "y": 50.0,
+        "z": -748.2
+       },
+       "target": "73365:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4208.1,
+        "y": 50.0,
+        "z": -608.8
+       },
+       "target": "49524:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4320.5,
+        "y": 50.0,
+        "z": -608.1
+       },
+       "target": "41193:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4311.2,
+        "y": 50.0,
+        "z": -462.9
+       },
+       "target": "53183:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4232.1,
+        "y": 50.0,
+        "z": -422.5
+       },
+       "target": "87413:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4540.5,
+        "y": 50.0,
+        "z": -735.1
+       },
+       "target": "92660:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4125.4,
+        "y": 50.0,
+        "z": -799.9
+       },
+       "target": "67629:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4399.7,
+        "y": 50.0,
+        "z": -680.8
+       },
+       "target": "73165:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4293.0,
+        "y": 50.0,
+        "z": -507.7
+       },
+       "target": "7822:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4519.6,
+        "y": 50.0,
+        "z": -367.7
+       },
+       "target": "1693:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4197.8,
+        "y": 50.0,
+        "z": -438.4
+       },
+       "target": "62822:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4137.1,
+        "y": 50.0,
+        "z": -632.3
+       },
+       "target": "9399:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4468.5,
+        "y": 50.0,
+        "z": -664.6
+       },
+       "target": "80826:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4581.1,
+        "y": 50.0,
+        "z": -657.8
+       },
+       "target": "53513:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4293.0,
+        "y": 50.0,
+        "z": -589.5
+       },
+       "target": "94271:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4118.2,
+        "y": 50.0,
+        "z": -821.3
+       },
+       "target": "23973:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4279.9,
+        "y": 50.0,
+        "z": -630.5
+       },
+       "target": "27438:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4174.7,
+        "y": 50.0,
+        "z": -384.6
+       },
+       "target": "68915:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4457.0,
+        "y": 50.0,
+        "z": -833.2
+       },
+       "target": "79579:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4344.7,
+        "y": 50.0,
+        "z": -500.8
+       },
+       "target": "81634:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4515.3,
+        "y": 50.0,
+        "z": -832.0
+       },
+       "target": "32359:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4272.5,
+        "y": 50.0,
+        "z": -362.2
+       },
+       "target": "12382:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4101.6,
+        "y": 50.0,
+        "z": -460.2
+       },
+       "target": "47285:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4265.2,
+        "y": 50.0,
+        "z": -647.3
+       },
+       "target": "27255:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4341.1,
+        "y": 50.0,
+        "z": -481.5
+       },
+       "target": "9993:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4140.4,
+        "y": 50.0,
+        "z": -575.2
+       },
+       "target": "96176:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4185.1,
+        "y": 50.0,
+        "z": -392.5
+       },
+       "target": "46625:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4426.3,
+        "y": 50.0,
+        "z": -442.2
+       },
+       "target": "30661:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4296.8,
+        "y": 50.0,
+        "z": -752.7
+       },
+       "target": "53947:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4312.5,
+        "y": 50.0,
+        "z": -719.4
+       },
+       "target": "54363:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4346.9,
+        "y": 50.0,
+        "z": -570.7
+       },
+       "target": "66951:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4452.9,
+        "y": 50.0,
+        "z": -376.5
+       },
+       "target": "68277:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4121.6,
+        "y": 50.0,
+        "z": -411.9
+       },
+       "target": "76352:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4474.9,
+        "y": 50.0,
+        "z": -628.6
+       },
+       "target": "50424:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4318.4,
+        "y": 50.0,
+        "z": -465.0
+       },
+       "target": "45520:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4119.4,
+        "y": 50.0,
+        "z": -620.6
+       },
+       "target": "61387:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4151.7,
+        "y": 50.0,
+        "z": -419.0
+       },
+       "target": "64172:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4541.9,
+        "y": 50.0,
+        "z": -816.2
+       },
+       "target": "84055:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4205.7,
+        "y": 50.0,
+        "z": -739.8
+       },
+       "target": "92904:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4485.0,
+        "y": 50.0,
+        "z": -692.1
+       },
+       "target": "47281:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4341.7,
+        "y": 50.0,
+        "z": -845.1
+       },
+       "target": "35517:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4475.9,
+        "y": 50.0,
+        "z": -803.5
+       },
+       "target": "89302:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4225.6,
+        "y": 50.0,
+        "z": -679.0
+       },
+       "target": "73686:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4134.3,
+        "y": 50.0,
+        "z": -611.7
+       },
+       "target": "47338:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4490.7,
+        "y": 50.0,
+        "z": -563.1
+       },
+       "target": "24957:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4126.4,
+        "y": 50.0,
+        "z": -508.4
+       },
+       "target": "25925:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4350.5,
+        "y": 50.0,
+        "z": -750.2
+       },
+       "target": "97394:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4479.0,
+        "y": 50.0,
+        "z": -717.3
+       },
+       "target": "31042:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4498.6,
+        "y": 50.0,
+        "z": -725.2
+       },
+       "target": "82080:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4422.0,
+        "y": 50.0,
+        "z": -460.5
+       },
+       "target": "16712:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4139.9,
+        "y": 50.0,
+        "z": -512.1
+       },
+       "target": "87956:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4353.7,
+        "y": 50.0,
+        "z": -846.7
+       },
+       "target": "71972:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4121.0,
+        "y": 50.0,
+        "z": -426.0
+       },
+       "target": "49653:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4289.7,
+        "y": 50.0,
+        "z": -603.8
+       },
+       "target": "76303:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4165.6,
+        "y": 50.0,
+        "z": -604.6
+       },
+       "target": "67995:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4459.9,
+        "y": 50.0,
+        "z": -739.0
+       },
+       "target": "76584:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4535.9,
+        "y": 50.0,
+        "z": -587.1
+       },
+       "target": "56466:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4360.8,
+        "y": 50.0,
+        "z": -579.6
+       },
+       "target": "66860:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4426.4,
+        "y": 50.0,
+        "z": -419.8
+       },
+       "target": "23911:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4371.4,
+        "y": 50.0,
+        "z": -789.8
+       },
+       "target": "68922:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4370.0,
+        "y": 50.0,
+        "z": -505.4
+       },
+       "target": "2549:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4262.9,
+        "y": 50.0,
+        "z": -660.3
+       },
+       "target": "14205:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4437.3,
+        "y": 50.0,
+        "z": -543.6
+       },
+       "target": "35039:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4506.4,
+        "y": 50.0,
+        "z": -718.6
+       },
+       "target": "36311:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4364.3,
+        "y": 50.0,
+        "z": -543.5
+       },
+       "target": "48962:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4508.0,
+        "y": 50.0,
+        "z": -638.0
+       },
+       "target": "55931:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4249.6,
+        "y": 50.0,
+        "z": -663.8
+       },
+       "target": "53506:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4460.2,
+        "y": 50.0,
+        "z": -760.1
+       },
+       "target": "18188:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4110.4,
+        "y": 50.0,
+        "z": -507.0
+       },
+       "target": "14090:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4239.6,
+        "y": 50.0,
+        "z": -448.0
+       },
+       "target": "73789:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4383.9,
+        "y": 50.0,
+        "z": -659.6
+       },
+       "target": "20116:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4200.0,
+        "y": 50.0,
+        "z": -480.7
+       },
+       "target": "62995:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4197.2,
+        "y": 50.0,
+        "z": -761.7
+       },
+       "target": "66483:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4532.8,
+        "y": 50.0,
+        "z": -403.4
+       },
+       "target": "83660:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4341.5,
+        "y": 50.0,
+        "z": -489.7
+       },
+       "target": "64782:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4450.0,
+        "y": 50.0,
+        "z": -568.9
+       },
+       "target": "75427:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4576.1,
+        "y": 50.0,
+        "z": -800.5
+       },
+       "target": "22409:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4570.0,
+        "y": 50.0,
+        "z": -443.1
+       },
+       "target": "63460:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4180.5,
+        "y": 50.0,
+        "z": -801.8
+       },
+       "target": "98595:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4432.7,
+        "y": 50.0,
+        "z": -669.5
+       },
+       "target": "74446:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4321.3,
+        "y": 50.0,
+        "z": -445.0
+       },
+       "target": "46107:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4590.1,
+        "y": 50.0,
+        "z": -789.4
+       },
+       "target": "90074:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4118.4,
+        "y": 50.0,
+        "z": -750.5
+       },
+       "target": "76483:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4275.1,
+        "y": 50.0,
+        "z": -580.8
+       },
+       "target": "38304:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4422.4,
+        "y": 50.0,
+        "z": -513.4
+       },
+       "target": "64896:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4212.6,
+        "y": 50.0,
+        "z": -626.5
+       },
+       "target": "11277:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4409.5,
+        "y": 50.0,
+        "z": -706.7
+       },
+       "target": "83799:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4121.7,
+        "y": 50.0,
+        "z": -415.9
+       },
+       "target": "84962:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4196.1,
+        "y": 50.0,
+        "z": -681.3
+       },
+       "target": "83742:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4293.8,
+        "y": 50.0,
+        "z": -647.6
+       },
+       "target": "10351:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4560.4,
+        "y": 50.0,
+        "z": -678.2
+       },
+       "target": "42088:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4441.6,
+        "y": 50.0,
+        "z": -704.3
+       },
+       "target": "36058:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4297.3,
+        "y": 50.0,
+        "z": -652.3
+       },
+       "target": "59313:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4209.5,
+        "y": 50.0,
+        "z": -380.6
+       },
+       "target": "99028:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4306.5,
+        "y": 50.0,
+        "z": -367.2
+       },
+       "target": "55262:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4516.3,
+        "y": 50.0,
+        "z": -422.9
+       },
+       "target": "17389:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4236.1,
+        "y": 50.0,
+        "z": -519.0
+       },
+       "target": "98501:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4249.7,
+        "y": 50.0,
+        "z": -810.0
+       },
+       "target": "22877:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4401.5,
+        "y": 50.0,
+        "z": -802.2
+       },
+       "target": "63021:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4325.8,
+        "y": 50.0,
+        "z": -836.8
+       },
+       "target": "53037:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4338.0,
+        "y": 50.0,
+        "z": -352.0
+       },
+       "target": "14622:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4468.8,
+        "y": 50.0,
+        "z": -772.4
+       },
+       "target": "86830:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4134.2,
+        "y": 50.0,
+        "z": -655.1
+       },
+       "target": "31062:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4476.3,
+        "y": 50.0,
+        "z": -707.9
+       },
+       "target": "83114:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4536.8,
+        "y": 50.0,
+        "z": -586.6
+       },
+       "target": "23361:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4585.7,
+        "y": 50.0,
+        "z": -518.2
+       },
+       "target": "43624:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4167.9,
+        "y": 50.0,
+        "z": -616.4
+       },
+       "target": "71855:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4132.6,
+        "y": 50.0,
+        "z": -575.7
+       },
+       "target": "18709:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4115.2,
+        "y": 50.0,
+        "z": -501.2
+       },
+       "target": "24204:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4304.6,
+        "y": 50.0,
+        "z": -621.7
+       },
+       "target": "99161:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4282.1,
+        "y": 50.0,
+        "z": -568.0
+       },
+       "target": "69610:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4280.1,
+        "y": 50.0,
+        "z": -583.1
+       },
+       "target": "46504:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4359.2,
+        "y": 50.0,
+        "z": -736.4
+       },
+       "target": "12738:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4379.1,
+        "y": 50.0,
+        "z": -667.1
+       },
+       "target": "35053:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4522.1,
+        "y": 50.0,
+        "z": -844.7
+       },
+       "target": "69592:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4192.3,
+        "y": 50.0,
+        "z": -426.0
+       },
+       "target": "46073:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4456.6,
+        "y": 50.0,
+        "z": -582.5
+       },
+       "target": "91147:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4139.0,
+        "y": 50.0,
+        "z": -376.5
+       },
+       "target": "63530:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4450.2,
+        "y": 50.0,
+        "z": -467.1
+       },
+       "target": "39393:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4301.5,
+        "y": 50.0,
+        "z": -451.6
+       },
+       "target": "72855:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4413.2,
+        "y": 50.0,
+        "z": -644.1
+       },
+       "target": "74472:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4381.4,
+        "y": 50.0,
+        "z": -725.1
+       },
+       "target": "94708:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4231.4,
+        "y": 50.0,
+        "z": -655.1
+       },
+       "target": "50592:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4489.7,
+        "y": 50.0,
+        "z": -810.4
+       },
+       "target": "82962:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4480.2,
+        "y": 50.0,
+        "z": -467.7
+       },
+       "target": "81375:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4196.2,
+        "y": 50.0,
+        "z": -507.7
+       },
+       "target": "38313:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4275.8,
+        "y": 50.0,
+        "z": -584.0
+       },
+       "target": "36235:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4393.5,
+        "y": 50.0,
+        "z": -423.3
+       },
+       "target": "24908:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4531.7,
+        "y": 50.0,
+        "z": -794.8
+       },
+       "target": "60682:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4291.1,
+        "y": 50.0,
+        "z": -713.9
+       },
+       "target": "82625:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4354.0,
+        "y": 50.0,
+        "z": -689.7
+       },
+       "target": "20942:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4575.2,
+        "y": 50.0,
+        "z": -582.5
+       },
+       "target": "25371:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4113.8,
+        "y": 50.0,
+        "z": -708.9
+       },
+       "target": "17389:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4242.4,
+        "y": 50.0,
+        "z": -486.4
+       },
+       "target": "31514:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4554.9,
+        "y": 50.0,
+        "z": -842.6
+       },
+       "target": "29467:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4429.0,
+        "y": 50.0,
+        "z": -694.2
+       },
+       "target": "66325:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4101.0,
+        "y": 50.0,
+        "z": -618.2
+       },
+       "target": "5159:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4434.9,
+        "y": 50.0,
+        "z": -428.2
+       },
+       "target": "20148:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4572.0,
+        "y": 50.0,
+        "z": -462.2
+       },
+       "target": "10356:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4328.4,
+        "y": 50.0,
+        "z": -759.2
+       },
+       "target": "33778:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4191.4,
+        "y": 50.0,
+        "z": -435.9
+       },
+       "target": "16985:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4112.7,
+        "y": 50.0,
+        "z": -492.7
+       },
+       "target": "51436:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4214.4,
+        "y": 50.0,
+        "z": -628.5
+       },
+       "target": "97681:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4102.7,
+        "y": 50.0,
+        "z": -750.4
+       },
+       "target": "97380:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4214.5,
+        "y": 50.0,
+        "z": -589.4
+       },
+       "target": "28321:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4363.6,
+        "y": 50.0,
+        "z": -509.3
+       },
+       "target": "41908:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4131.9,
+        "y": 50.0,
+        "z": -770.7
+       },
+       "target": "96451:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4578.9,
+        "y": 50.0,
+        "z": -381.3
+       },
+       "target": "69278:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4538.9,
+        "y": 50.0,
+        "z": -609.4
+       },
+       "target": "40166:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4500.6,
+        "y": 50.0,
+        "z": -406.2
+       },
+       "target": "88385:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4491.1,
+        "y": 50.0,
+        "z": -793.5
+       },
+       "target": "83956:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4382.9,
+        "y": 50.0,
+        "z": -842.5
+       },
+       "target": "37188:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4307.7,
+        "y": 50.0,
+        "z": -652.1
+       },
+       "target": "32862:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4595.5,
+        "y": 50.0,
+        "z": -829.0
+       },
+       "target": "91538:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4362.4,
+        "y": 50.0,
+        "z": -551.9
+       },
+       "target": "49679:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4214.6,
+        "y": 50.0,
+        "z": -725.6
+       },
+       "target": "66525:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4554.3,
+        "y": 50.0,
+        "z": -540.7
+       },
+       "target": "82937:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4570.0,
+        "y": 50.0,
+        "z": -672.2
+       },
+       "target": "21174:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4249.3,
+        "y": 50.0,
+        "z": -454.3
+       },
+       "target": "17492:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4356.1,
+        "y": 50.0,
+        "z": -691.6
+       },
+       "target": "74184:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4205.7,
+        "y": 50.0,
+        "z": -471.7
+       },
+       "target": "58503:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4233.4,
+        "y": 50.0,
+        "z": -839.3
+       },
+       "target": "50514:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4420.9,
+        "y": 50.0,
+        "z": -782.6
+       },
+       "target": "6175:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4357.3,
+        "y": 50.0,
+        "z": -631.2
+       },
+       "target": "39628:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4328.6,
+        "y": 50.0,
+        "z": -605.0
+       },
+       "target": "75278:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4506.7,
+        "y": 50.0,
+        "z": -676.2
+       },
+       "target": "96997:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4365.8,
+        "y": 50.0,
+        "z": -416.2
+       },
+       "target": "79470:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4142.8,
+        "y": 50.0,
+        "z": -572.7
+       },
+       "target": "10027:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4334.4,
+        "y": 50.0,
+        "z": -625.3
+       },
+       "target": "35517:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4329.2,
+        "y": 50.0,
+        "z": -623.0
+       },
+       "target": "84627:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4347.0,
+        "y": 50.0,
+        "z": -483.2
+       },
+       "target": "3453:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4290.1,
+        "y": 50.0,
+        "z": -668.0
+       },
+       "target": "82290:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4480.6,
+        "y": 50.0,
+        "z": -489.5
+       },
+       "target": "87283:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4116.4,
+        "y": 50.0,
+        "z": -440.5
+       },
+       "target": "25886:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4338.0,
+        "y": 50.0,
+        "z": -601.2
+       },
+       "target": "73281:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4522.9,
+        "y": 50.0,
+        "z": -708.4
+       },
+       "target": "54713:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4279.5,
+        "y": 50.0,
+        "z": -794.8
+       },
+       "target": "69576:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4270.6,
+        "y": 50.0,
+        "z": -828.1
+       },
+       "target": "18009:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4510.7,
+        "y": 50.0,
+        "z": -834.4
+       },
+       "target": "15031:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4357.3,
+        "y": 50.0,
+        "z": -800.6
+       },
+       "target": "75843:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4279.1,
+        "y": 50.0,
+        "z": -655.7
+       },
+       "target": "65213:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4337.1,
+        "y": 50.0,
+        "z": -499.3
+       },
+       "target": "34546:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-607416",
+       "kind": "local",
+       "at": {
+        "x": -835,
+        "z": 24
+       },
+       "radius": 160,
+       "impact": 2957,
+       "qualifies": true,
+       "why": [
+        "2400 vehicles/h through it",
+        "1400 m queue, 90 cars stopped, speed 12% of the limit"
+       ],
+       "volumePerHour": 2400,
+       "severity": 421.5,
+       "chirperComplaints": 0,
+       "vehicles": 180,
+       "stopped": 90,
+       "speedRatio": 0.12,
+       "lengthM": 1400,
+       "suggestedRemedy": "every applicable step was tried here recently; bypass: OverlapExisting",
+       "alreadyTried": [
+        "entry-capacity",
+        "entry-lights"
+       ]
+      },
+      {
+       "id": "hs-748531",
+       "kind": "local",
+       "at": {
+        "x": -101,
+        "z": -5
+       },
+       "radius": 160,
+       "impact": 1402,
+       "qualifies": true,
+       "why": [
+        "1900 vehicles/h through it",
+        "900 m queue, 70 cars stopped, speed 18% of the limit"
+       ],
+       "volumePerHour": 1900,
+       "severity": 308.5,
+       "chirperComplaints": 0,
+       "vehicles": 140,
+       "stopped": 70,
+       "speedRatio": 0.18,
+       "lengthM": 900,
+       "suggestedRemedy": "every applicable step was tried here recently; consider a structural change by hand",
+       "alreadyTried": [
+        "controls",
+        "trial",
+        "upgrade"
+       ]
+      },
+      {
+       "id": "hs-2839",
+       "kind": "highway-approach",
+       "at": {
+        "x": -2839,
+        "z": -167
+       },
+       "radius": 160,
+       "impact": 2285,
+       "qualifies": true,
+       "why": [
+        "1600 vehicles/h through it",
+        "1785 m queue, 60 cars stopped, speed 20% of the limit"
+       ],
+       "volumePerHour": 1600,
+       "severity": 160,
+       "chirperComplaints": 0,
+       "vehicles": 120,
+       "stopped": 60,
+       "speedRatio": 0.2,
+       "lengthM": 1785,
+       "suggestedRemedy": "lanes at the entry, lights behind the exit",
+       "alreadyTried": []
+      },
+      {
+       "id": "hs-748561",
+       "kind": "local",
+       "at": {
+        "x": 904,
+        "z": -1922
+       },
+       "radius": 160,
+       "impact": 323,
+       "qualifies": true,
+       "why": [
+        "1100 vehicles/h through it",
+        "420 m queue, 30 cars stopped, speed 30% of the limit"
+       ],
+       "volumePerHour": 1100,
+       "severity": 95,
+       "chirperComplaints": 0,
+       "vehicles": 60,
+       "stopped": 30,
+       "speedRatio": 0.3,
+       "lengthM": 420,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      },
+      {
+       "id": "hs-574118",
+       "kind": "local",
+       "at": {
+        "x": 1019,
+        "z": -2077
+       },
+       "radius": 160,
+       "impact": 247,
+       "qualifies": true,
+       "why": [
+        "1000 vehicles/h through it",
+        "380 m queue, 25 cars stopped, speed 35% of the limit"
+       ],
+       "volumePerHour": 1000,
+       "severity": 80,
+       "chirperComplaints": 0,
+       "vehicles": 50,
+       "stopped": 25,
+       "speedRatio": 0.35,
+       "lengthM": 380,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [
+     {
+      "key": "service-outgrown:deathcare:41210:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~30, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 240,
+       "z": -2138
+      },
+      "building": "41210:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 30,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:deathcare:88123:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~22, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 251,
+       "z": -4304
+      },
+      "building": "88123:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 22,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:garbage:30111:2",
+      "text": "Building (garbage) is outgrown: capacity 20, area need ~31, in use 20.",
+      "count": 1,
+      "where": {
+       "x": 80,
+       "z": -1128
+      },
+      "building": "30111:2",
+      "service": "garbage",
+      "verdict": "outgrown",
+      "capacity": 20,
+      "need": 31,
+      "inUse": 20,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:elementary:51000:1",
+      "text": "Building (elementary) is outgrown: capacity 300, area need ~520, in use 300.",
+      "count": 1,
+      "where": {
+       "x": -600,
+       "z": -900
+      },
+      "building": "51000:1",
+      "service": "elementary",
+      "verdict": "outgrown",
+      "capacity": 300,
+      "need": 520,
+      "inUse": 300,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-oversized:police:61000:1",
+      "text": "Building (police) is oversized: capacity 20, area need ~3, in use 2.",
+      "count": 1,
+      "where": {
+       "x": 1800,
+       "z": 1200
+      },
+      "building": "61000:1",
+      "service": "police",
+      "verdict": "oversized",
+      "capacity": 20,
+      "need": 3,
+      "inUse": 2,
+      "proposal": "move it where more people live"
+     }
+    ],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  },
+  {
+   "hour": 21,
+   "gameTime": "2028-01-10 21:00",
+   "sources": {
+    "/city": {
+     "name": "Grantley Labor",
+     "population": 197814,
+     "movingIn": 1000,
+     "happiness": 70,
+     "money": 113000000,
+     "balancePerMonth": 13600000,
+     "unemploymentPercent": 0,
+     "date": "2028-01-10 12:00"
+    },
+    "/city/budget": {
+     "money": 113000000,
+     "totalIncome": 41000000,
+     "totalExpenses": 27400000,
+     "balance": 13600000,
+     "income": {
+      "Residential taxes": 22000000,
+      "Commercial taxes": 9000000
+     },
+     "expenses": {
+      "Service upkeep": 19000000,
+      "Import": 3100000
+     },
+     "loan": {
+      "amount": 0,
+      "dailyPayment": 0,
+      "creditworthiness": 40000000
+     }
+    },
+    "/city/statistics/history?type=Money": {
+     "type": "Money",
+     "samples": 64,
+     "points": [
+      {
+       "daysAgo": 2.0,
+       "value": 85800000
+      },
+      {
+       "daysAgo": 1.875,
+       "value": 87500000
+      },
+      {
+       "daysAgo": 1.75,
+       "value": 89200000
+      },
+      {
+       "daysAgo": 1.625,
+       "value": 90900000
+      },
+      {
+       "daysAgo": 1.5,
+       "value": 92600000
+      },
+      {
+       "daysAgo": 1.375,
+       "value": 94300000
+      },
+      {
+       "daysAgo": 1.25,
+       "value": 96000000
+      },
+      {
+       "daysAgo": 1.125,
+       "value": 97700000
+      },
+      {
+       "daysAgo": 1.0,
+       "value": 99400000
+      },
+      {
+       "daysAgo": 0.875,
+       "value": 101100000
+      },
+      {
+       "daysAgo": 0.75,
+       "value": 102800000
+      },
+      {
+       "daysAgo": 0.625,
+       "value": 104500000
+      },
+      {
+       "daysAgo": 0.5,
+       "value": 106200000
+      },
+      {
+       "daysAgo": 0.375,
+       "value": 107900000
+      },
+      {
+       "daysAgo": 0.25,
+       "value": 109600000
+      },
+      {
+       "daysAgo": 0.125,
+       "value": 111300000
+      },
+      {
+       "daysAgo": 0.0,
+       "value": 113000000
+      }
+     ]
+    },
+    "/city/happiness": {
+     "averageHappiness": 70,
+     "factors": {
+      "Unemployment": -4,
+      "DeathPenalty": -3,
+      "Garbage": -2,
+      "TrafficPenalty": -2,
+      "NoisePollution": -1,
+      "Healthcare": 3,
+      "Education": 2
+     }
+    },
+    "/city/demand": {
+     "residential": {
+      "low": 0,
+      "medium": 4,
+      "high": 9,
+      "householdDemand": 10,
+      "lowFactors": {
+       "Unemployment": -40,
+       "Taxes": -10
+      },
+      "mediumFactors": {
+       "Unemployment": -35
+      },
+      "highFactors": {
+       "Unemployment": -30,
+       "BuildingDemand": 20
+      }
+     },
+     "commercial": {
+      "demand": 20,
+      "factors": {
+       "LocalDemand": 30
+      }
+     },
+     "industrial": {
+      "demand": 45,
+      "factors": {
+       "LocalInputs": -20
+      }
+     },
+     "office": {
+      "demand": 30,
+      "factors": {}
+     }
+    },
+    "/city/labor": {
+     "unemploymentPercent": 27.3,
+     "workers": 52342,
+     "workable": 72036,
+     "homeless": 120,
+     "jobs": {
+      "total": 52354,
+      "uneducated": 9000,
+      "poorlyEducated": 15000,
+      "educated": 16000,
+      "wellEducated": 9000,
+      "highlyEducated": 3354
+     },
+     "freeJobs": {
+      "total": 12,
+      "uneducated": 3,
+      "poorlyEducated": 4,
+      "educated": 3,
+      "wellEducated": 1,
+      "highlyEducated": 1
+     },
+     "ages": {
+      "children": 30000,
+      "teens": 20000,
+      "adults": 120000,
+      "seniors": 27814
+     }
+    },
+    "/city/services": {
+     "electricity": {
+      "production": 900000,
+      "consumption": 820000,
+      "fulfilled": 820000,
+      "ok": true,
+      "imported": 0
+     },
+     "water": {
+      "capacity": 1500000,
+      "consumption": 1200000,
+      "fulfilled": 1200000,
+      "ok": true
+     },
+     "sewage": {
+      "capacity": 1400000,
+      "consumption": 1150000,
+      "fulfilled": 1150000,
+      "ok": true
+     }
+    },
+    "/city/notifications": {
+     "total": 199,
+     "counts": {
+      "Water Notification": 57,
+      "Electricity Notification": 57,
+      "Sewage Notification": 57,
+      "Ambulance Notification": 28
+     },
+     "items": [
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4575.5,
+        "y": 50.0,
+        "z": -739.6
+       },
+       "target": "95089:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4564.6,
+        "y": 50.0,
+        "z": -384.9
+       },
+       "target": "28359:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4272.1,
+        "y": 50.0,
+        "z": -385.8
+       },
+       "target": "11480:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4366.0,
+        "y": 50.0,
+        "z": -530.5
+       },
+       "target": "48307:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4321.0,
+        "y": 50.0,
+        "z": -380.9
+       },
+       "target": "55519:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4189.0,
+        "y": 50.0,
+        "z": -452.9
+       },
+       "target": "8641:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4188.2,
+        "y": 50.0,
+        "z": -717.1
+       },
+       "target": "6328:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4232.8,
+        "y": 50.0,
+        "z": -432.8
+       },
+       "target": "11215:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4127.7,
+        "y": 50.0,
+        "z": -369.7
+       },
+       "target": "13729:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4549.4,
+        "y": 50.0,
+        "z": -734.5
+       },
+       "target": "51506:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4505.3,
+        "y": 50.0,
+        "z": -586.9
+       },
+       "target": "33605:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4315.0,
+        "y": 50.0,
+        "z": -376.2
+       },
+       "target": "74193:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4225.4,
+        "y": 50.0,
+        "z": -642.4
+       },
+       "target": "14829:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4216.9,
+        "y": 50.0,
+        "z": -561.7
+       },
+       "target": "89407:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4370.6,
+        "y": 50.0,
+        "z": -517.4
+       },
+       "target": "14644:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4516.6,
+        "y": 50.0,
+        "z": -759.8
+       },
+       "target": "53632:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4347.7,
+        "y": 50.0,
+        "z": -521.2
+       },
+       "target": "70979:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4100.8,
+        "y": 50.0,
+        "z": -628.5
+       },
+       "target": "47179:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4148.8,
+        "y": 50.0,
+        "z": -575.0
+       },
+       "target": "43553:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4177.6,
+        "y": 50.0,
+        "z": -643.8
+       },
+       "target": "84000:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4384.7,
+        "y": 50.0,
+        "z": -487.1
+       },
+       "target": "80745:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4479.6,
+        "y": 50.0,
+        "z": -577.2
+       },
+       "target": "50160:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4217.1,
+        "y": 50.0,
+        "z": -386.9
+       },
+       "target": "34303:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4420.0,
+        "y": 50.0,
+        "z": -623.8
+       },
+       "target": "53047:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4599.9,
+        "y": 50.0,
+        "z": -832.7
+       },
+       "target": "38287:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4302.1,
+        "y": 50.0,
+        "z": -591.2
+       },
+       "target": "40562:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4596.7,
+        "y": 50.0,
+        "z": -357.8
+       },
+       "target": "29157:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4172.1,
+        "y": 50.0,
+        "z": -839.1
+       },
+       "target": "91402:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4188.8,
+        "y": 50.0,
+        "z": -390.4
+       },
+       "target": "68013:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4321.8,
+        "y": 50.0,
+        "z": -387.0
+       },
+       "target": "21278:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4552.9,
+        "y": 50.0,
+        "z": -619.8
+       },
+       "target": "21461:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4530.8,
+        "y": 50.0,
+        "z": -666.5
+       },
+       "target": "77304:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4475.1,
+        "y": 50.0,
+        "z": -721.9
+       },
+       "target": "40361:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4554.0,
+        "y": 50.0,
+        "z": -650.1
+       },
+       "target": "29499:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4232.9,
+        "y": 50.0,
+        "z": -488.2
+       },
+       "target": "64246:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4513.5,
+        "y": 50.0,
+        "z": -437.1
+       },
+       "target": "91386:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4248.6,
+        "y": 50.0,
+        "z": -440.2
+       },
+       "target": "13499:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4302.4,
+        "y": 50.0,
+        "z": -699.8
+       },
+       "target": "96786:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4195.8,
+        "y": 50.0,
+        "z": -659.2
+       },
+       "target": "8329:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4139.1,
+        "y": 50.0,
+        "z": -682.8
+       },
+       "target": "57925:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4391.7,
+        "y": 50.0,
+        "z": -416.1
+       },
+       "target": "30716:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4226.2,
+        "y": 50.0,
+        "z": -425.3
+       },
+       "target": "2498:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4283.1,
+        "y": 50.0,
+        "z": -533.9
+       },
+       "target": "8094:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4447.6,
+        "y": 50.0,
+        "z": -829.4
+       },
+       "target": "71769:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4317.5,
+        "y": 50.0,
+        "z": -686.6
+       },
+       "target": "92457:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4489.6,
+        "y": 50.0,
+        "z": -824.7
+       },
+       "target": "96889:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4101.3,
+        "y": 50.0,
+        "z": -364.5
+       },
+       "target": "99676:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4302.4,
+        "y": 50.0,
+        "z": -597.6
+       },
+       "target": "30109:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4384.0,
+        "y": 50.0,
+        "z": -456.8
+       },
+       "target": "20400:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4533.9,
+        "y": 50.0,
+        "z": -808.7
+       },
+       "target": "75899:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4227.3,
+        "y": 50.0,
+        "z": -575.9
+       },
+       "target": "35413:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4557.5,
+        "y": 50.0,
+        "z": -599.1
+       },
+       "target": "92471:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4534.8,
+        "y": 50.0,
+        "z": -782.6
+       },
+       "target": "74308:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4500.9,
+        "y": 50.0,
+        "z": -652.3
+       },
+       "target": "75885:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4502.0,
+        "y": 50.0,
+        "z": -542.0
+       },
+       "target": "97425:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4337.9,
+        "y": 50.0,
+        "z": -728.8
+       },
+       "target": "35898:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Water Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4211.6,
+        "y": 50.0,
+        "z": -688.3
+       },
+       "target": "76499:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4555.2,
+        "y": 50.0,
+        "z": -514.1
+       },
+       "target": "56514:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4417.4,
+        "y": 50.0,
+        "z": -754.8
+       },
+       "target": "46157:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4303.1,
+        "y": 50.0,
+        "z": -837.9
+       },
+       "target": "40953:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4515.4,
+        "y": 50.0,
+        "z": -675.1
+       },
+       "target": "58961:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4288.4,
+        "y": 50.0,
+        "z": -629.8
+       },
+       "target": "31603:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4500.2,
+        "y": 50.0,
+        "z": -663.1
+       },
+       "target": "96484:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4173.6,
+        "y": 50.0,
+        "z": -793.8
+       },
+       "target": "8148:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4478.5,
+        "y": 50.0,
+        "z": -539.5
+       },
+       "target": "20356:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4165.6,
+        "y": 50.0,
+        "z": -439.9
+       },
+       "target": "2800:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4428.4,
+        "y": 50.0,
+        "z": -447.9
+       },
+       "target": "40992:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4375.0,
+        "y": 50.0,
+        "z": -838.6
+       },
+       "target": "28395:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4230.0,
+        "y": 50.0,
+        "z": -744.1
+       },
+       "target": "72620:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4338.4,
+        "y": 50.0,
+        "z": -720.7
+       },
+       "target": "64311:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4288.5,
+        "y": 50.0,
+        "z": -353.8
+       },
+       "target": "92104:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4250.6,
+        "y": 50.0,
+        "z": -840.8
+       },
+       "target": "77415:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4147.0,
+        "y": 50.0,
+        "z": -586.6
+       },
+       "target": "34483:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4514.8,
+        "y": 50.0,
+        "z": -708.0
+       },
+       "target": "92295:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4291.0,
+        "y": 50.0,
+        "z": -823.5
+       },
+       "target": "86820:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4127.4,
+        "y": 50.0,
+        "z": -816.7
+       },
+       "target": "87556:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4464.3,
+        "y": 50.0,
+        "z": -424.0
+       },
+       "target": "87520:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4419.9,
+        "y": 50.0,
+        "z": -796.1
+       },
+       "target": "39337:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4166.3,
+        "y": 50.0,
+        "z": -525.3
+       },
+       "target": "31299:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4110.1,
+        "y": 50.0,
+        "z": -595.7
+       },
+       "target": "94020:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4550.2,
+        "y": 50.0,
+        "z": -692.3
+       },
+       "target": "79263:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4334.2,
+        "y": 50.0,
+        "z": -756.8
+       },
+       "target": "66621:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4116.6,
+        "y": 50.0,
+        "z": -569.7
+       },
+       "target": "94384:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4589.3,
+        "y": 50.0,
+        "z": -726.3
+       },
+       "target": "70391:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4447.5,
+        "y": 50.0,
+        "z": -605.0
+       },
+       "target": "98568:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4521.5,
+        "y": 50.0,
+        "z": -676.6
+       },
+       "target": "47125:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4422.3,
+        "y": 50.0,
+        "z": -698.8
+       },
+       "target": "66700:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4462.1,
+        "y": 50.0,
+        "z": -819.0
+       },
+       "target": "34774:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4160.7,
+        "y": 50.0,
+        "z": -404.8
+       },
+       "target": "4862:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4127.9,
+        "y": 50.0,
+        "z": -375.4
+       },
+       "target": "30567:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4524.1,
+        "y": 50.0,
+        "z": -401.4
+       },
+       "target": "87105:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4531.4,
+        "y": 50.0,
+        "z": -485.1
+       },
+       "target": "69251:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4119.7,
+        "y": 50.0,
+        "z": -543.8
+       },
+       "target": "82988:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4256.7,
+        "y": 50.0,
+        "z": -641.3
+       },
+       "target": "76090:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4523.6,
+        "y": 50.0,
+        "z": -364.7
+       },
+       "target": "80346:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4435.4,
+        "y": 50.0,
+        "z": -578.9
+       },
+       "target": "28100:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4273.8,
+        "y": 50.0,
+        "z": -559.5
+       },
+       "target": "90659:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4199.9,
+        "y": 50.0,
+        "z": -418.7
+       },
+       "target": "41501:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4255.7,
+        "y": 50.0,
+        "z": -400.7
+       },
+       "target": "18727:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4385.0,
+        "y": 50.0,
+        "z": -395.5
+       },
+       "target": "20025:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4271.9,
+        "y": 50.0,
+        "z": -567.6
+       },
+       "target": "21715:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4441.3,
+        "y": 50.0,
+        "z": -571.3
+       },
+       "target": "95298:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4540.8,
+        "y": 50.0,
+        "z": -691.2
+       },
+       "target": "20073:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4236.5,
+        "y": 50.0,
+        "z": -467.3
+       },
+       "target": "55269:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4119.4,
+        "y": 50.0,
+        "z": -698.3
+       },
+       "target": "98728:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4133.1,
+        "y": 50.0,
+        "z": -402.9
+       },
+       "target": "97775:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4463.1,
+        "y": 50.0,
+        "z": -460.4
+       },
+       "target": "14994:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4534.2,
+        "y": 50.0,
+        "z": -836.9
+       },
+       "target": "81213:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4291.5,
+        "y": 50.0,
+        "z": -547.2
+       },
+       "target": "81263:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4484.5,
+        "y": 50.0,
+        "z": -733.9
+       },
+       "target": "91095:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4587.0,
+        "y": 50.0,
+        "z": -810.3
+       },
+       "target": "63469:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4533.0,
+        "y": 50.0,
+        "z": -426.9
+       },
+       "target": "62441:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4244.0,
+        "y": 50.0,
+        "z": -663.0
+       },
+       "target": "51785:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Electricity Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4354.3,
+        "y": 50.0,
+        "z": -781.2
+       },
+       "target": "26330:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4486.9,
+        "y": 50.0,
+        "z": -645.7
+       },
+       "target": "2967:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4137.3,
+        "y": 50.0,
+        "z": -374.9
+       },
+       "target": "30170:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4228.8,
+        "y": 50.0,
+        "z": -355.9
+       },
+       "target": "27812:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4566.9,
+        "y": 50.0,
+        "z": -386.4
+       },
+       "target": "58577:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4166.4,
+        "y": 50.0,
+        "z": -605.0
+       },
+       "target": "43584:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4166.6,
+        "y": 50.0,
+        "z": -406.2
+       },
+       "target": "57040:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4397.6,
+        "y": 50.0,
+        "z": -829.1
+       },
+       "target": "97381:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4187.8,
+        "y": 50.0,
+        "z": -489.9
+       },
+       "target": "52662:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4294.2,
+        "y": 50.0,
+        "z": -478.8
+       },
+       "target": "78831:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4331.9,
+        "y": 50.0,
+        "z": -529.3
+       },
+       "target": "93289:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4206.5,
+        "y": 50.0,
+        "z": -589.7
+       },
+       "target": "60193:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4371.5,
+        "y": 50.0,
+        "z": -411.1
+       },
+       "target": "33207:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4340.6,
+        "y": 50.0,
+        "z": -652.2
+       },
+       "target": "97360:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4580.4,
+        "y": 50.0,
+        "z": -656.3
+       },
+       "target": "83660:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4118.7,
+        "y": 50.0,
+        "z": -755.1
+       },
+       "target": "58613:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4401.0,
+        "y": 50.0,
+        "z": -697.7
+       },
+       "target": "38475:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4369.3,
+        "y": 50.0,
+        "z": -638.8
+       },
+       "target": "81364:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4140.5,
+        "y": 50.0,
+        "z": -505.0
+       },
+       "target": "19643:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4368.2,
+        "y": 50.0,
+        "z": -526.9
+       },
+       "target": "12854:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4238.7,
+        "y": 50.0,
+        "z": -793.4
+       },
+       "target": "77735:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4131.1,
+        "y": 50.0,
+        "z": -501.9
+       },
+       "target": "18734:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4403.5,
+        "y": 50.0,
+        "z": -688.3
+       },
+       "target": "4265:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4510.6,
+        "y": 50.0,
+        "z": -554.8
+       },
+       "target": "94406:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4152.1,
+        "y": 50.0,
+        "z": -408.7
+       },
+       "target": "12820:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4475.0,
+        "y": 50.0,
+        "z": -504.1
+       },
+       "target": "94253:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4201.8,
+        "y": 50.0,
+        "z": -490.8
+       },
+       "target": "17193:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4554.4,
+        "y": 50.0,
+        "z": -496.9
+       },
+       "target": "84109:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4418.5,
+        "y": 50.0,
+        "z": -588.1
+       },
+       "target": "51343:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4236.6,
+        "y": 50.0,
+        "z": -362.4
+       },
+       "target": "81225:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4125.1,
+        "y": 50.0,
+        "z": -660.7
+       },
+       "target": "50886:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4578.0,
+        "y": 50.0,
+        "z": -764.6
+       },
+       "target": "44934:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4317.3,
+        "y": 50.0,
+        "z": -520.2
+       },
+       "target": "20672:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4518.9,
+        "y": 50.0,
+        "z": -777.7
+       },
+       "target": "94329:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4574.3,
+        "y": 50.0,
+        "z": -696.0
+       },
+       "target": "96703:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4215.7,
+        "y": 50.0,
+        "z": -626.9
+       },
+       "target": "83110:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4509.7,
+        "y": 50.0,
+        "z": -400.7
+       },
+       "target": "27588:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4598.2,
+        "y": 50.0,
+        "z": -467.3
+       },
+       "target": "2600:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4370.7,
+        "y": 50.0,
+        "z": -422.3
+       },
+       "target": "72237:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4196.3,
+        "y": 50.0,
+        "z": -546.0
+       },
+       "target": "65679:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4481.1,
+        "y": 50.0,
+        "z": -555.6
+       },
+       "target": "63352:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4373.1,
+        "y": 50.0,
+        "z": -629.1
+       },
+       "target": "79802:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4299.9,
+        "y": 50.0,
+        "z": -727.6
+       },
+       "target": "72741:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4460.9,
+        "y": 50.0,
+        "z": -535.7
+       },
+       "target": "28215:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4575.5,
+        "y": 50.0,
+        "z": -775.9
+       },
+       "target": "86626:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4425.5,
+        "y": 50.0,
+        "z": -777.3
+       },
+       "target": "5250:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4266.5,
+        "y": 50.0,
+        "z": -431.0
+       },
+       "target": "40117:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4434.4,
+        "y": 50.0,
+        "z": -806.1
+       },
+       "target": "15272:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4391.5,
+        "y": 50.0,
+        "z": -760.9
+       },
+       "target": "89092:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4457.8,
+        "y": 50.0,
+        "z": -519.5
+       },
+       "target": "92730:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4302.5,
+        "y": 50.0,
+        "z": -456.3
+       },
+       "target": "24254:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4116.9,
+        "y": 50.0,
+        "z": -475.3
+       },
+       "target": "48210:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4134.3,
+        "y": 50.0,
+        "z": -803.4
+       },
+       "target": "40229:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4438.6,
+        "y": 50.0,
+        "z": -401.2
+       },
+       "target": "9869:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4220.8,
+        "y": 50.0,
+        "z": -428.3
+       },
+       "target": "9509:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4453.6,
+        "y": 50.0,
+        "z": -782.7
+       },
+       "target": "92045:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4170.3,
+        "y": 50.0,
+        "z": -685.4
+       },
+       "target": "55232:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Sewage Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4337.7,
+        "y": 50.0,
+        "z": -502.1
+       },
+       "target": "81223:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4570.9,
+        "y": 50.0,
+        "z": -564.3
+       },
+       "target": "83441:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4335.5,
+        "y": 50.0,
+        "z": -806.2
+       },
+       "target": "95905:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4255.7,
+        "y": 50.0,
+        "z": -383.1
+       },
+       "target": "93642:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4456.4,
+        "y": 50.0,
+        "z": -545.6
+       },
+       "target": "42482:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4470.2,
+        "y": 50.0,
+        "z": -562.4
+       },
+       "target": "82689:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4423.1,
+        "y": 50.0,
+        "z": -785.1
+       },
+       "target": "74745:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4351.8,
+        "y": 50.0,
+        "z": -485.4
+       },
+       "target": "66239:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4353.7,
+        "y": 50.0,
+        "z": -760.0
+       },
+       "target": "80876:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4483.6,
+        "y": 50.0,
+        "z": -704.8
+       },
+       "target": "26369:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4599.2,
+        "y": 50.0,
+        "z": -838.0
+       },
+       "target": "82980:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4201.6,
+        "y": 50.0,
+        "z": -481.3
+       },
+       "target": "28175:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4200.2,
+        "y": 50.0,
+        "z": -350.5
+       },
+       "target": "55269:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4577.3,
+        "y": 50.0,
+        "z": -675.2
+       },
+       "target": "84558:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4493.8,
+        "y": 50.0,
+        "z": -529.7
+       },
+       "target": "91441:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4459.2,
+        "y": 50.0,
+        "z": -454.9
+       },
+       "target": "41340:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4449.9,
+        "y": 50.0,
+        "z": -575.0
+       },
+       "target": "1803:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4543.1,
+        "y": 50.0,
+        "z": -683.4
+       },
+       "target": "52910:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4237.8,
+        "y": 50.0,
+        "z": -542.0
+       },
+       "target": "4816:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4184.0,
+        "y": 50.0,
+        "z": -753.0
+       },
+       "target": "45294:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4138.9,
+        "y": 50.0,
+        "z": -610.4
+       },
+       "target": "63193:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4201.4,
+        "y": 50.0,
+        "z": -527.2
+       },
+       "target": "64110:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4522.3,
+        "y": 50.0,
+        "z": -619.7
+       },
+       "target": "71381:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4152.0,
+        "y": 50.0,
+        "z": -618.8
+       },
+       "target": "55257:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4136.1,
+        "y": 50.0,
+        "z": -822.0
+       },
+       "target": "69298:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4450.3,
+        "y": 50.0,
+        "z": -487.5
+       },
+       "target": "42353:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4322.4,
+        "y": 50.0,
+        "z": -840.6
+       },
+       "target": "76680:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4257.3,
+        "y": 50.0,
+        "z": -450.2
+       },
+       "target": "47346:1",
+       "targetPrefab": "Building"
+      },
+      {
+       "type": "Ambulance Notification",
+       "priority": "Warning",
+       "at": {
+        "x": -4566.9,
+        "y": 50.0,
+        "z": -775.3
+       },
+       "target": "5085:1",
+       "targetPrefab": "Building"
+      }
+     ]
+    },
+    "/traffic/hotspots": {
+     "hotspots": [
+      {
+       "id": "hs-607416",
+       "kind": "local",
+       "at": {
+        "x": -835,
+        "z": 24
+       },
+       "radius": 160,
+       "impact": 2957,
+       "qualifies": true,
+       "why": [
+        "2400 vehicles/h through it",
+        "1400 m queue, 90 cars stopped, speed 12% of the limit"
+       ],
+       "volumePerHour": 2400,
+       "severity": 421.5,
+       "chirperComplaints": 0,
+       "vehicles": 180,
+       "stopped": 90,
+       "speedRatio": 0.12,
+       "lengthM": 1400,
+       "suggestedRemedy": "every applicable step was tried here recently; bypass: OverlapExisting",
+       "alreadyTried": [
+        "entry-capacity",
+        "entry-lights"
+       ]
+      },
+      {
+       "id": "hs-748531",
+       "kind": "local",
+       "at": {
+        "x": -101,
+        "z": -5
+       },
+       "radius": 160,
+       "impact": 1402,
+       "qualifies": true,
+       "why": [
+        "1900 vehicles/h through it",
+        "900 m queue, 70 cars stopped, speed 18% of the limit"
+       ],
+       "volumePerHour": 1900,
+       "severity": 308.5,
+       "chirperComplaints": 0,
+       "vehicles": 140,
+       "stopped": 70,
+       "speedRatio": 0.18,
+       "lengthM": 900,
+       "suggestedRemedy": "every applicable step was tried here recently; consider a structural change by hand",
+       "alreadyTried": [
+        "controls",
+        "trial",
+        "upgrade"
+       ]
+      },
+      {
+       "id": "hs-2839",
+       "kind": "highway-approach",
+       "at": {
+        "x": -2839,
+        "z": -167
+       },
+       "radius": 160,
+       "impact": 2285,
+       "qualifies": true,
+       "why": [
+        "1600 vehicles/h through it",
+        "1785 m queue, 60 cars stopped, speed 20% of the limit"
+       ],
+       "volumePerHour": 1600,
+       "severity": 160,
+       "chirperComplaints": 0,
+       "vehicles": 120,
+       "stopped": 60,
+       "speedRatio": 0.2,
+       "lengthM": 1785,
+       "suggestedRemedy": "lanes at the entry, lights behind the exit",
+       "alreadyTried": []
+      },
+      {
+       "id": "hs-748561",
+       "kind": "local",
+       "at": {
+        "x": 904,
+        "z": -1922
+       },
+       "radius": 160,
+       "impact": 323,
+       "qualifies": true,
+       "why": [
+        "1100 vehicles/h through it",
+        "420 m queue, 30 cars stopped, speed 30% of the limit"
+       ],
+       "volumePerHour": 1100,
+       "severity": 95,
+       "chirperComplaints": 0,
+       "vehicles": 60,
+       "stopped": 30,
+       "speedRatio": 0.3,
+       "lengthM": 420,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      },
+      {
+       "id": "hs-574118",
+       "kind": "local",
+       "at": {
+        "x": 1019,
+        "z": -2077
+       },
+       "radius": 160,
+       "impact": 247,
+       "qualifies": true,
+       "why": [
+        "1000 vehicles/h through it",
+        "380 m queue, 25 cars stopped, speed 35% of the limit"
+       ],
+       "volumePerHour": 1000,
+       "severity": 80,
+       "chirperComplaints": 0,
+       "vehicles": 50,
+       "stopped": 25,
+       "speedRatio": 0.35,
+       "lengthM": 380,
+       "suggestedRemedy": "controls: try lights / roundabout",
+       "alreadyTried": []
+      }
+     ],
+     "severeAbove": 40.0
+    },
+    "/plan/service/review": [
+     {
+      "key": "service-outgrown:deathcare:41210:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~30, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 240,
+       "z": -2138
+      },
+      "building": "41210:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 30,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:deathcare:88123:1",
+      "text": "Building (deathcare) is outgrown: capacity 15, area need ~22, in use 15.",
+      "count": 1,
+      "where": {
+       "x": 251,
+       "z": -4304
+      },
+      "building": "88123:1",
+      "service": "deathcare",
+      "verdict": "outgrown",
+      "capacity": 15,
+      "need": 22,
+      "inUse": 15,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:garbage:30111:2",
+      "text": "Building (garbage) is outgrown: capacity 20, area need ~31, in use 20.",
+      "count": 1,
+      "where": {
+       "x": 80,
+       "z": -1128
+      },
+      "building": "30111:2",
+      "service": "garbage",
+      "verdict": "outgrown",
+      "capacity": 20,
+      "need": 31,
+      "inUse": 20,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-outgrown:elementary:51000:1",
+      "text": "Building (elementary) is outgrown: capacity 300, area need ~520, in use 300.",
+      "count": 1,
+      "where": {
+       "x": -600,
+       "z": -900
+      },
+      "building": "51000:1",
+      "service": "elementary",
+      "verdict": "outgrown",
+      "capacity": 300,
+      "need": 520,
+      "inUse": 300,
+      "proposal": "upgrade it first, then add another building nearby"
+     },
+     {
+      "key": "service-oversized:police:61000:1",
+      "text": "Building (police) is oversized: capacity 20, area need ~3, in use 2.",
+      "count": 1,
+      "where": {
+       "x": 1800,
+       "z": 1200
+      },
+      "building": "61000:1",
+      "service": "police",
+      "verdict": "oversized",
+      "capacity": 20,
+      "need": 3,
+      "inUse": 2,
+      "proposal": "move it where more people live"
+     }
+    ],
+    "/audit": [],
+    "/economy/resources": {
+     "units": "per month (1 in-game day)",
+     "resources": [
+      {
+       "name": "Petrochemicals",
+       "produced": 0,
+       "consumedByCompanies": 5200,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": -4100,
+       "stored": 0,
+       "capacity": 0,
+       "balance": -5200
+      },
+      {
+       "name": "Wood",
+       "produced": 9000,
+       "consumedByCompanies": 4000,
+       "consumedByCitizens": 0,
+       "consumedByServices": 0,
+       "importExport": 5000,
+       "stored": 3000,
+       "capacity": 9000,
+       "balance": 5000
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

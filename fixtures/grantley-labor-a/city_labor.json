@@ -1,0 +1,28 @@
+{
+ "unemploymentPercent": 26.9,
+ "workers": 52542,
+ "workable": 71833,
+ "homeless": 48,
+ "jobs": {
+  "total": 52503,
+  "uneducated": 3060,
+  "poorlyEducated": 8284,
+  "educated": 14471,
+  "wellEducated": 15175,
+  "highlyEducated": 11513
+ },
+ "freeJobs": {
+  "total": 5,
+  "uneducated": 0,
+  "poorlyEducated": 1,
+  "educated": 0,
+  "wellEducated": 1,
+  "highlyEducated": 3
+ },
+ "ages": {
+  "children": 53238,
+  "teens": 29887,
+  "adults": 93364,
+  "seniors": 23309
+ }
+}

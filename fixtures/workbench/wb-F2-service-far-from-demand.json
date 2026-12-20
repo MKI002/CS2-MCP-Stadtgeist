@@ -1,0 +1,214 @@
+{
+ "Name": "Garbage piles up in the east: the only landfill sits in the far west and its trucks leave into a jammed road",
+ "Snapshot": {
+  "Problem": {
+   "Id": "services:garbage-backlog:f2",
+   "Kind": "service",
+   "ServiceKind": "garbage",
+   "ServiceId": "gf1",
+   "X": 2000,
+   "Z": 200,
+   "Radius": 800,
+   "Severity": 55
+  },
+  "Nodes": [
+   {
+    "Id": "a",
+    "X": 0,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "b",
+    "X": 400,
+    "Z": 0,
+    "Control": "Traffic Lights"
+   },
+   {
+    "Id": "c",
+    "X": 800,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "d",
+    "X": 1600,
+    "Z": 0,
+    "Control": "none"
+   },
+   {
+    "Id": "e",
+    "X": 400,
+    "Z": 400,
+    "Control": "none"
+   },
+   {
+    "Id": "f",
+    "X": 1600,
+    "Z": 400,
+    "Control": "none"
+   },
+   {
+    "Id": "g",
+    "X": 2400,
+    "Z": 400,
+    "Control": "none"
+   }
+  ],
+  "Segs": [
+   {
+    "Id": "ab",
+    "A": "a",
+    "B": "b",
+    "Prefab": "Small Road",
+    "Cls": 0,
+    "Lanes": 2,
+    "Length": 400,
+    "Flow": 900,
+    "Capacity": 500.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "bc",
+    "A": "b",
+    "B": "c",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 400,
+    "Flow": 2200,
+    "Capacity": 1400.0,
+    "SpeedRatio": 0.2
+   },
+   {
+    "Id": "cd",
+    "A": "c",
+    "B": "d",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 800,
+    "Flow": 900,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "be",
+    "A": "b",
+    "B": "e",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 400,
+    "Flow": 500,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "ef",
+    "A": "e",
+    "B": "f",
+    "Prefab": "Large Road",
+    "Cls": 2,
+    "Lanes": 6,
+    "Length": 1200,
+    "Flow": 800,
+    "Capacity": 2700.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "df",
+    "A": "d",
+    "B": "f",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 400,
+    "Flow": 500,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   },
+   {
+    "Id": "fg",
+    "A": "f",
+    "B": "g",
+    "Prefab": "Medium Road",
+    "Cls": 1,
+    "Lanes": 4,
+    "Length": 800,
+    "Flow": 400,
+    "Capacity": 1400.0,
+    "SpeedRatio": 1.0
+   }
+  ],
+  "Services": [
+   {
+    "Id": "gf1",
+    "Kind": "garbage",
+    "Prefab": "Landfill",
+    "X": -60,
+    "Z": 30,
+    "Capacity": 40,
+    "Usage": 40,
+    "Backlog": 25,
+    "Cost": 120000,
+    "Budget": 100,
+    "AccessSeg": "ab",
+    "Upgrades": [
+     {
+      "Prefab": "Landfill Garage Extension",
+      "Adds": 10,
+      "Cost": 30000,
+      "NeedsLand": false
+     }
+    ]
+   }
+  ],
+  "Demand": [
+   {
+    "Kind": "garbage",
+    "X": 300,
+    "Z": 200,
+    "Amount": 12
+   },
+   {
+    "Kind": "garbage",
+    "X": 1800,
+    "Z": 300,
+    "Amount": 28
+   },
+   {
+    "Kind": "garbage",
+    "X": 2300,
+    "Z": 500,
+    "Amount": 25
+   }
+  ],
+  "Money": 2000000
+ },
+ "Expect": {
+  "Has": [
+   {
+    "Rung": 1,
+    "Generator": "budget"
+   },
+   {
+    "Rung": 2,
+    "TitleContains": "second"
+   },
+   {
+    "Rung": 3,
+    "TitleContains": "exit"
+   },
+   {
+    "Rung": 4,
+    "Generator": "service-move"
+   },
+   {
+    "Rung": 5,
+    "Generator": "service-replace"
+   }
+  ],
+  "Current": 2
+ }
+}

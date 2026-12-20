@@ -1,0 +1,17 @@
+{
+ "averageHappiness": 70,
+ "factors": {
+  "Unemployment": -4,
+  "Apartment": -2,
+  "Garbage": -2,
+  "Entertainment": -2,
+  "NoisePollution": -1,
+  "Telecom": 1,
+  "Healthcare": 1,
+  "Leisure": 1,
+  "WaterFee": 2,
+  "Consumption": 3,
+  "Education": 5,
+  "Mail": 7
+ }
+}
